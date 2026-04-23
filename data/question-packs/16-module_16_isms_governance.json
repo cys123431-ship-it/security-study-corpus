@@ -1,0 +1,2007 @@
+{
+  "module_id": "module_16_isms_governance",
+  "title": "ISMS-P·거버넌스·정책·감사",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_16_isms_governance_policy_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_policy",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준",
+      "choices": [
+        "보안정책",
+        "범위설정",
+        "자산관리",
+        "접근통제"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "보안정책은(는) 조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준입니다.",
+        "distinction": "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "trap": "세부 작업 순서를 정책으로만 이해하면 절차와 기준서를 혼동한다 가장 상위 방향 문서는 보안정책이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "policy",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_policy_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_policy",
+      "variation": 2,
+      "prompt": "다음 중 보안정책에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동",
+        "조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준",
+        "자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동",
+        "자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "보안정책은(는) 조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준입니다.",
+        "distinction": "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "trap": "세부 작업 순서를 정책으로만 이해하면 절차와 기준서를 혼동한다 가장 상위 방향 문서는 보안정책이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "policy",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_policy_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_policy",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n절차보다 상위 수준 방향성과 원칙을 정한다",
+      "choices": [
+        "범위설정",
+        "자산관리",
+        "보안정책",
+        "접근통제"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "보안정책은(는) 조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준입니다.",
+        "distinction": "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "trap": "세부 작업 순서를 정책으로만 이해하면 절차와 기준서를 혼동한다 가장 상위 방향 문서는 보안정책이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "policy",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_policy_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_policy",
+      "variation": 4,
+      "prompt": "다음 중 보안정책과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "절차보다 상위 수준 방향성과 원칙을 정한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "보안정책은(는) 조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준입니다.",
+        "distinction": "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "trap": "세부 작업 순서를 정책으로만 이해하면 절차와 기준서를 혼동한다 가장 상위 방향 문서는 보안정책이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "policy",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_policy_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_policy",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n전사 정보보호 원칙과 책임 체계를 공식화해야 하는 상황",
+      "choices": [
+        "보안정책",
+        "범위설정",
+        "자산관리",
+        "접근통제"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "보안정책은(는) 조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준입니다.",
+        "distinction": "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "trap": "세부 작업 순서를 정책으로만 이해하면 절차와 기준서를 혼동한다 가장 상위 방향 문서는 보안정책이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "policy",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_scope_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_scope",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동",
+      "choices": [
+        "자산관리",
+        "범위설정",
+        "접근통제",
+        "외부자 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "범위설정은(는) 관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동입니다.",
+        "distinction": "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "trap": "전체 회사가 아니면 관리체계가 아니라는 식으로 생각하면 오답이다 적용 경계 결정은 범위설정이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "scope",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_scope_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_scope",
+      "variation": 2,
+      "prompt": "다음 중 범위설정에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동",
+        "자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동",
+        "관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동",
+        "용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "범위설정은(는) 관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동입니다.",
+        "distinction": "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "trap": "전체 회사가 아니면 관리체계가 아니라는 식으로 생각하면 오답이다 적용 경계 결정은 범위설정이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "scope",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_scope_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_scope",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+      "choices": [
+        "자산관리",
+        "접근통제",
+        "외부자 보안",
+        "범위설정"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "범위설정은(는) 관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동입니다.",
+        "distinction": "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "trap": "전체 회사가 아니면 관리체계가 아니라는 식으로 생각하면 오답이다 적용 경계 결정은 범위설정이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "scope",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_scope_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_scope",
+      "variation": 4,
+      "prompt": "다음 중 범위설정과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "범위설정은(는) 관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동입니다.",
+        "distinction": "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "trap": "전체 회사가 아니면 관리체계가 아니라는 식으로 생각하면 오답이다 적용 경계 결정은 범위설정이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "scope",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_scope_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_scope",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n특정 서비스와 운영 조직만 먼저 인증 범위에 포함시키는 상황",
+      "choices": [
+        "자산관리",
+        "범위설정",
+        "접근통제",
+        "외부자 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "범위설정은(는) 관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동입니다.",
+        "distinction": "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "trap": "전체 회사가 아니면 관리체계가 아니라는 식으로 생각하면 오답이다 적용 경계 결정은 범위설정이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "scope",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_asset_management_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_asset_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동",
+      "choices": [
+        "접근통제",
+        "외부자 보안",
+        "자산관리",
+        "변경관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "자산관리은(는) 자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동입니다.",
+        "distinction": "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "trap": "보안 장비만 관리한다고 생각하면 정보와 문서 자산을 놓친다 무엇을 보호하는지 정리하면 자산관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset_management",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_asset_management_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_asset_management",
+      "variation": 2,
+      "prompt": "다음 중 자산관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동",
+        "용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동",
+        "시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차",
+        "자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "자산관리은(는) 자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동입니다.",
+        "distinction": "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "trap": "보안 장비만 관리한다고 생각하면 정보와 문서 자산을 놓친다 무엇을 보호하는지 정리하면 자산관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset_management",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_asset_management_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_asset_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n위험관리의 출발점이 되는 기초 관리 활동이다",
+      "choices": [
+        "자산관리",
+        "접근통제",
+        "외부자 보안",
+        "변경관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "자산관리은(는) 자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동입니다.",
+        "distinction": "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "trap": "보안 장비만 관리한다고 생각하면 정보와 문서 자산을 놓친다 무엇을 보호하는지 정리하면 자산관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset_management",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_asset_management_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_asset_management",
+      "variation": 4,
+      "prompt": "다음 중 자산관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "자산관리은(는) 자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동입니다.",
+        "distinction": "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "trap": "보안 장비만 관리한다고 생각하면 정보와 문서 자산을 놓친다 무엇을 보호하는지 정리하면 자산관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset_management",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_asset_management_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_asset_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n중요 정보자산 목록과 담당자를 지정해야 하는 상황",
+      "choices": [
+        "접근통제",
+        "외부자 보안",
+        "자산관리",
+        "변경관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "자산관리은(는) 자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동입니다.",
+        "distinction": "위험관리의 출발점이 되는 기초 관리 활동이다",
+        "trap": "보안 장비만 관리한다고 생각하면 정보와 문서 자산을 놓친다 무엇을 보호하는지 정리하면 자산관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset_management",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_access_control_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_access_control",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동",
+      "choices": [
+        "외부자 보안",
+        "변경관리",
+        "침해사고 관리",
+        "접근통제"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "접근통제은(는) 자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동입니다.",
+        "distinction": "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "trap": "전송 구간 보호 문제를 접근통제로만 답하면 암호화와 구분이 흐려진다 사람과 계정의 접근 범위 통제는 접근통제다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "access_control",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_access_control_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_access_control",
+      "variation": 2,
+      "prompt": "다음 중 접근통제에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동",
+        "용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동",
+        "시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차",
+        "침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "접근통제은(는) 자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동입니다.",
+        "distinction": "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "trap": "전송 구간 보호 문제를 접근통제로만 답하면 암호화와 구분이 흐려진다 사람과 계정의 접근 범위 통제는 접근통제다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "access_control",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_access_control_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_access_control",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+      "choices": [
+        "외부자 보안",
+        "접근통제",
+        "변경관리",
+        "침해사고 관리"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "접근통제은(는) 자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동입니다.",
+        "distinction": "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "trap": "전송 구간 보호 문제를 접근통제로만 답하면 암호화와 구분이 흐려진다 사람과 계정의 접근 범위 통제는 접근통제다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "access_control",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_access_control_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_access_control",
+      "variation": 4,
+      "prompt": "다음 중 접근통제과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "접근통제은(는) 자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동입니다.",
+        "distinction": "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "trap": "전송 구간 보호 문제를 접근통제로만 답하면 암호화와 구분이 흐려진다 사람과 계정의 접근 범위 통제는 접근통제다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "access_control",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_access_control_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_access_control",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n관리자 계정 접근을 최소화하고 승인 절차를 두는 상황",
+      "choices": [
+        "외부자 보안",
+        "변경관리",
+        "침해사고 관리",
+        "접근통제"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "접근통제은(는) 자산과 정보에 대한 접근을 식별·인증·인가 기준으로 제한하는 활동입니다.",
+        "distinction": "암호화와 달리 누가 접근 가능한지 통제하는 축이다",
+        "trap": "전송 구간 보호 문제를 접근통제로만 답하면 암호화와 구분이 흐려진다 사람과 계정의 접근 범위 통제는 접근통제다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "access_control",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_supplier_security_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_supplier_security",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동",
+      "choices": [
+        "외부자 보안",
+        "변경관리",
+        "침해사고 관리",
+        "내부감사"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "외부자 보안은(는) 용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동입니다.",
+        "distinction": "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "trap": "외부 업무를 맡겼다고 해서 책임까지 완전히 넘겨지는 것은 아니다 외부 위탁과 협력사는 외부자 보안으로 묶는다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "supplier_security",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_supplier_security_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_supplier_security",
+      "variation": 2,
+      "prompt": "다음 중 외부자 보안에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차",
+        "용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동",
+        "침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동",
+        "관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "외부자 보안은(는) 용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동입니다.",
+        "distinction": "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "trap": "외부 업무를 맡겼다고 해서 책임까지 완전히 넘겨지는 것은 아니다 외부 위탁과 협력사는 외부자 보안으로 묶는다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "supplier_security",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_supplier_security_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_supplier_security",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+      "choices": [
+        "변경관리",
+        "침해사고 관리",
+        "외부자 보안",
+        "내부감사"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "외부자 보안은(는) 용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동입니다.",
+        "distinction": "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "trap": "외부 업무를 맡겼다고 해서 책임까지 완전히 넘겨지는 것은 아니다 외부 위탁과 협력사는 외부자 보안으로 묶는다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "supplier_security",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_supplier_security_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_supplier_security",
+      "variation": 4,
+      "prompt": "다음 중 외부자 보안과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "외부자 보안은(는) 용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동입니다.",
+        "distinction": "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "trap": "외부 업무를 맡겼다고 해서 책임까지 완전히 넘겨지는 것은 아니다 외부 위탁과 협력사는 외부자 보안으로 묶는다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "supplier_security",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_supplier_security_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_supplier_security",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n개인정보 처리 수탁사에 대한 보안 점검과 계약 조항을 관리하는 상황",
+      "choices": [
+        "외부자 보안",
+        "변경관리",
+        "침해사고 관리",
+        "내부감사"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "외부자 보안은(는) 용역·수탁·협력사 등 외부 주체에 대한 보안 요구와 통제를 관리하는 활동입니다.",
+        "distinction": "내부 인력 통제와 달리 계약, 위수탁, 접근 범위 제한이 중요하다",
+        "trap": "외부 업무를 맡겼다고 해서 책임까지 완전히 넘겨지는 것은 아니다 외부 위탁과 협력사는 외부자 보안으로 묶는다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "supplier_security",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_change_management_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_change_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차",
+      "choices": [
+        "침해사고 관리",
+        "변경관리",
+        "내부감사",
+        "경영진 책임"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "변경관리은(는) 시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차입니다.",
+        "distinction": "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "trap": "패치 적용을 단순 작업으로만 보고 변경관리 대상에서 빼면 위험하다 변경 전 승인과 기록은 변경관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "change_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_change_management_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_change_management",
+      "variation": 2,
+      "prompt": "다음 중 변경관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동",
+        "관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동",
+        "시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차",
+        "최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "변경관리은(는) 시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차입니다.",
+        "distinction": "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "trap": "패치 적용을 단순 작업으로만 보고 변경관리 대상에서 빼면 위험하다 변경 전 승인과 기록은 변경관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "change_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_change_management_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_change_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+      "choices": [
+        "침해사고 관리",
+        "내부감사",
+        "경영진 책임",
+        "변경관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "변경관리은(는) 시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차입니다.",
+        "distinction": "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "trap": "패치 적용을 단순 작업으로만 보고 변경관리 대상에서 빼면 위험하다 변경 전 승인과 기록은 변경관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "change_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_change_management_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_change_management",
+      "variation": 4,
+      "prompt": "다음 중 변경관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "변경관리은(는) 시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차입니다.",
+        "distinction": "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "trap": "패치 적용을 단순 작업으로만 보고 변경관리 대상에서 빼면 위험하다 변경 전 승인과 기록은 변경관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "change_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_change_management_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_change_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n방화벽 정책을 수정하기 전에 승인과 영향도 검토를 수행하는 상황",
+      "choices": [
+        "침해사고 관리",
+        "변경관리",
+        "내부감사",
+        "경영진 책임"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "변경관리은(는) 시스템 변경이 보안과 운영에 미치는 영향을 검토·승인·기록하는 절차입니다.",
+        "distinction": "기준선은 목표 상태이고 변경관리는 상태 변화 통제에 가깝다",
+        "trap": "패치 적용을 단순 작업으로만 보고 변경관리 대상에서 빼면 위험하다 변경 전 승인과 기록은 변경관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "change_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_incident_management_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_incident_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동",
+      "choices": [
+        "내부감사",
+        "경영진 책임",
+        "침해사고 관리",
+        "지속개선"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "침해사고 관리은(는) 침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동입니다.",
+        "distinction": "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "trap": "기술 도구 하나만 도입하고 절차가 없으면 관리체계로 보기 어렵다 조직 차원의 사고 관리 체계는 침해사고 관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "incident_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_incident_management_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_incident_management",
+      "variation": 2,
+      "prompt": "다음 중 침해사고 관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동",
+        "최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임",
+        "점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동",
+        "침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "침해사고 관리은(는) 침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동입니다.",
+        "distinction": "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "trap": "기술 도구 하나만 도입하고 절차가 없으면 관리체계로 보기 어렵다 조직 차원의 사고 관리 체계는 침해사고 관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "incident_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_incident_management_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_incident_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+      "choices": [
+        "침해사고 관리",
+        "내부감사",
+        "경영진 책임",
+        "지속개선"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "침해사고 관리은(는) 침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동입니다.",
+        "distinction": "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "trap": "기술 도구 하나만 도입하고 절차가 없으면 관리체계로 보기 어렵다 조직 차원의 사고 관리 체계는 침해사고 관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "incident_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_incident_management_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_incident_management",
+      "variation": 4,
+      "prompt": "다음 중 침해사고 관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "침해사고 관리은(는) 침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동입니다.",
+        "distinction": "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "trap": "기술 도구 하나만 도입하고 절차가 없으면 관리체계로 보기 어렵다 조직 차원의 사고 관리 체계는 침해사고 관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "incident_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_incident_management_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_incident_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n사고 대응 조직과 연락 체계를 문서화해야 하는 상황",
+      "choices": [
+        "내부감사",
+        "경영진 책임",
+        "침해사고 관리",
+        "지속개선"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "침해사고 관리은(는) 침해사고를 탐지·보고·대응·복구·개선하는 관리체계 활동입니다.",
+        "distinction": "개별 대응 절차를 조직 수준 제도와 역할로 묶는다는 점이 중요하다",
+        "trap": "기술 도구 하나만 도입하고 절차가 없으면 관리체계로 보기 어렵다 조직 차원의 사고 관리 체계는 침해사고 관리다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "incident_management",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_internal_audit_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_internal_audit",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동",
+      "choices": [
+        "경영진 책임",
+        "지속개선",
+        "보안정책",
+        "내부감사"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "내부감사은(는) 관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동입니다.",
+        "distinction": "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "trap": "운영 부서 자가 점검만으로 내부감사를 대신한다고 보면 부족하다 독립적 적합성 점검은 내부감사다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "internal_audit",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_internal_audit_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_internal_audit",
+      "variation": 2,
+      "prompt": "다음 중 내부감사에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동",
+        "최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임",
+        "점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동",
+        "조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "내부감사은(는) 관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동입니다.",
+        "distinction": "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "trap": "운영 부서 자가 점검만으로 내부감사를 대신한다고 보면 부족하다 독립적 적합성 점검은 내부감사다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "internal_audit",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_internal_audit_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_internal_audit",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n일상 점검보다 독립성과 객관성이 더 강조된다",
+      "choices": [
+        "경영진 책임",
+        "내부감사",
+        "지속개선",
+        "보안정책"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "내부감사은(는) 관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동입니다.",
+        "distinction": "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "trap": "운영 부서 자가 점검만으로 내부감사를 대신한다고 보면 부족하다 독립적 적합성 점검은 내부감사다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "internal_audit",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_internal_audit_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_internal_audit",
+      "variation": 4,
+      "prompt": "다음 중 내부감사과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "절차보다 상위 수준 방향성과 원칙을 정한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "내부감사은(는) 관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동입니다.",
+        "distinction": "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "trap": "운영 부서 자가 점검만으로 내부감사를 대신한다고 보면 부족하다 독립적 적합성 점검은 내부감사다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "internal_audit",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_internal_audit_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_internal_audit",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n정책 준수 여부를 주기적으로 별도 조직이 검사하는 상황",
+      "choices": [
+        "경영진 책임",
+        "지속개선",
+        "보안정책",
+        "내부감사"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "내부감사은(는) 관리체계가 정한 기준대로 운영되는지 독립적으로 점검하는 활동입니다.",
+        "distinction": "일상 점검보다 독립성과 객관성이 더 강조된다",
+        "trap": "운영 부서 자가 점검만으로 내부감사를 대신한다고 보면 부족하다 독립적 적합성 점검은 내부감사다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "internal_audit",
+        "isms",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_management_responsibility_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_management_responsibility",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임",
+      "choices": [
+        "경영진 책임",
+        "지속개선",
+        "보안정책",
+        "범위설정"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "경영진 책임은(는) 최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임입니다.",
+        "distinction": "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "trap": "실무팀이 알아서 한다고 경영 책임이 사라지는 것은 아니다 경영진 승인과 지원은 필수 거버넌스 요소다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "management_responsibility",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_management_responsibility_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_management_responsibility",
+      "variation": 2,
+      "prompt": "다음 중 경영진 책임에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동",
+        "최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임",
+        "조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준",
+        "관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "경영진 책임은(는) 최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임입니다.",
+        "distinction": "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "trap": "실무팀이 알아서 한다고 경영 책임이 사라지는 것은 아니다 경영진 승인과 지원은 필수 거버넌스 요소다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "management_responsibility",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_management_responsibility_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_management_responsibility",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+      "choices": [
+        "지속개선",
+        "보안정책",
+        "경영진 책임",
+        "범위설정"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "경영진 책임은(는) 최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임입니다.",
+        "distinction": "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "trap": "실무팀이 알아서 한다고 경영 책임이 사라지는 것은 아니다 경영진 승인과 지원은 필수 거버넌스 요소다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "management_responsibility",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_management_responsibility_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_management_responsibility",
+      "variation": 4,
+      "prompt": "다음 중 경영진 책임과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "경영진 책임은(는) 최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임입니다.",
+        "distinction": "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "trap": "실무팀이 알아서 한다고 경영 책임이 사라지는 것은 아니다 경영진 승인과 지원은 필수 거버넌스 요소다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "management_responsibility",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_management_responsibility_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_management_responsibility",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n보안 예산과 조직 역할을 최고책임자가 승인하는 상황",
+      "choices": [
+        "경영진 책임",
+        "지속개선",
+        "보안정책",
+        "범위설정"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "경영진 책임은(는) 최고경영층이 보안 목표와 자원, 역할을 승인·지원할 책임입니다.",
+        "distinction": "보안이 기술팀만의 일이 아니라 경영 의사결정 과제임을 보여준다",
+        "trap": "실무팀이 알아서 한다고 경영 책임이 사라지는 것은 아니다 경영진 승인과 지원은 필수 거버넌스 요소다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "management_responsibility",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_continuous_improvement_q1",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_continuous_improvement",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동",
+      "choices": [
+        "보안정책",
+        "지속개선",
+        "범위설정",
+        "자산관리"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "지속개선은(는) 점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동입니다.",
+        "distinction": "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "trap": "문서만 한 번 만들고 갱신하지 않으면 관리체계 성숙도가 떨어진다 재점검과 보완이 이어지면 지속개선이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "continuous_improvement",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_continuous_improvement_q2",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_1",
+      "repeat_group": "module_16_isms_governance_continuous_improvement",
+      "variation": 2,
+      "prompt": "다음 중 지속개선에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "조직의 보안 목표와 원칙, 역할을 문서로 정한 최상위 기준",
+        "관리체계를 적용할 조직, 서비스, 자산 범위를 명확히 정하는 활동",
+        "점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동",
+        "자산 식별과 등급화, 소유자 지정, 보호 수준 정의를 수행하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "지속개선은(는) 점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동입니다.",
+        "distinction": "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "trap": "문서만 한 번 만들고 갱신하지 않으면 관리체계 성숙도가 떨어진다 재점검과 보완이 이어지면 지속개선이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "continuous_improvement",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_continuous_improvement_q3",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_continuous_improvement",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+      "choices": [
+        "보안정책",
+        "범위설정",
+        "자산관리",
+        "지속개선"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "지속개선은(는) 점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동입니다.",
+        "distinction": "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "trap": "문서만 한 번 만들고 갱신하지 않으면 관리체계 성숙도가 떨어진다 재점검과 보완이 이어지면 지속개선이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "continuous_improvement",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_continuous_improvement_q4",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_2",
+      "repeat_group": "module_16_isms_governance_continuous_improvement",
+      "variation": 4,
+      "prompt": "다음 중 지속개선과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "절차보다 상위 수준 방향성과 원칙을 정한다",
+        "통제를 잘 세우는 것만큼 어디까지 적용할지 경계를 정하는 일이 중요하다",
+        "위험관리의 출발점이 되는 기초 관리 활동이다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "지속개선은(는) 점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동입니다.",
+        "distinction": "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "trap": "문서만 한 번 만들고 갱신하지 않으면 관리체계 성숙도가 떨어진다 재점검과 보완이 이어지면 지속개선이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "continuous_improvement",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_16_isms_governance_continuous_improvement_q5",
+      "module_id": "module_16_isms_governance",
+      "stage_id": "stage_3",
+      "repeat_group": "module_16_isms_governance_continuous_improvement",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n감사 결과를 바탕으로 통제 미흡 사항을 보완하는 상황",
+      "choices": [
+        "보안정책",
+        "지속개선",
+        "범위설정",
+        "자산관리"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "지속개선은(는) 점검과 사고 결과를 반영해 관리체계를 반복적으로 개선하는 활동입니다.",
+        "distinction": "한 번 인증받고 끝나는 것이 아니라 PDCA처럼 순환한다",
+        "trap": "문서만 한 번 만들고 갱신하지 않으면 관리체계 성숙도가 떨어진다 재점검과 보완이 이어지면 지속개선이다",
+        "next_variation": "ISMS-P·거버넌스·정책·감사 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "management_and_law",
+        "continuous_improvement",
+        "isms",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    }
+  ]
+}

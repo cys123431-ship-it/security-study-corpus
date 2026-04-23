@@ -86,7 +86,78 @@
         "수집, 이용, 보관, 파기 흐름을 이해한다",
         "최소수집, 보유기간, 파기 원칙을 구분한다"
       ]
+    },
+    {
+      "concept_id": "network_protocols",
+      "title": "네트워크 기초와 프로토콜",
+      "priority": 7,
+      "common_exams": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사", "정보보안산업기사", "TOLIS"],
+      "learning_goals": [
+        "TCP/IP와 주요 프로토콜 역할을 구분한다",
+        "TCP와 UDP, DNS와 DHCP, NAT의 용도를 상황과 연결한다"
+      ]
+    },
+    {
+      "concept_id": "web_attacks",
+      "title": "웹 공격과 입력 검증",
+      "priority": 8,
+      "common_exams": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사", "정보보안산업기사"],
+      "learning_goals": [
+        "SQL Injection, XSS, CSRF를 구분한다",
+        "Prepared Statement, 출력 인코딩, 토큰 기반 방어를 연결한다"
+      ]
+    },
+    {
+      "concept_id": "malware_incident",
+      "title": "악성코드와 침해사고 대응",
+      "priority": 9,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사", "TOLIS", "ISRM"],
+      "learning_goals": [
+        "웜, 트로이목마, 랜섬웨어, 피싱을 구분한다",
+        "격리, 증적 보존, 분석, 복구 흐름을 이해한다"
+      ]
+    },
+    {
+      "concept_id": "hardening_monitoring",
+      "title": "보안 운영과 시스템 강화",
+      "priority": 10,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "ISRM", "TOLIS"],
+      "learning_goals": [
+        "최소 권한, 패치, 백업, 로그 모니터링의 목적을 구분한다",
+        "취약점 점검과 운영 통제의 우선순위를 이해한다"
+      ]
+    }
+  ],
+  "study_tracks": [
+    {
+      "track_id": "foundation_loop",
+      "title": "보안 기초 회독",
+      "summary": "입문자가 가장 먼저 여러 시험 공통 핵심을 반복하는 루트",
+      "concept_ids": ["cia", "aaa_access", "crypto", "security_controls", "network_protocols"]
+    },
+    {
+      "track_id": "public_service_core",
+      "title": "공무원 정보보호론 압축",
+      "summary": "국가직·지방직 정보보호론에 자주 겹치는 축 위주 회독",
+      "concept_ids": ["cia", "aaa_access", "crypto", "security_controls", "network_protocols", "web_attacks", "privacy_lifecycle"]
+    },
+    {
+      "track_id": "security_engineer_core",
+      "title": "보안기사 코어",
+      "summary": "정보보안기사·산업기사 중심 개념을 짧게 회독하는 루트",
+      "concept_ids": ["cia", "crypto", "security_controls", "risk_isms", "network_protocols", "web_attacks", "malware_incident", "hardening_monitoring"]
+    },
+    {
+      "track_id": "privacy_focus",
+      "title": "개인정보 집중",
+      "summary": "CPPG와 법규형 문제 대비용 회독",
+      "concept_ids": ["privacy_lifecycle", "risk_isms", "crypto"]
+    },
+    {
+      "track_id": "incident_response",
+      "title": "침해대응 집중",
+      "summary": "악성코드, 운영 통제, 복구 흐름을 빠르게 반복",
+      "concept_ids": ["malware_incident", "hardening_monitoring", "network_protocols", "security_controls"]
     }
   ]
 }
-

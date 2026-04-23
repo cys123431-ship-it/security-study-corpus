@@ -19,15 +19,20 @@
 - `data/concept-learning-path.json`
   - 단계 정의
   - 개념 모듈
+  - 빠른 회독용 학습 트랙
   - 어떤 시험과 겹치는지
 - `data/concept-drills.json`
-  - 실제 문제, 선택지, 정답, 해설
+  - 코어 문제, 선택지, 정답, 해설
+  - `repeat_group`와 `variation`으로 비슷한 문제 묶음 관리
+- `data/concept-drills-extended.json`
+  - 확장 개념 문제 세트
   - `repeat_group`와 `variation`으로 비슷한 문제 묶음 관리
 
 ## 추가 작성 규칙
 
 - 같은 개념을 더 보강할 때는 기존 `concept_id`를 재사용한다.
+- 새 개념 축을 늘릴 때는 `concept-learning-path.json`에 개념과 학습 트랙을 먼저 추가한다.
 - 같은 묶음 안에서 반복 문제를 추가할 때는 `repeat_group`은 유지하고 `variation`만 올린다.
 - 법규형 문제는 시험일 기준 법령과 현재 기준이 다를 수 있으므로, 나중에 법규 해설을 붙일 때는 별도 버전 메모를 추가한다.
 - 해설은 길게 쓰기보다 `정답 근거 1줄 + 구분 포인트 1줄 + 오답 함정 1줄` 구조를 유지한다.
-
+- UI에서는 같은 `repeat_group`만 고정해 돌리는 반복팩 모드를 함께 지원한다.

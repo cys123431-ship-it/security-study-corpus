@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_04_pki_tls_vpn",
+  "title": "PKI·인증서·TLS·VPN·키관리",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_04_pki_tls_vpn_pki_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_pki",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계",
+      "choices": [
+        "PKI",
+        "인증기관",
+        "디지털 인증서",
+        "CRL"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "PKI은(는) 인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계입니다.",
+        "distinction": "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "trap": "인증서 한 장만 보고 PKI 전체라고 단순화하면 범위를 놓친다 인증서 운영 전반이면 PKI를 떠올린다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "pki",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_pki_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_pki",
+      "variation": 2,
+      "prompt": "다음 중 PKI에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체",
+        "인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계",
+        "주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서",
+        "폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "PKI은(는) 인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계입니다.",
+        "distinction": "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "trap": "인증서 한 장만 보고 PKI 전체라고 단순화하면 범위를 놓친다 인증서 운영 전반이면 PKI를 떠올린다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "pki",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_pki_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_pki",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+      "choices": [
+        "인증기관",
+        "디지털 인증서",
+        "PKI",
+        "CRL"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "PKI은(는) 인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계입니다.",
+        "distinction": "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "trap": "인증서 한 장만 보고 PKI 전체라고 단순화하면 범위를 놓친다 인증서 운영 전반이면 PKI를 떠올린다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "pki",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_pki_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_pki",
+      "variation": 4,
+      "prompt": "다음 중 PKI과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "PKI은(는) 인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계입니다.",
+        "distinction": "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "trap": "인증서 한 장만 보고 PKI 전체라고 단순화하면 범위를 놓친다 인증서 운영 전반이면 PKI를 떠올린다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "pki",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_pki_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_pki",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n조직 전체에서 인증서 발급과 폐지 목록을 운영해야 하는 상황",
+      "choices": [
+        "PKI",
+        "인증기관",
+        "디지털 인증서",
+        "CRL"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "PKI은(는) 인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계입니다.",
+        "distinction": "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "trap": "인증서 한 장만 보고 PKI 전체라고 단순화하면 범위를 놓친다 인증서 운영 전반이면 PKI를 떠올린다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "pki",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ca_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ca",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체",
+      "choices": [
+        "디지털 인증서",
+        "인증기관",
+        "CRL",
+        "OCSP"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인증기관은(는) 사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체입니다.",
+        "distinction": "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "trap": "신청 정보 검토 역할을 CA와 RA로 구분하지 않으면 자주 헷갈린다 발급 서명 주체는 CA로 기억한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ca",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ca_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ca",
+      "variation": 2,
+      "prompt": "다음 중 인증기관에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서",
+        "폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식",
+        "사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체",
+        "인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "인증기관은(는) 사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체입니다.",
+        "distinction": "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "trap": "신청 정보 검토 역할을 CA와 RA로 구분하지 않으면 자주 헷갈린다 발급 서명 주체는 CA로 기억한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ca",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ca_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ca",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+      "choices": [
+        "디지털 인증서",
+        "CRL",
+        "OCSP",
+        "인증기관"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인증기관은(는) 사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체입니다.",
+        "distinction": "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "trap": "신청 정보 검토 역할을 CA와 RA로 구분하지 않으면 자주 헷갈린다 발급 서명 주체는 CA로 기억한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ca",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ca_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ca",
+      "variation": 4,
+      "prompt": "다음 중 인증기관과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인증기관은(는) 사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체입니다.",
+        "distinction": "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "trap": "신청 정보 검토 역할을 CA와 RA로 구분하지 않으면 자주 헷갈린다 발급 서명 주체는 CA로 기억한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ca",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ca_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_ca",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n서버 인증서에 서명해 신뢰 사슬을 형성해야 하는 상황",
+      "choices": [
+        "디지털 인증서",
+        "인증기관",
+        "CRL",
+        "OCSP"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인증기관은(는) 사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체입니다.",
+        "distinction": "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "trap": "신청 정보 검토 역할을 CA와 RA로 구분하지 않으면 자주 헷갈린다 발급 서명 주체는 CA로 기억한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ca",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_certificate_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_certificate",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서",
+      "choices": [
+        "CRL",
+        "OCSP",
+        "디지털 인증서",
+        "TLS 핸드셰이크"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "디지털 인증서은(는) 주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서입니다.",
+        "distinction": "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "trap": "인증서를 단순한 공개키 파일로 보면 신뢰 사슬을 설명하지 못한다 공개키 + 신원 + CA 서명이 묶이면 인증서다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "certificate",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_certificate_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_certificate",
+      "variation": 2,
+      "prompt": "다음 중 디지털 인증서에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식",
+        "인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜",
+        "통신 전 보안 매개변수와 세션키를 협상하는 절차",
+        "주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "디지털 인증서은(는) 주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서입니다.",
+        "distinction": "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "trap": "인증서를 단순한 공개키 파일로 보면 신뢰 사슬을 설명하지 못한다 공개키 + 신원 + CA 서명이 묶이면 인증서다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "certificate",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_certificate_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_certificate",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+      "choices": [
+        "디지털 인증서",
+        "CRL",
+        "OCSP",
+        "TLS 핸드셰이크"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "디지털 인증서은(는) 주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서입니다.",
+        "distinction": "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "trap": "인증서를 단순한 공개키 파일로 보면 신뢰 사슬을 설명하지 못한다 공개키 + 신원 + CA 서명이 묶이면 인증서다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "certificate",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_certificate_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_certificate",
+      "variation": 4,
+      "prompt": "다음 중 디지털 인증서과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "디지털 인증서은(는) 주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서입니다.",
+        "distinction": "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "trap": "인증서를 단순한 공개키 파일로 보면 신뢰 사슬을 설명하지 못한다 공개키 + 신원 + CA 서명이 묶이면 인증서다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "certificate",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_certificate_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_certificate",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n브라우저가 서버 공개키의 신뢰성을 확인해야 하는 상황",
+      "choices": [
+        "CRL",
+        "OCSP",
+        "디지털 인증서",
+        "TLS 핸드셰이크"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "디지털 인증서은(는) 주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서입니다.",
+        "distinction": "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다",
+        "trap": "인증서를 단순한 공개키 파일로 보면 신뢰 사슬을 설명하지 못한다 공개키 + 신원 + CA 서명이 묶이면 인증서다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "certificate",
+        "pki",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_crl_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_crl",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식",
+      "choices": [
+        "OCSP",
+        "TLS 핸드셰이크",
+        "세션키",
+        "CRL"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "CRL은(는) 폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식입니다.",
+        "distinction": "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "trap": "실시간 상태 확인 요구를 CRL로 답하면 OCSP와 구분을 놓친다 목록 다운로드 방식이면 CRL이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "crl",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_crl_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_crl",
+      "variation": 2,
+      "prompt": "다음 중 CRL에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식",
+        "인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜",
+        "통신 전 보안 매개변수와 세션키를 협상하는 절차",
+        "한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "CRL은(는) 폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식입니다.",
+        "distinction": "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "trap": "실시간 상태 확인 요구를 CRL로 답하면 OCSP와 구분을 놓친다 목록 다운로드 방식이면 CRL이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "crl",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_crl_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_crl",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nOCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+      "choices": [
+        "OCSP",
+        "CRL",
+        "TLS 핸드셰이크",
+        "세션키"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "CRL은(는) 폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식입니다.",
+        "distinction": "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "trap": "실시간 상태 확인 요구를 CRL로 답하면 OCSP와 구분을 놓친다 목록 다운로드 방식이면 CRL이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "crl",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_crl_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_crl",
+      "variation": 4,
+      "prompt": "다음 중 CRL과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "CRL은(는) 폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식입니다.",
+        "distinction": "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "trap": "실시간 상태 확인 요구를 CRL로 답하면 OCSP와 구분을 놓친다 목록 다운로드 방식이면 CRL이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "crl",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_crl_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_crl",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n인증서가 취소되었는지 목록 파일로 확인하는 상황",
+      "choices": [
+        "OCSP",
+        "TLS 핸드셰이크",
+        "세션키",
+        "CRL"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "CRL은(는) 폐기된 인증서 목록을 주기적으로 게시해 사용 중지 여부를 확인하는 방식입니다.",
+        "distinction": "OCSP는 실시간 질의형이고 CRL은 목록 배포형이라는 점이 다르다",
+        "trap": "실시간 상태 확인 요구를 CRL로 답하면 OCSP와 구분을 놓친다 목록 다운로드 방식이면 CRL이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "crl",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ocsp_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ocsp",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜",
+      "choices": [
+        "OCSP",
+        "TLS 핸드셰이크",
+        "세션키",
+        "IPsec"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "OCSP은(는) 인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜입니다.",
+        "distinction": "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "trap": "폐기 목록 전체 배포를 OCSP라고 쓰면 CRL과 뒤섞인다 온라인 상태 질의 단서는 OCSP다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ocsp",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ocsp_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ocsp",
+      "variation": 2,
+      "prompt": "다음 중 OCSP에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "통신 전 보안 매개변수와 세션키를 협상하는 절차",
+        "인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜",
+        "한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키",
+        "IP 계층에서 통신 보호를 제공하는 프로토콜 집합"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "OCSP은(는) 인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜입니다.",
+        "distinction": "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "trap": "폐기 목록 전체 배포를 OCSP라고 쓰면 CRL과 뒤섞인다 온라인 상태 질의 단서는 OCSP다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ocsp",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ocsp_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ocsp",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nCRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+      "choices": [
+        "TLS 핸드셰이크",
+        "세션키",
+        "OCSP",
+        "IPsec"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "OCSP은(는) 인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜입니다.",
+        "distinction": "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "trap": "폐기 목록 전체 배포를 OCSP라고 쓰면 CRL과 뒤섞인다 온라인 상태 질의 단서는 OCSP다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ocsp",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ocsp_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ocsp",
+      "variation": 4,
+      "prompt": "다음 중 OCSP과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "OCSP은(는) 인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜입니다.",
+        "distinction": "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "trap": "폐기 목록 전체 배포를 OCSP라고 쓰면 CRL과 뒤섞인다 온라인 상태 질의 단서는 OCSP다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ocsp",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ocsp_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_ocsp",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n브라우저가 특정 인증서 한 장의 현재 상태를 즉시 확인해야 하는 상황",
+      "choices": [
+        "OCSP",
+        "TLS 핸드셰이크",
+        "세션키",
+        "IPsec"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "OCSP은(는) 인증서 상태를 온라인으로 질의해 유효성을 확인하는 프로토콜입니다.",
+        "distinction": "CRL보다 실시간성에 유리하지만 별도 응답 인프라가 필요하다",
+        "trap": "폐기 목록 전체 배포를 OCSP라고 쓰면 CRL과 뒤섞인다 온라인 상태 질의 단서는 OCSP다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ocsp",
+        "pki",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_tls_handshake_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_tls_handshake",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n통신 전 보안 매개변수와 세션키를 협상하는 절차",
+      "choices": [
+        "세션키",
+        "TLS 핸드셰이크",
+        "IPsec",
+        "SSL VPN"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "TLS 핸드셰이크은(는) 통신 전 보안 매개변수와 세션키를 협상하는 절차입니다.",
+        "distinction": "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "trap": "본문 암호화 단계와 핸드셰이크를 하나로 뭉치면 순서를 놓친다 협상·세션키 수립·인증서 확인이 나오면 TLS 핸드셰이크다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "tls_handshake",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_tls_handshake_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_tls_handshake",
+      "variation": 2,
+      "prompt": "다음 중 TLS 핸드셰이크에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키",
+        "IP 계층에서 통신 보호를 제공하는 프로토콜 집합",
+        "통신 전 보안 매개변수와 세션키를 협상하는 절차",
+        "웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "TLS 핸드셰이크은(는) 통신 전 보안 매개변수와 세션키를 협상하는 절차입니다.",
+        "distinction": "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "trap": "본문 암호화 단계와 핸드셰이크를 하나로 뭉치면 순서를 놓친다 협상·세션키 수립·인증서 확인이 나오면 TLS 핸드셰이크다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "tls_handshake",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_tls_handshake_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_tls_handshake",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+      "choices": [
+        "세션키",
+        "IPsec",
+        "SSL VPN",
+        "TLS 핸드셰이크"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "TLS 핸드셰이크은(는) 통신 전 보안 매개변수와 세션키를 협상하는 절차입니다.",
+        "distinction": "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "trap": "본문 암호화 단계와 핸드셰이크를 하나로 뭉치면 순서를 놓친다 협상·세션키 수립·인증서 확인이 나오면 TLS 핸드셰이크다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "tls_handshake",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_tls_handshake_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_tls_handshake",
+      "variation": 4,
+      "prompt": "다음 중 TLS 핸드셰이크과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "TLS 핸드셰이크은(는) 통신 전 보안 매개변수와 세션키를 협상하는 절차입니다.",
+        "distinction": "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "trap": "본문 암호화 단계와 핸드셰이크를 하나로 뭉치면 순서를 놓친다 협상·세션키 수립·인증서 확인이 나오면 TLS 핸드셰이크다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "tls_handshake",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_tls_handshake_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_tls_handshake",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n브라우저와 서버가 암호 스위트와 키를 협상해야 하는 상황",
+      "choices": [
+        "세션키",
+        "TLS 핸드셰이크",
+        "IPsec",
+        "SSL VPN"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "TLS 핸드셰이크은(는) 통신 전 보안 매개변수와 세션키를 협상하는 절차입니다.",
+        "distinction": "실제 데이터 전송은 세션 단계에서 이뤄지고 핸드셰이크는 준비 절차다",
+        "trap": "본문 암호화 단계와 핸드셰이크를 하나로 뭉치면 순서를 놓친다 협상·세션키 수립·인증서 확인이 나오면 TLS 핸드셰이크다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "tls_handshake",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_session_key_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_session_key",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키",
+      "choices": [
+        "IPsec",
+        "SSL VPN",
+        "세션키",
+        "키관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "세션키은(는) 한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키입니다.",
+        "distinction": "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "trap": "공개키만으로 모든 본문을 처리한다고 보면 현실 프로토콜 구조를 놓친다 실제 대용량 데이터 보호는 세션키가 맡는다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_key",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_session_key_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_session_key",
+      "variation": 2,
+      "prompt": "다음 중 세션키에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "IP 계층에서 통신 보호를 제공하는 프로토콜 집합",
+        "웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식",
+        "키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동",
+        "한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "세션키은(는) 한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키입니다.",
+        "distinction": "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "trap": "공개키만으로 모든 본문을 처리한다고 보면 현실 프로토콜 구조를 놓친다 실제 대용량 데이터 보호는 세션키가 맡는다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_key",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_session_key_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_session_key",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+      "choices": [
+        "세션키",
+        "IPsec",
+        "SSL VPN",
+        "키관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "세션키은(는) 한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키입니다.",
+        "distinction": "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "trap": "공개키만으로 모든 본문을 처리한다고 보면 현실 프로토콜 구조를 놓친다 실제 대용량 데이터 보호는 세션키가 맡는다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_key",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_session_key_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_session_key",
+      "variation": 4,
+      "prompt": "다음 중 세션키과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "세션키은(는) 한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키입니다.",
+        "distinction": "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "trap": "공개키만으로 모든 본문을 처리한다고 보면 현실 프로토콜 구조를 놓친다 실제 대용량 데이터 보호는 세션키가 맡는다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_key",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_session_key_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_session_key",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\nHTTPS 연결 후 대용량 본문을 빠르게 암호화해야 하는 상황",
+      "choices": [
+        "IPsec",
+        "SSL VPN",
+        "세션키",
+        "키관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "세션키은(는) 한 세션 동안만 사용하는 대칭키로 실제 데이터 암호화에 쓰이는 키입니다.",
+        "distinction": "공개키는 주로 세션키 교환에 쓰이고 본문 보호는 세션키 대칭 암호가 담당한다",
+        "trap": "공개키만으로 모든 본문을 처리한다고 보면 현실 프로토콜 구조를 놓친다 실제 대용량 데이터 보호는 세션키가 맡는다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_key",
+        "tls",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ipsec_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ipsec",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\nIP 계층에서 통신 보호를 제공하는 프로토콜 집합",
+      "choices": [
+        "SSL VPN",
+        "키관리",
+        "PKI",
+        "IPsec"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "IPsec은(는) IP 계층에서 통신 보호를 제공하는 프로토콜 집합입니다.",
+        "distinction": "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "trap": "브라우저만 있으면 접속 가능한 원격 근무 시나리오에 IPsec만 떠올리면 빗나갈 수 있다 터널·보안연합·IP 계층 단서가 있으면 IPsec이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ipsec",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ipsec_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ipsec",
+      "variation": 2,
+      "prompt": "다음 중 IPsec에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "IP 계층에서 통신 보호를 제공하는 프로토콜 집합",
+        "웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식",
+        "키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동",
+        "인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "IPsec은(는) IP 계층에서 통신 보호를 제공하는 프로토콜 집합입니다.",
+        "distinction": "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "trap": "브라우저만 있으면 접속 가능한 원격 근무 시나리오에 IPsec만 떠올리면 빗나갈 수 있다 터널·보안연합·IP 계층 단서가 있으면 IPsec이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ipsec",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ipsec_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ipsec",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+      "choices": [
+        "SSL VPN",
+        "IPsec",
+        "키관리",
+        "PKI"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "IPsec은(는) IP 계층에서 통신 보호를 제공하는 프로토콜 집합입니다.",
+        "distinction": "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "trap": "브라우저만 있으면 접속 가능한 원격 근무 시나리오에 IPsec만 떠올리면 빗나갈 수 있다 터널·보안연합·IP 계층 단서가 있으면 IPsec이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ipsec",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ipsec_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ipsec",
+      "variation": 4,
+      "prompt": "다음 중 IPsec과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "IPsec은(는) IP 계층에서 통신 보호를 제공하는 프로토콜 집합입니다.",
+        "distinction": "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "trap": "브라우저만 있으면 접속 가능한 원격 근무 시나리오에 IPsec만 떠올리면 빗나갈 수 있다 터널·보안연합·IP 계층 단서가 있으면 IPsec이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ipsec",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ipsec_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_ipsec",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n지사 간 터널을 네트워크 계층에서 안전하게 연결해야 하는 상황",
+      "choices": [
+        "SSL VPN",
+        "키관리",
+        "PKI",
+        "IPsec"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "IPsec은(는) IP 계층에서 통신 보호를 제공하는 프로토콜 집합입니다.",
+        "distinction": "애플리케이션별이 아니라 네트워크 계층에서 보호하는 점이 SSL VPN과 다르다",
+        "trap": "브라우저만 있으면 접속 가능한 원격 근무 시나리오에 IPsec만 떠올리면 빗나갈 수 있다 터널·보안연합·IP 계층 단서가 있으면 IPsec이다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ipsec",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ssl_vpn_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ssl_vpn",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식",
+      "choices": [
+        "SSL VPN",
+        "키관리",
+        "PKI",
+        "인증기관"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SSL VPN은(는) 웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식입니다.",
+        "distinction": "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "trap": "사이트 간 고정 터널 문제를 SSL VPN으로만 보면 구조가 맞지 않는다 브라우저 기반 원격접속은 SSL VPN과 잘 연결된다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssl_vpn",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ssl_vpn_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_ssl_vpn",
+      "variation": 2,
+      "prompt": "다음 중 SSL VPN에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동",
+        "웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식",
+        "인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계",
+        "사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SSL VPN은(는) 웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식입니다.",
+        "distinction": "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "trap": "사이트 간 고정 터널 문제를 SSL VPN으로만 보면 구조가 맞지 않는다 브라우저 기반 원격접속은 SSL VPN과 잘 연결된다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssl_vpn",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ssl_vpn_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ssl_vpn",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nIPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+      "choices": [
+        "키관리",
+        "PKI",
+        "SSL VPN",
+        "인증기관"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SSL VPN은(는) 웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식입니다.",
+        "distinction": "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "trap": "사이트 간 고정 터널 문제를 SSL VPN으로만 보면 구조가 맞지 않는다 브라우저 기반 원격접속은 SSL VPN과 잘 연결된다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssl_vpn",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ssl_vpn_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_ssl_vpn",
+      "variation": 4,
+      "prompt": "다음 중 SSL VPN과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SSL VPN은(는) 웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식입니다.",
+        "distinction": "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "trap": "사이트 간 고정 터널 문제를 SSL VPN으로만 보면 구조가 맞지 않는다 브라우저 기반 원격접속은 SSL VPN과 잘 연결된다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssl_vpn",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_ssl_vpn_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_ssl_vpn",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n재택근무자가 브라우저를 통해 내부 포털에 안전하게 접속해야 하는 상황",
+      "choices": [
+        "SSL VPN",
+        "키관리",
+        "PKI",
+        "인증기관"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SSL VPN은(는) 웹 브라우저나 전용 클라이언트에서 TLS 기반으로 원격 접속을 제공하는 VPN 방식입니다.",
+        "distinction": "IPsec이 네트워크 계층이면 SSL VPN은 애플리케이션 접근성이 좋은 편이다",
+        "trap": "사이트 간 고정 터널 문제를 SSL VPN으로만 보면 구조가 맞지 않는다 브라우저 기반 원격접속은 SSL VPN과 잘 연결된다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssl_vpn",
+        "vpn",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_key_management_q1",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_key_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동",
+      "choices": [
+        "PKI",
+        "키관리",
+        "인증기관",
+        "디지털 인증서"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "키관리은(는) 키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동입니다.",
+        "distinction": "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "trap": "알고리즘 강도만 보고 키관리 부실을 무시하면 기사형 문제에서 틀리기 쉽다 키는 만들고 끝나는 것이 아니라 수명주기 전체를 관리한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "key_management",
+        "key",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_key_management_q2",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_1",
+      "repeat_group": "module_04_pki_tls_vpn_key_management",
+      "variation": 2,
+      "prompt": "다음 중 키관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "인증서와 공개키를 발급·검증·폐기하는 공개키 기반의 신뢰 관리 체계",
+        "사용자와 서버의 공개키를 인증서 형태로 보증해 발급하는 신뢰 주체",
+        "키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동",
+        "주체 정보와 공개키를 담고 인증기관 서명으로 신뢰를 부여한 전자 문서"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "키관리은(는) 키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동입니다.",
+        "distinction": "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "trap": "알고리즘 강도만 보고 키관리 부실을 무시하면 기사형 문제에서 틀리기 쉽다 키는 만들고 끝나는 것이 아니라 수명주기 전체를 관리한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "key_management",
+        "key",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_key_management_q3",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_key_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+      "choices": [
+        "PKI",
+        "인증기관",
+        "디지털 인증서",
+        "키관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "키관리은(는) 키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동입니다.",
+        "distinction": "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "trap": "알고리즘 강도만 보고 키관리 부실을 무시하면 기사형 문제에서 틀리기 쉽다 키는 만들고 끝나는 것이 아니라 수명주기 전체를 관리한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "key_management",
+        "key",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_key_management_q4",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_2",
+      "repeat_group": "module_04_pki_tls_vpn_key_management",
+      "variation": 4,
+      "prompt": "다음 중 키관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "단일 인증서 자체가 아니라 발급과 검증 절차 전체를 다루는 체계다",
+        "등록기관은 신청을 확인하고 CA는 실제 발급 서명을 수행한다",
+        "공개키 자체와 달리 신원 정보와 발급자 서명이 함께 포함된다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "키관리은(는) 키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동입니다.",
+        "distinction": "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "trap": "알고리즘 강도만 보고 키관리 부실을 무시하면 기사형 문제에서 틀리기 쉽다 키는 만들고 끝나는 것이 아니라 수명주기 전체를 관리한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "key_management",
+        "key",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_04_pki_tls_vpn_key_management_q5",
+      "module_id": "module_04_pki_tls_vpn",
+      "stage_id": "stage_3",
+      "repeat_group": "module_04_pki_tls_vpn_key_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n암호키를 주기적으로 교체하고 접근 권한을 제한해야 하는 상황",
+      "choices": [
+        "PKI",
+        "키관리",
+        "인증기관",
+        "디지털 인증서"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "키관리은(는) 키 생성·분배·저장·교체·폐기까지 키 생명주기를 통제하는 활동입니다.",
+        "distinction": "암호 알고리즘이 강해도 키관리가 약하면 전체 보호 수준이 무너진다",
+        "trap": "알고리즘 강도만 보고 키관리 부실을 무시하면 기사형 문제에서 틀리기 쉽다 키는 만들고 끝나는 것이 아니라 수명주기 전체를 관리한다",
+        "next_variation": "PKI·인증서·TLS·VPN·키관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "key_management",
+        "key",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    }
+  ]
+}

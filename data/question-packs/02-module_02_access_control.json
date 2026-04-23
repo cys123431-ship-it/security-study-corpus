@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_02_access_control",
+  "title": "인증·인가·계정관리·접근통제",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_02_access_control_identification_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_identification",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계",
+      "choices": [
+        "인증",
+        "인가",
+        "식별",
+        "계정관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "식별은(는) 시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계입니다.",
+        "distinction": "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "trap": "로그인 전체 과정을 식별 하나로 뭉뚱그리면 단계 구분 문제가 틀리기 쉽다 ID 제시는 식별, 비밀번호 검사는 인증으로 나눈다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "identification",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_identification_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_identification",
+      "variation": 2,
+      "prompt": "다음 중 식별에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계",
+        "인증된 사용자에게 허용할 자원과 행위를 결정하는 단계",
+        "계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동",
+        "시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "식별은(는) 시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계입니다.",
+        "distinction": "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "trap": "로그인 전체 과정을 식별 하나로 뭉뚱그리면 단계 구분 문제가 틀리기 쉽다 ID 제시는 식별, 비밀번호 검사는 인증으로 나눈다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "identification",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_identification_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_identification",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+      "choices": [
+        "식별",
+        "인증",
+        "인가",
+        "계정관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "식별은(는) 시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계입니다.",
+        "distinction": "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "trap": "로그인 전체 과정을 식별 하나로 뭉뚱그리면 단계 구분 문제가 틀리기 쉽다 ID 제시는 식별, 비밀번호 검사는 인증으로 나눈다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "identification",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_identification_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_identification",
+      "variation": 4,
+      "prompt": "다음 중 식별과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "식별은(는) 시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계입니다.",
+        "distinction": "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "trap": "로그인 전체 과정을 식별 하나로 뭉뚱그리면 단계 구분 문제가 틀리기 쉽다 ID 제시는 식별, 비밀번호 검사는 인증으로 나눈다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "identification",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_identification_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_identification",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인 화면에서 사용자 ID를 먼저 입력하게 하는 상황",
+      "choices": [
+        "인증",
+        "인가",
+        "식별",
+        "계정관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "식별은(는) 시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계입니다.",
+        "distinction": "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "trap": "로그인 전체 과정을 식별 하나로 뭉뚱그리면 단계 구분 문제가 틀리기 쉽다 ID 제시는 식별, 비밀번호 검사는 인증으로 나눈다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "identification",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authentication_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_authentication",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계",
+      "choices": [
+        "인가",
+        "계정관리",
+        "최소권한",
+        "인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인증은(는) 자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계입니다.",
+        "distinction": "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 혼동한다 본인 확인이 보이면 인증을 먼저 떠올린다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authentication_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_authentication",
+      "variation": 2,
+      "prompt": "다음 중 인증에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계",
+        "인증된 사용자에게 허용할 자원과 행위를 결정하는 단계",
+        "계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동",
+        "업무 수행에 필요한 범위까지만 권한을 부여하는 원칙"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인증은(는) 자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계입니다.",
+        "distinction": "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 혼동한다 본인 확인이 보이면 인증을 먼저 떠올린다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authentication_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_authentication",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+      "choices": [
+        "인가",
+        "인증",
+        "계정관리",
+        "최소권한"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인증은(는) 자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계입니다.",
+        "distinction": "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 혼동한다 본인 확인이 보이면 인증을 먼저 떠올린다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authentication_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_authentication",
+      "variation": 4,
+      "prompt": "다음 중 인증과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "인증은(는) 자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계입니다.",
+        "distinction": "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 혼동한다 본인 확인이 보이면 인증을 먼저 떠올린다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authentication_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_authentication",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n비밀번호와 OTP를 함께 확인해 본인임을 증명하게 하는 상황",
+      "choices": [
+        "인가",
+        "계정관리",
+        "최소권한",
+        "인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인증은(는) 자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계입니다.",
+        "distinction": "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 혼동한다 본인 확인이 보이면 인증을 먼저 떠올린다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authorization_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_authorization",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n인증된 사용자에게 허용할 자원과 행위를 결정하는 단계",
+      "choices": [
+        "인가",
+        "계정관리",
+        "최소권한",
+        "직무분리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인가은(는) 인증된 사용자에게 허용할 자원과 행위를 결정하는 단계입니다.",
+        "distinction": "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "trap": "관리자 계정으로 로그인했다고 해서 모든 인가 정책이 자동으로 같아지는 것은 아니다 권한 부여·메뉴 제한은 인가 키워드다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authorization_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_authorization",
+      "variation": 2,
+      "prompt": "다음 중 인가에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동",
+        "인증된 사용자에게 허용할 자원과 행위를 결정하는 단계",
+        "업무 수행에 필요한 범위까지만 권한을 부여하는 원칙",
+        "하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인가은(는) 인증된 사용자에게 허용할 자원과 행위를 결정하는 단계입니다.",
+        "distinction": "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "trap": "관리자 계정으로 로그인했다고 해서 모든 인가 정책이 자동으로 같아지는 것은 아니다 권한 부여·메뉴 제한은 인가 키워드다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authorization_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_authorization",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+      "choices": [
+        "계정관리",
+        "최소권한",
+        "인가",
+        "직무분리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "인가은(는) 인증된 사용자에게 허용할 자원과 행위를 결정하는 단계입니다.",
+        "distinction": "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "trap": "관리자 계정으로 로그인했다고 해서 모든 인가 정책이 자동으로 같아지는 것은 아니다 권한 부여·메뉴 제한은 인가 키워드다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authorization_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_authorization",
+      "variation": 4,
+      "prompt": "다음 중 인가과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "인증은 신원을 증명하고 인가는 행위 범위를 부여한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인가은(는) 인증된 사용자에게 허용할 자원과 행위를 결정하는 단계입니다.",
+        "distinction": "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "trap": "관리자 계정으로 로그인했다고 해서 모든 인가 정책이 자동으로 같아지는 것은 아니다 권한 부여·메뉴 제한은 인가 키워드다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_authorization_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_authorization",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n팀장만 결재 메뉴를 열 수 있도록 역할별 메뉴를 분리하는 상황",
+      "choices": [
+        "인가",
+        "계정관리",
+        "최소권한",
+        "직무분리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인가은(는) 인증된 사용자에게 허용할 자원과 행위를 결정하는 단계입니다.",
+        "distinction": "인증은 신원을 증명하고 인가는 행위 범위를 부여한다",
+        "trap": "관리자 계정으로 로그인했다고 해서 모든 인가 정책이 자동으로 같아지는 것은 아니다 권한 부여·메뉴 제한은 인가 키워드다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "aaa",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_account_management_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_account_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동",
+      "choices": [
+        "최소권한",
+        "계정관리",
+        "직무분리",
+        "DAC"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "계정관리은(는) 계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동입니다.",
+        "distinction": "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "trap": "권한 검토 문제를 계정관리 하나로만 보면 접근통제 원칙을 놓친다 입·퇴사, 휴면, 비활성화가 보이면 계정관리다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_management",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_account_management_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_account_management",
+      "variation": 2,
+      "prompt": "다음 중 계정관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "업무 수행에 필요한 범위까지만 권한을 부여하는 원칙",
+        "하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙",
+        "계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동",
+        "객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "계정관리은(는) 계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동입니다.",
+        "distinction": "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "trap": "권한 검토 문제를 계정관리 하나로만 보면 접근통제 원칙을 놓친다 입·퇴사, 휴면, 비활성화가 보이면 계정관리다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_management",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_account_management_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_account_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+      "choices": [
+        "최소권한",
+        "직무분리",
+        "DAC",
+        "계정관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "계정관리은(는) 계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동입니다.",
+        "distinction": "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "trap": "권한 검토 문제를 계정관리 하나로만 보면 접근통제 원칙을 놓친다 입·퇴사, 휴면, 비활성화가 보이면 계정관리다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_management",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_account_management_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_account_management",
+      "variation": 4,
+      "prompt": "다음 중 계정관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "계정관리은(는) 계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동입니다.",
+        "distinction": "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "trap": "권한 검토 문제를 계정관리 하나로만 보면 접근통제 원칙을 놓친다 입·퇴사, 휴면, 비활성화가 보이면 계정관리다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_management",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_account_management_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_account_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n퇴직자 계정을 즉시 잠그고 공유 계정 사용을 줄여야 하는 상황",
+      "choices": [
+        "최소권한",
+        "계정관리",
+        "직무분리",
+        "DAC"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "계정관리은(는) 계정 생성·변경·휴면·폐기 등 계정 생명주기를 통제하는 활동입니다.",
+        "distinction": "접근통제가 현재 권한을 다룬다면 계정관리는 계정 전체 수명주기를 다룬다",
+        "trap": "권한 검토 문제를 계정관리 하나로만 보면 접근통제 원칙을 놓친다 입·퇴사, 휴면, 비활성화가 보이면 계정관리다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_management",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_least_privilege_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_least_privilege",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n업무 수행에 필요한 범위까지만 권한을 부여하는 원칙",
+      "choices": [
+        "직무분리",
+        "DAC",
+        "최소권한",
+        "MAC"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "최소권한은(는) 업무 수행에 필요한 범위까지만 권한을 부여하는 원칙입니다.",
+        "distinction": "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "trap": "담당자가 많다는 이유만으로 직무분리와 최소권한을 같은 개념으로 보면 안 된다 권한을 '적게' 주는 표현은 최소권한으로 정리한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "least_privilege",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_least_privilege_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_least_privilege",
+      "variation": 2,
+      "prompt": "다음 중 최소권한에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙",
+        "객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델",
+        "보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델",
+        "업무 수행에 필요한 범위까지만 권한을 부여하는 원칙"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "최소권한은(는) 업무 수행에 필요한 범위까지만 권한을 부여하는 원칙입니다.",
+        "distinction": "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "trap": "담당자가 많다는 이유만으로 직무분리와 최소권한을 같은 개념으로 보면 안 된다 권한을 '적게' 주는 표현은 최소권한으로 정리한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "least_privilege",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_least_privilege_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_least_privilege",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+      "choices": [
+        "최소권한",
+        "직무분리",
+        "DAC",
+        "MAC"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "최소권한은(는) 업무 수행에 필요한 범위까지만 권한을 부여하는 원칙입니다.",
+        "distinction": "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "trap": "담당자가 많다는 이유만으로 직무분리와 최소권한을 같은 개념으로 보면 안 된다 권한을 '적게' 주는 표현은 최소권한으로 정리한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "least_privilege",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_least_privilege_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_least_privilege",
+      "variation": 4,
+      "prompt": "다음 중 최소권한과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "소유자 재량보다 분류체계와 보안 레이블이 우선한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "최소권한은(는) 업무 수행에 필요한 범위까지만 권한을 부여하는 원칙입니다.",
+        "distinction": "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "trap": "담당자가 많다는 이유만으로 직무분리와 최소권한을 같은 개념으로 보면 안 된다 권한을 '적게' 주는 표현은 최소권한으로 정리한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "least_privilege",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_least_privilege_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_least_privilege",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n운영 담당자에게 서버 재시작만 허용하고 보안 정책 변경 권한은 주지 않는 상황",
+      "choices": [
+        "직무분리",
+        "DAC",
+        "최소권한",
+        "MAC"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "최소권한은(는) 업무 수행에 필요한 범위까지만 권한을 부여하는 원칙입니다.",
+        "distinction": "직무분리는 역할을 나누는 것이고 최소권한은 각 역할 권한량을 줄이는 원칙이다",
+        "trap": "담당자가 많다는 이유만으로 직무분리와 최소권한을 같은 개념으로 보면 안 된다 권한을 '적게' 주는 표현은 최소권한으로 정리한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "least_privilege",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_separation_of_duties_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_separation_of_duties",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙",
+      "choices": [
+        "DAC",
+        "MAC",
+        "RBAC",
+        "직무분리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "직무분리은(는) 하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙입니다.",
+        "distinction": "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "trap": "권한이 적다는 사실만으로 직무분리라고 답하면 틀릴 수 있다 승인·검토·실행 분리는 직무분리로 기억한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "separation_of_duties",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_separation_of_duties_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_separation_of_duties",
+      "variation": 2,
+      "prompt": "다음 중 직무분리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙",
+        "객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델",
+        "보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델",
+        "사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "직무분리은(는) 하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙입니다.",
+        "distinction": "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "trap": "권한이 적다는 사실만으로 직무분리라고 답하면 틀릴 수 있다 승인·검토·실행 분리는 직무분리로 기억한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "separation_of_duties",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_separation_of_duties_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_separation_of_duties",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+      "choices": [
+        "DAC",
+        "직무분리",
+        "MAC",
+        "RBAC"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "직무분리은(는) 하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙입니다.",
+        "distinction": "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "trap": "권한이 적다는 사실만으로 직무분리라고 답하면 틀릴 수 있다 승인·검토·실행 분리는 직무분리로 기억한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "separation_of_duties",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_separation_of_duties_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_separation_of_duties",
+      "variation": 4,
+      "prompt": "다음 중 직무분리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "직무분리은(는) 하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙입니다.",
+        "distinction": "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "trap": "권한이 적다는 사실만으로 직무분리라고 답하면 틀릴 수 있다 승인·검토·실행 분리는 직무분리로 기억한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "separation_of_duties",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_separation_of_duties_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_separation_of_duties",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n개발자가 배포 승인까지 단독으로 처리하지 못하게 역할을 분리하는 상황",
+      "choices": [
+        "DAC",
+        "MAC",
+        "RBAC",
+        "직무분리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "직무분리은(는) 하나의 중요한 업무를 여러 역할로 분할해 상호 견제하도록 하는 원칙입니다.",
+        "distinction": "최소권한이 권한량을 줄이는 원칙이라면 직무분리는 역할을 쪼개는 통제다",
+        "trap": "권한이 적다는 사실만으로 직무분리라고 답하면 틀릴 수 있다 승인·검토·실행 분리는 직무분리로 기억한다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "separation_of_duties",
+        "principle",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_dac_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_dac",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델",
+      "choices": [
+        "DAC",
+        "MAC",
+        "RBAC",
+        "다중요소인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DAC은(는) 객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델입니다.",
+        "distinction": "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "trap": "중앙 분류체계가 있는 문제를 DAC로 답하면 MAC와 반대로 가게 된다 소유자 재량이라는 표현이 보이면 DAC를 우선 본다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_dac_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_dac",
+      "variation": 2,
+      "prompt": "다음 중 DAC에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델",
+        "객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델",
+        "사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델",
+        "서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DAC은(는) 객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델입니다.",
+        "distinction": "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "trap": "중앙 분류체계가 있는 문제를 DAC로 답하면 MAC와 반대로 가게 된다 소유자 재량이라는 표현이 보이면 DAC를 우선 본다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_dac_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_dac",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+      "choices": [
+        "MAC",
+        "RBAC",
+        "DAC",
+        "다중요소인증"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "DAC은(는) 객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델입니다.",
+        "distinction": "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "trap": "중앙 분류체계가 있는 문제를 DAC로 답하면 MAC와 반대로 가게 된다 소유자 재량이라는 표현이 보이면 DAC를 우선 본다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_dac_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_dac",
+      "variation": 4,
+      "prompt": "다음 중 DAC과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "DAC은(는) 객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델입니다.",
+        "distinction": "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "trap": "중앙 분류체계가 있는 문제를 DAC로 답하면 MAC와 반대로 가게 된다 소유자 재량이라는 표현이 보이면 DAC를 우선 본다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_dac_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_dac",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n파일 소유자가 직접 읽기 권한을 부여하고 회수하는 상황",
+      "choices": [
+        "DAC",
+        "MAC",
+        "RBAC",
+        "다중요소인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DAC은(는) 객체 소유자 재량으로 접근 권한을 설정하는 임의적 접근통제 모델입니다.",
+        "distinction": "중앙 강제 정책보다 소유자 재량이 큰 모델이라는 점이 MAC와 다르다",
+        "trap": "중앙 분류체계가 있는 문제를 DAC로 답하면 MAC와 반대로 가게 된다 소유자 재량이라는 표현이 보이면 DAC를 우선 본다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mac_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_mac",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델",
+      "choices": [
+        "RBAC",
+        "MAC",
+        "다중요소인증",
+        "식별"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "MAC은(는) 보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델입니다.",
+        "distinction": "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "trap": "역할 기반 배정이 나오는데 MAC를 고르면 RBAC와 헷갈린 것이다 기밀 등급·강제 정책은 MAC 핵심 단서다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mac_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_mac",
+      "variation": 2,
+      "prompt": "다음 중 MAC에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델",
+        "서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식",
+        "보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델",
+        "시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "MAC은(는) 보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델입니다.",
+        "distinction": "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "trap": "역할 기반 배정이 나오는데 MAC를 고르면 RBAC와 헷갈린 것이다 기밀 등급·강제 정책은 MAC 핵심 단서다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mac_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_mac",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+      "choices": [
+        "RBAC",
+        "다중요소인증",
+        "식별",
+        "MAC"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "MAC은(는) 보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델입니다.",
+        "distinction": "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "trap": "역할 기반 배정이 나오는데 MAC를 고르면 RBAC와 헷갈린 것이다 기밀 등급·강제 정책은 MAC 핵심 단서다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mac_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_mac",
+      "variation": 4,
+      "prompt": "다음 중 MAC과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "MAC은(는) 보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델입니다.",
+        "distinction": "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "trap": "역할 기반 배정이 나오는데 MAC를 고르면 RBAC와 헷갈린 것이다 기밀 등급·강제 정책은 MAC 핵심 단서다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mac_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_mac",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n군사망에서 기밀 등급에 따라 접근을 통제하는 상황",
+      "choices": [
+        "RBAC",
+        "MAC",
+        "다중요소인증",
+        "식별"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "MAC은(는) 보안 등급과 레이블에 따라 중앙 정책으로 강제하는 접근통제 모델입니다.",
+        "distinction": "소유자 재량보다 분류체계와 보안 레이블이 우선한다",
+        "trap": "역할 기반 배정이 나오는데 MAC를 고르면 RBAC와 헷갈린 것이다 기밀 등급·강제 정책은 MAC 핵심 단서다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_rbac_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_rbac",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델",
+      "choices": [
+        "다중요소인증",
+        "식별",
+        "RBAC",
+        "인증"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "RBAC은(는) 사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델입니다.",
+        "distinction": "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "trap": "접근제어목록이 있다는 이유만으로 ACL과 RBAC를 같은 것으로 보면 안 된다 역할 묶음으로 권한을 관리하면 RBAC다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rbac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_rbac_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_rbac",
+      "variation": 2,
+      "prompt": "다음 중 RBAC에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식",
+        "시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계",
+        "자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계",
+        "사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "RBAC은(는) 사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델입니다.",
+        "distinction": "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "trap": "접근제어목록이 있다는 이유만으로 ACL과 RBAC를 같은 것으로 보면 안 된다 역할 묶음으로 권한을 관리하면 RBAC다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rbac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_rbac_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_rbac",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nDAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+      "choices": [
+        "RBAC",
+        "다중요소인증",
+        "식별",
+        "인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "RBAC은(는) 사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델입니다.",
+        "distinction": "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "trap": "접근제어목록이 있다는 이유만으로 ACL과 RBAC를 같은 것으로 보면 안 된다 역할 묶음으로 권한을 관리하면 RBAC다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rbac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_rbac_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_rbac",
+      "variation": 4,
+      "prompt": "다음 중 RBAC과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "RBAC은(는) 사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델입니다.",
+        "distinction": "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "trap": "접근제어목록이 있다는 이유만으로 ACL과 RBAC를 같은 것으로 보면 안 된다 역할 묶음으로 권한을 관리하면 RBAC다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rbac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_rbac_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_rbac",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n부서 이동이 잦아도 역할만 바꾸면 권한을 일괄 변경할 수 있게 하는 상황",
+      "choices": [
+        "다중요소인증",
+        "식별",
+        "RBAC",
+        "인증"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "RBAC은(는) 사용자에게 직접 권한을 주기보다 역할에 권한을 묶어 배정하는 모델입니다.",
+        "distinction": "DAC는 소유자 재량, MAC는 등급 중심, RBAC는 역할 묶음 중심이다",
+        "trap": "접근제어목록이 있다는 이유만으로 ACL과 RBAC를 같은 것으로 보면 안 된다 역할 묶음으로 권한을 관리하면 RBAC다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rbac",
+        "model",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mfa_q1",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_mfa",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식",
+      "choices": [
+        "식별",
+        "인증",
+        "인가",
+        "다중요소인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "다중요소인증은(는) 서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식입니다.",
+        "distinction": "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "trap": "인증 횟수가 여러 번이라는 이유만으로 무조건 다중요소라고 판단하면 오답이다 지식·소지·생체 중 둘 이상이면 다중요소인증이다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mfa",
+        "aaa",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mfa_q2",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_1",
+      "repeat_group": "module_02_access_control_mfa",
+      "variation": 2,
+      "prompt": "다음 중 다중요소인증에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식",
+        "시스템이 사용자를 구분하기 위해 ID와 같은 식별자를 제시하게 하는 단계",
+        "자신이 주장하는 신원이 맞는지 비밀번호나 토큰 등으로 검증하는 단계",
+        "인증된 사용자에게 허용할 자원과 행위를 결정하는 단계"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "다중요소인증은(는) 서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식입니다.",
+        "distinction": "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "trap": "인증 횟수가 여러 번이라는 이유만으로 무조건 다중요소라고 판단하면 오답이다 지식·소지·생체 중 둘 이상이면 다중요소인증이다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mfa",
+        "aaa",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mfa_q3",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_mfa",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+      "choices": [
+        "식별",
+        "다중요소인증",
+        "인증",
+        "인가"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "다중요소인증은(는) 서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식입니다.",
+        "distinction": "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "trap": "인증 횟수가 여러 번이라는 이유만으로 무조건 다중요소라고 판단하면 오답이다 지식·소지·생체 중 둘 이상이면 다중요소인증이다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mfa",
+        "aaa",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mfa_q4",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_2",
+      "repeat_group": "module_02_access_control_mfa",
+      "variation": 4,
+      "prompt": "다음 중 다중요소인증과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인증은 신원 진위를 검증하고 식별은 어떤 주체인지 이름표를 붙이는 단계다",
+        "식별 다음에 수행되며 인가 이전 단계에서 신원 진위를 확인한다",
+        "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "인증은 신원을 증명하고 인가는 행위 범위를 부여한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "다중요소인증은(는) 서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식입니다.",
+        "distinction": "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "trap": "인증 횟수가 여러 번이라는 이유만으로 무조건 다중요소라고 판단하면 오답이다 지식·소지·생체 중 둘 이상이면 다중요소인증이다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mfa",
+        "aaa",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_02_access_control_mfa_q5",
+      "module_id": "module_02_access_control",
+      "stage_id": "stage_3",
+      "repeat_group": "module_02_access_control_mfa",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n비밀번호와 모바일 OTP를 함께 요구하는 상황",
+      "choices": [
+        "식별",
+        "인증",
+        "인가",
+        "다중요소인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "다중요소인증은(는) 서로 다른 유형의 인증 요소를 둘 이상 결합하는 인증 방식입니다.",
+        "distinction": "비밀번호 두 개는 같은 지식 요소라 다중요소가 아니라 다중단계에 가깝다",
+        "trap": "인증 횟수가 여러 번이라는 이유만으로 무조건 다중요소라고 판단하면 오답이다 지식·소지·생체 중 둘 이상이면 다중요소인증이다",
+        "next_variation": "인증·인가·계정관리·접근통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "mfa",
+        "aaa",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 자료를 토대로 재구성한 자체 생성"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "version": "2.0.0",
+  "generated_at": "2026-04-22T08:58:28.388Z",
+  "total_modules": 20,
+  "total_questions": 1000,
+  "mock_presets": [
+    25,
+    50
+  ],
+  "packs": [
+    {
+      "module_id": "module_01_cia",
+      "title": "CIA/보안 기본 목표",
+      "pack_path": "data/question-packs/01-module_01_cia.json",
+      "question_count": 50,
+      "checksum": "dc12d077cc37d4967a696cb1300db420d27346b43ac9421a71f22ddaba52c9b5",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ]
+    },
+    {
+      "module_id": "module_02_access_control",
+      "title": "인증·인가·계정관리·접근통제",
+      "pack_path": "data/question-packs/02-module_02_access_control.json",
+      "question_count": 50,
+      "checksum": "e6198c790083ac70b5e7e3c6d3440c346fb9f0e04ab1b3fce1635114aea37a6c",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_03_crypto_core",
+      "title": "대칭키·공개키·해시·전자서명",
+      "pack_path": "data/question-packs/03-module_03_crypto_core.json",
+      "question_count": 50,
+      "checksum": "de75d0b3fd662c5267324b086c8ad0b91d93f56710942ebee21e43e2369e9568",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "CPPG"
+      ]
+    },
+    {
+      "module_id": "module_04_pki_tls_vpn",
+      "title": "PKI·인증서·TLS·VPN·키관리",
+      "pack_path": "data/question-packs/04-module_04_pki_tls_vpn.json",
+      "question_count": 50,
+      "checksum": "0f3f4662a72115fc417e0054b444880eeb9ff6cb28ee2defe65be79c05aa6d04",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_05_system_security",
+      "title": "운영체제/시스템 보안 기초",
+      "pack_path": "data/question-packs/05-module_05_system_security.json",
+      "question_count": 50,
+      "checksum": "9593b66ebca0dee299b3c1f191f0e8238822d7c0f3d30c253a7a7f865a1112d2",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_06_system_hardening",
+      "title": "시스템 강화·로그·권한·취약점 관리",
+      "pack_path": "data/question-packs/06-module_06_system_hardening.json",
+      "question_count": 50,
+      "checksum": "ffa877f762f9d831a9840df3d041a0768be97c77fb7225c14078f23a82e483c8",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ]
+    },
+    {
+      "module_id": "module_07_network_foundation",
+      "title": "네트워크 기초·TCP/IP·핵심 프로토콜",
+      "pack_path": "data/question-packs/07-module_07_network_foundation.json",
+      "question_count": 50,
+      "checksum": "aff2a711df76ae6993af9f4471bf17b92c0cc7115301a7f08d82197a098dfd35",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_08_network_defense",
+      "title": "네트워크 공격과 방어 장비",
+      "pack_path": "data/question-packs/08-module_08_network_defense.json",
+      "question_count": 50,
+      "checksum": "305f6305bf29cbdd4251cb8f8b2b382414ec5f1aed4adfc948db97b687cffb9f",
+      "difficulty_span": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ]
+    },
+    {
+      "module_id": "module_09_web_foundation",
+      "title": "웹 구조·세션·인증·쿠키·SOP/CORS",
+      "pack_path": "data/question-packs/09-module_09_web_foundation.json",
+      "question_count": 50,
+      "checksum": "63048ad819576e43416dbb0ad0b7fe2e2a7cdd478ae76d2cf64f362293d88b16",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_10_web_vulns",
+      "title": "웹 취약점과 대응",
+      "pack_path": "data/question-packs/10-module_10_web_vulns.json",
+      "question_count": 50,
+      "checksum": "25d81fe6364b8aa0083e9a272b2f814dd1f294d76bc7621bee2668001cd16507",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_11_secure_development",
+      "title": "애플리케이션 보안·보안 개발",
+      "pack_path": "data/question-packs/11-module_11_secure_development.json",
+      "question_count": 50,
+      "checksum": "beb1adea5e47c1df77953472d9f75ba89de58ca4acdf754f2ae5862cfed811ec",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_12_malware_endpoint",
+      "title": "악성코드·엔드포인트 위협",
+      "pack_path": "data/question-packs/12-module_12_malware_endpoint.json",
+      "question_count": 50,
+      "checksum": "2e862732abfecad500fed5936b631699f44532a1affd3e2437c1c573e8be7cd7",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ]
+    },
+    {
+      "module_id": "module_13_incident_response",
+      "title": "침해사고 대응·포렌식·복구",
+      "pack_path": "data/question-packs/13-module_13_incident_response.json",
+      "question_count": 50,
+      "checksum": "ac962bd0470555fd9d6767038b4c43d068f213b6d64c98f117a81a78acb954a4",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_14_security_operations",
+      "title": "보안 운영·모니터링·백업·BCP",
+      "pack_path": "data/question-packs/14-module_14_security_operations.json",
+      "question_count": 50,
+      "checksum": "c2925f2a65c93bd73c7f82e3402c0d3d83c33a81a225f9d9302f52dcacb79f76",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_15_risk_management",
+      "title": "위험관리·자산/위협/취약점·통제",
+      "pack_path": "data/question-packs/15-module_15_risk_management.json",
+      "question_count": 50,
+      "checksum": "b95f32f9c6a151b47526c0bb4a715e56a8ecdae86b31cc5276d0112c0e42a05e",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ]
+    },
+    {
+      "module_id": "module_16_isms_governance",
+      "title": "ISMS-P·거버넌스·정책·감사",
+      "pack_path": "data/question-packs/16-module_16_isms_governance.json",
+      "question_count": 50,
+      "checksum": "4f12622dffdce41b25c9772d74ecea19737dbbfbe39f6b997de2fec96e67c161",
+      "difficulty_span": [
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_17_privacy_lifecycle",
+      "title": "개인정보 처리단계·정보주체 권리",
+      "pack_path": "data/question-packs/17-module_17_privacy_lifecycle.json",
+      "question_count": 50,
+      "checksum": "0b63a3ccddd3b2de71827e5b11b1e670f6eb0bb9041a36b2d67f5f28a316a4a3",
+      "difficulty_span": [
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_18_privacy_controls",
+      "title": "개인정보 안전성 확보조치·가명정보·국외이전",
+      "pack_path": "data/question-packs/18-module_18_privacy_controls.json",
+      "question_count": 50,
+      "checksum": "0421213f2ab63be0979ede3f42d2c51182758c667fab38551f15b3788b2ec32f",
+      "difficulty_span": [
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ]
+    },
+    {
+      "module_id": "module_19_public_service_core",
+      "title": "공무원 정보보호론 핵심암기형 종합",
+      "pack_path": "data/question-packs/19-module_19_public_service_core.json",
+      "question_count": 50,
+      "checksum": "433e0a70526eec4094451b7aa5591b96d45531bacb6be04e4a3ac98e154aaef6",
+      "difficulty_span": [
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ]
+    },
+    {
+      "module_id": "module_20_integrated_mock",
+      "title": "기사 이상 난도 통합 실전 모의",
+      "pack_path": "data/question-packs/20-module_20_integrated_mock.json",
+      "question_count": 50,
+      "checksum": "4a3478f17c170932d0ec1a8cd0692e18867a9cd33e25cd5ca1475380d30fa412",
+      "difficulty_span": [
+        "advanced",
+        "expert"
+      ],
+      "related_exams": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ]
+    }
+  ],
+  "legacy_collections": [
+    {
+      "label": "공무원/공개자료 메타데이터",
+      "path": "data/public-service-tracks.json",
+      "note": "기존에 수집한 공개 기출/공개자료 메타데이터는 유지합니다."
+    },
+    {
+      "label": "보안 시험 메타데이터",
+      "path": "data/security-exams.json",
+      "note": "기존 시험군 및 공개 아카이브 경로 메타데이터를 유지합니다."
+    },
+    {
+      "label": "기존 반복 드릴",
+      "path": "data/concept-drills.json",
+      "note": "이전 기초 드릴 데이터는 별도 파일로 보존합니다."
+    },
+    {
+      "label": "기존 확장 드릴",
+      "path": "data/concept-drills-extended.json",
+      "note": "이전 확장 드릴 데이터도 보존합니다."
+    }
+  ]
+}

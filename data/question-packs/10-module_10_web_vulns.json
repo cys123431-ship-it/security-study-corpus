@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_10_web_vulns",
+  "title": "웹 취약점과 대응",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_10_web_vulns_sqli_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_sqli",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점",
+      "choices": [
+        "XSS",
+        "CSRF",
+        "SQL Injection",
+        "SSRF"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SQL Injection은(는) 입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점입니다.",
+        "distinction": "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "trap": "단순 특수문자 필터만으로 충분하다고 보면 Prepared Statement 원칙을 놓친다 쿼리 구조 오염은 SQL Injection이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sqli",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_sqli_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_sqli",
+      "variation": 2,
+      "prompt": "다음 중 SQL Injection에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점",
+        "사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격",
+        "서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점",
+        "입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SQL Injection은(는) 입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점입니다.",
+        "distinction": "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "trap": "단순 특수문자 필터만으로 충분하다고 보면 Prepared Statement 원칙을 놓친다 쿼리 구조 오염은 SQL Injection이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sqli",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_sqli_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_sqli",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+      "choices": [
+        "SQL Injection",
+        "XSS",
+        "CSRF",
+        "SSRF"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SQL Injection은(는) 입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점입니다.",
+        "distinction": "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "trap": "단순 특수문자 필터만으로 충분하다고 보면 Prepared Statement 원칙을 놓친다 쿼리 구조 오염은 SQL Injection이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sqli",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_sqli_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_sqli",
+      "variation": 4,
+      "prompt": "다음 중 SQL Injection과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SQL Injection은(는) 입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점입니다.",
+        "distinction": "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "trap": "단순 특수문자 필터만으로 충분하다고 보면 Prepared Statement 원칙을 놓친다 쿼리 구조 오염은 SQL Injection이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sqli",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_sqli_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_sqli",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인 입력란에 조작한 문자열로 인증을 우회하려는 상황",
+      "choices": [
+        "XSS",
+        "CSRF",
+        "SQL Injection",
+        "SSRF"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SQL Injection은(는) 입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점입니다.",
+        "distinction": "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "trap": "단순 특수문자 필터만으로 충분하다고 보면 Prepared Statement 원칙을 놓친다 쿼리 구조 오염은 SQL Injection이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sqli",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_xss_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_xss",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점",
+      "choices": [
+        "CSRF",
+        "SSRF",
+        "위험한 파일 업로드",
+        "XSS"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "XSS은(는) 검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점입니다.",
+        "distinction": "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "trap": "입력 검증만 강조하고 출력 인코딩을 빼면 방어 설명이 불완전해진다 브라우저 스크립트 실행이면 XSS다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "xss",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_xss_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_xss",
+      "variation": 2,
+      "prompt": "다음 중 XSS에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점",
+        "사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격",
+        "서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점",
+        "업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "XSS은(는) 검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점입니다.",
+        "distinction": "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "trap": "입력 검증만 강조하고 출력 인코딩을 빼면 방어 설명이 불완전해진다 브라우저 스크립트 실행이면 XSS다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "xss",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_xss_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_xss",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+      "choices": [
+        "CSRF",
+        "XSS",
+        "SSRF",
+        "위험한 파일 업로드"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "XSS은(는) 검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점입니다.",
+        "distinction": "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "trap": "입력 검증만 강조하고 출력 인코딩을 빼면 방어 설명이 불완전해진다 브라우저 스크립트 실행이면 XSS다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "xss",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_xss_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_xss",
+      "variation": 4,
+      "prompt": "다음 중 XSS과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "XSS은(는) 검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점입니다.",
+        "distinction": "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "trap": "입력 검증만 강조하고 출력 인코딩을 빼면 방어 설명이 불완전해진다 브라우저 스크립트 실행이면 XSS다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "xss",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_xss_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_xss",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n게시글에 악성 스크립트를 넣어 다른 사용자의 세션 정보를 탈취하려는 상황",
+      "choices": [
+        "CSRF",
+        "SSRF",
+        "위험한 파일 업로드",
+        "XSS"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "XSS은(는) 검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점입니다.",
+        "distinction": "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "trap": "입력 검증만 강조하고 출력 인코딩을 빼면 방어 설명이 불완전해진다 브라우저 스크립트 실행이면 XSS다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "xss",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_csrf_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_csrf",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격",
+      "choices": [
+        "CSRF",
+        "SSRF",
+        "위험한 파일 업로드",
+        "경로 조작"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "CSRF은(는) 사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격입니다.",
+        "distinction": "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "trap": "SameSite나 CSRF 토큰 없이 Referer 확인만으로 충분하다고 단정하면 취약하다 의도하지 않은 상태 변경 요청은 CSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_csrf_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_csrf",
+      "variation": 2,
+      "prompt": "다음 중 CSRF에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점",
+        "사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격",
+        "업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제",
+        "상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "CSRF은(는) 사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격입니다.",
+        "distinction": "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "trap": "SameSite나 CSRF 토큰 없이 Referer 확인만으로 충분하다고 단정하면 취약하다 의도하지 않은 상태 변경 요청은 CSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_csrf_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_csrf",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nXSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+      "choices": [
+        "SSRF",
+        "위험한 파일 업로드",
+        "CSRF",
+        "경로 조작"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "CSRF은(는) 사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격입니다.",
+        "distinction": "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "trap": "SameSite나 CSRF 토큰 없이 Referer 확인만으로 충분하다고 단정하면 취약하다 의도하지 않은 상태 변경 요청은 CSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_csrf_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_csrf",
+      "variation": 4,
+      "prompt": "다음 중 CSRF과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "CSRF은(는) 사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격입니다.",
+        "distinction": "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "trap": "SameSite나 CSRF 토큰 없이 Referer 확인만으로 충분하다고 단정하면 취약하다 의도하지 않은 상태 변경 요청은 CSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_csrf_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_csrf",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인된 사용자가 악성 페이지 방문 후 계정 정보 변경 요청을 보내는 상황",
+      "choices": [
+        "CSRF",
+        "SSRF",
+        "위험한 파일 업로드",
+        "경로 조작"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "CSRF은(는) 사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격입니다.",
+        "distinction": "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다",
+        "trap": "SameSite나 CSRF 토큰 없이 Referer 확인만으로 충분하다고 단정하면 취약하다 의도하지 않은 상태 변경 요청은 CSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_ssrf_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_ssrf",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점",
+      "choices": [
+        "위험한 파일 업로드",
+        "SSRF",
+        "경로 조작",
+        "명령 삽입"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SSRF은(는) 서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점입니다.",
+        "distinction": "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "trap": "브라우저 교차 출처 문제로만 보면 SSRF의 서버 측 성격을 놓친다 서버가 대신 요청하면 SSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssrf",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_ssrf_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_ssrf",
+      "variation": 2,
+      "prompt": "다음 중 SSRF에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제",
+        "상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점",
+        "서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점",
+        "입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SSRF은(는) 서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점입니다.",
+        "distinction": "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "trap": "브라우저 교차 출처 문제로만 보면 SSRF의 서버 측 성격을 놓친다 서버가 대신 요청하면 SSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssrf",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_ssrf_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_ssrf",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+      "choices": [
+        "위험한 파일 업로드",
+        "경로 조작",
+        "명령 삽입",
+        "SSRF"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SSRF은(는) 서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점입니다.",
+        "distinction": "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "trap": "브라우저 교차 출처 문제로만 보면 SSRF의 서버 측 성격을 놓친다 서버가 대신 요청하면 SSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssrf",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_ssrf_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_ssrf",
+      "variation": 4,
+      "prompt": "다음 중 SSRF과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SSRF은(는) 서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점입니다.",
+        "distinction": "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "trap": "브라우저 교차 출처 문제로만 보면 SSRF의 서버 측 성격을 놓친다 서버가 대신 요청하면 SSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssrf",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_ssrf_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_ssrf",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n이미지 URL 입력 기능을 악용해 내부 메타데이터 주소를 조회하려는 상황",
+      "choices": [
+        "위험한 파일 업로드",
+        "SSRF",
+        "경로 조작",
+        "명령 삽입"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SSRF은(는) 서버가 공격자 대신 내부 또는 외부 자원에 요청을 보내도록 유도하는 취약점입니다.",
+        "distinction": "클라이언트 브라우저가 아니라 서버가 요청 주체가 된다는 점이 핵심이다",
+        "trap": "브라우저 교차 출처 문제로만 보면 SSRF의 서버 측 성격을 놓친다 서버가 대신 요청하면 SSRF다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ssrf",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_file_upload_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_file_upload",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제",
+      "choices": [
+        "경로 조작",
+        "명령 삽입",
+        "위험한 파일 업로드",
+        "인증 우회"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험한 파일 업로드은(는) 업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제입니다.",
+        "distinction": "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "trap": "확장자만 바꾸면 안전하다고 보면 MIME과 서버 설정 문제를 놓친다 업로드 경로·확장자·콘텐츠 검사가 방어 포인트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_upload",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_file_upload_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_file_upload",
+      "variation": 2,
+      "prompt": "다음 중 위험한 파일 업로드에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점",
+        "입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점",
+        "정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제",
+        "업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험한 파일 업로드은(는) 업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제입니다.",
+        "distinction": "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "trap": "확장자만 바꾸면 안전하다고 보면 MIME과 서버 설정 문제를 놓친다 업로드 경로·확장자·콘텐츠 검사가 방어 포인트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_upload",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_file_upload_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_file_upload",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+      "choices": [
+        "위험한 파일 업로드",
+        "경로 조작",
+        "명령 삽입",
+        "인증 우회"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험한 파일 업로드은(는) 업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제입니다.",
+        "distinction": "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "trap": "확장자만 바꾸면 안전하다고 보면 MIME과 서버 설정 문제를 놓친다 업로드 경로·확장자·콘텐츠 검사가 방어 포인트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_upload",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_file_upload_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_file_upload",
+      "variation": 4,
+      "prompt": "다음 중 위험한 파일 업로드과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험한 파일 업로드은(는) 업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제입니다.",
+        "distinction": "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "trap": "확장자만 바꾸면 안전하다고 보면 MIME과 서버 설정 문제를 놓친다 업로드 경로·확장자·콘텐츠 검사가 방어 포인트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_upload",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_file_upload_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_file_upload",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n웹셸이 포함된 스크립트 파일을 업로드하려는 상황",
+      "choices": [
+        "경로 조작",
+        "명령 삽입",
+        "위험한 파일 업로드",
+        "인증 우회"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험한 파일 업로드은(는) 업로드 기능을 악용해 실행 가능한 코드나 악성 파일을 서버에 두는 문제입니다.",
+        "distinction": "단순 저장 공간 문제보다 파일 유형과 실행 경로 통제가 핵심이다",
+        "trap": "확장자만 바꾸면 안전하다고 보면 MIME과 서버 설정 문제를 놓친다 업로드 경로·확장자·콘텐츠 검사가 방어 포인트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_upload",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_path_traversal_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_path_traversal",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점",
+      "choices": [
+        "명령 삽입",
+        "인증 우회",
+        "세션 고정",
+        "경로 조작"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "경로 조작은(는) 상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점입니다.",
+        "distinction": "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "trap": "단순 권한 문제로만 보면 입력값 경로 조작 포인트를 놓친다 상위 경로 탈출 단서는 경로 조작이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "path_traversal",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_path_traversal_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_path_traversal",
+      "variation": 2,
+      "prompt": "다음 중 경로 조작에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점",
+        "입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점",
+        "정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제",
+        "공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "경로 조작은(는) 상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점입니다.",
+        "distinction": "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "trap": "단순 권한 문제로만 보면 입력값 경로 조작 포인트를 놓친다 상위 경로 탈출 단서는 경로 조작이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "path_traversal",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_path_traversal_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_path_traversal",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+      "choices": [
+        "명령 삽입",
+        "경로 조작",
+        "인증 우회",
+        "세션 고정"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "경로 조작은(는) 상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점입니다.",
+        "distinction": "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "trap": "단순 권한 문제로만 보면 입력값 경로 조작 포인트를 놓친다 상위 경로 탈출 단서는 경로 조작이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "path_traversal",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_path_traversal_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_path_traversal",
+      "variation": 4,
+      "prompt": "다음 중 경로 조작과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "경로 조작은(는) 상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점입니다.",
+        "distinction": "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "trap": "단순 권한 문제로만 보면 입력값 경로 조작 포인트를 놓친다 상위 경로 탈출 단서는 경로 조작이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "path_traversal",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_path_traversal_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_path_traversal",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n다운로드 기능에서 ../../를 이용해 시스템 파일을 읽으려는 상황",
+      "choices": [
+        "명령 삽입",
+        "인증 우회",
+        "세션 고정",
+        "경로 조작"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "경로 조작은(는) 상위 디렉터리 이동 문자열 등을 이용해 허용되지 않은 파일에 접근하는 취약점입니다.",
+        "distinction": "권한 검증보다 파일 경로 구성 검증이 핵심인 경우가 많다",
+        "trap": "단순 권한 문제로만 보면 입력값 경로 조작 포인트를 놓친다 상위 경로 탈출 단서는 경로 조작이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "path_traversal",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_command_injection_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_command_injection",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점",
+      "choices": [
+        "명령 삽입",
+        "인증 우회",
+        "세션 고정",
+        "오픈 리다이렉트"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "명령 삽입은(는) 입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점입니다.",
+        "distinction": "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "trap": "쿼리 문제와 셸 명령 문제를 구분하지 않으면 SQL Injection과 섞인다 셸 명령 연결 문자가 보이면 명령 삽입을 본다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "command_injection",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_command_injection_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_command_injection",
+      "variation": 2,
+      "prompt": "다음 중 명령 삽입에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제",
+        "입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점",
+        "공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격",
+        "사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "명령 삽입은(는) 입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점입니다.",
+        "distinction": "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "trap": "쿼리 문제와 셸 명령 문제를 구분하지 않으면 SQL Injection과 섞인다 셸 명령 연결 문자가 보이면 명령 삽입을 본다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "command_injection",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_command_injection_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_command_injection",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+      "choices": [
+        "인증 우회",
+        "세션 고정",
+        "명령 삽입",
+        "오픈 리다이렉트"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "명령 삽입은(는) 입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점입니다.",
+        "distinction": "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "trap": "쿼리 문제와 셸 명령 문제를 구분하지 않으면 SQL Injection과 섞인다 셸 명령 연결 문자가 보이면 명령 삽입을 본다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "command_injection",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_command_injection_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_command_injection",
+      "variation": 4,
+      "prompt": "다음 중 명령 삽입과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "명령 삽입은(는) 입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점입니다.",
+        "distinction": "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "trap": "쿼리 문제와 셸 명령 문제를 구분하지 않으면 SQL Injection과 섞인다 셸 명령 연결 문자가 보이면 명령 삽입을 본다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "command_injection",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_command_injection_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_command_injection",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\nping 진단 기능에 추가 명령을 붙여 서버 셸을 실행하려는 상황",
+      "choices": [
+        "명령 삽입",
+        "인증 우회",
+        "세션 고정",
+        "오픈 리다이렉트"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "명령 삽입은(는) 입력값이 운영체제 명령 실행 구문에 섞여 임의 명령을 수행하게 하는 취약점입니다.",
+        "distinction": "SQL Injection과 달리 데이터베이스가 아니라 운영체제 셸이 대상이다",
+        "trap": "쿼리 문제와 셸 명령 문제를 구분하지 않으면 SQL Injection과 섞인다 셸 명령 연결 문자가 보이면 명령 삽입을 본다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "command_injection",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_auth_bypass_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_auth_bypass",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제",
+      "choices": [
+        "세션 고정",
+        "인증 우회",
+        "오픈 리다이렉트",
+        "SQL Injection"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인증 우회은(는) 정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제입니다.",
+        "distinction": "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "trap": "로그인 후 권한 부족 문제를 인증 우회로 답하면 인가와 혼동한다 인증 절차 자체를 건너뛰면 인증 우회다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "auth_bypass",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_auth_bypass_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_auth_bypass",
+      "variation": 2,
+      "prompt": "다음 중 인증 우회에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격",
+        "사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점",
+        "정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제",
+        "입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "인증 우회은(는) 정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제입니다.",
+        "distinction": "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "trap": "로그인 후 권한 부족 문제를 인증 우회로 답하면 인가와 혼동한다 인증 절차 자체를 건너뛰면 인증 우회다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "auth_bypass",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_auth_bypass_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_auth_bypass",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+      "choices": [
+        "세션 고정",
+        "오픈 리다이렉트",
+        "SQL Injection",
+        "인증 우회"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인증 우회은(는) 정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제입니다.",
+        "distinction": "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "trap": "로그인 후 권한 부족 문제를 인증 우회로 답하면 인가와 혼동한다 인증 절차 자체를 건너뛰면 인증 우회다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "auth_bypass",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_auth_bypass_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_auth_bypass",
+      "variation": 4,
+      "prompt": "다음 중 인증 우회과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인증 우회은(는) 정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제입니다.",
+        "distinction": "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "trap": "로그인 후 권한 부족 문제를 인증 우회로 답하면 인가와 혼동한다 인증 절차 자체를 건너뛰면 인증 우회다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "auth_bypass",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_auth_bypass_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_auth_bypass",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n특정 파라미터 조작으로 로그인 없이 관리자 페이지가 열리는 상황",
+      "choices": [
+        "세션 고정",
+        "인증 우회",
+        "오픈 리다이렉트",
+        "SQL Injection"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인증 우회은(는) 정상적인 인증 절차를 거치지 않고 보호 자원에 접근하는 문제입니다.",
+        "distinction": "인가 부족과 겹칠 수 있지만 문제 초점이 로그인 절차 회피인지 확인해야 한다",
+        "trap": "로그인 후 권한 부족 문제를 인증 우회로 답하면 인가와 혼동한다 인증 절차 자체를 건너뛰면 인증 우회다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "auth_bypass",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_session_fixation_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_session_fixation",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격",
+      "choices": [
+        "오픈 리다이렉트",
+        "SQL Injection",
+        "세션 고정",
+        "XSS"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "세션 고정은(는) 공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격입니다.",
+        "distinction": "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "trap": "쿠키 탈취만 떠올리면 세션 고정과 세션 하이재킹을 구분하기 어렵다 로그인 시 세션 재발급이 핵심 대응이면 세션 고정이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_fixation",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_session_fixation_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_session_fixation",
+      "variation": 2,
+      "prompt": "다음 중 세션 고정에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점",
+        "입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점",
+        "검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점",
+        "공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "세션 고정은(는) 공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격입니다.",
+        "distinction": "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "trap": "쿠키 탈취만 떠올리면 세션 고정과 세션 하이재킹을 구분하기 어렵다 로그인 시 세션 재발급이 핵심 대응이면 세션 고정이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_fixation",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_session_fixation_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_session_fixation",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+      "choices": [
+        "세션 고정",
+        "오픈 리다이렉트",
+        "SQL Injection",
+        "XSS"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "세션 고정은(는) 공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격입니다.",
+        "distinction": "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "trap": "쿠키 탈취만 떠올리면 세션 고정과 세션 하이재킹을 구분하기 어렵다 로그인 시 세션 재발급이 핵심 대응이면 세션 고정이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_fixation",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_session_fixation_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_session_fixation",
+      "variation": 4,
+      "prompt": "다음 중 세션 고정과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "세션 고정은(는) 공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격입니다.",
+        "distinction": "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "trap": "쿠키 탈취만 떠올리면 세션 고정과 세션 하이재킹을 구분하기 어렵다 로그인 시 세션 재발급이 핵심 대응이면 세션 고정이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_fixation",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_session_fixation_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_session_fixation",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인 전 발급된 세션 ID가 로그인 후에도 유지되는 상황",
+      "choices": [
+        "오픈 리다이렉트",
+        "SQL Injection",
+        "세션 고정",
+        "XSS"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "세션 고정은(는) 공격자가 미리 알고 있는 세션 식별자를 피해자에게 사용하게 만드는 공격입니다.",
+        "distinction": "세션 탈취와 관련되지만 기존 세션을 강제로 쓰게 만든다는 점이 다르다",
+        "trap": "쿠키 탈취만 떠올리면 세션 고정과 세션 하이재킹을 구분하기 어렵다 로그인 시 세션 재발급이 핵심 대응이면 세션 고정이다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session_fixation",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_open_redirect_q1",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_open_redirect",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점",
+      "choices": [
+        "SQL Injection",
+        "XSS",
+        "CSRF",
+        "오픈 리다이렉트"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "오픈 리다이렉트은(는) 사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점입니다.",
+        "distinction": "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "trap": "단순 UX 기능으로 보고 검증을 생략하면 실제 공격 연결 고리를 놓친다 임의 외부 이동 허용은 오픈 리다이렉트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "open_redirect",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_open_redirect_q2",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_1",
+      "repeat_group": "module_10_web_vulns_open_redirect",
+      "variation": 2,
+      "prompt": "다음 중 오픈 리다이렉트에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점",
+        "입력값이 쿼리 구조에 섞여 의도하지 않은 데이터베이스 질의를 실행하게 하는 취약점",
+        "검증되지 않은 스크립트가 사용자 브라우저에서 실행되게 하는 취약점",
+        "사용자가 의도하지 않은 요청을 인증된 세션을 악용해 보내게 하는 공격"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "오픈 리다이렉트은(는) 사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점입니다.",
+        "distinction": "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "trap": "단순 UX 기능으로 보고 검증을 생략하면 실제 공격 연결 고리를 놓친다 임의 외부 이동 허용은 오픈 리다이렉트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "open_redirect",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_open_redirect_q3",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_open_redirect",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+      "choices": [
+        "SQL Injection",
+        "오픈 리다이렉트",
+        "XSS",
+        "CSRF"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "오픈 리다이렉트은(는) 사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점입니다.",
+        "distinction": "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "trap": "단순 UX 기능으로 보고 검증을 생략하면 실제 공격 연결 고리를 놓친다 임의 외부 이동 허용은 오픈 리다이렉트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "open_redirect",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_open_redirect_q4",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_2",
+      "repeat_group": "module_10_web_vulns_open_redirect",
+      "variation": 4,
+      "prompt": "다음 중 오픈 리다이렉트과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "출력 위치가 아니라 쿼리 구성 과정에서 발생한다는 점이 XSS와 다르다",
+        "SQL Injection이 서버 쿼리를 노린다면 XSS는 브라우저 실행 맥락을 노린다",
+        "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "XSS처럼 스크립트 실행이 아니라 강제 요청 유도가 핵심이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "오픈 리다이렉트은(는) 사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점입니다.",
+        "distinction": "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "trap": "단순 UX 기능으로 보고 검증을 생략하면 실제 공격 연결 고리를 놓친다 임의 외부 이동 허용은 오픈 리다이렉트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "open_redirect",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_10_web_vulns_open_redirect_q5",
+      "module_id": "module_10_web_vulns",
+      "stage_id": "stage_3",
+      "repeat_group": "module_10_web_vulns_open_redirect",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인 후 이동 URL 파라미터를 악용해 피싱 사이트로 보내는 상황",
+      "choices": [
+        "SQL Injection",
+        "XSS",
+        "CSRF",
+        "오픈 리다이렉트"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "오픈 리다이렉트은(는) 사용자 입력으로 지정한 외부 주소로 무제한 이동하게 만드는 취약점입니다.",
+        "distinction": "직접 코드 실행보다 피싱이나 토큰 탈취 연결점이 되는 경우가 많다",
+        "trap": "단순 UX 기능으로 보고 검증을 생략하면 실제 공격 연결 고리를 놓친다 임의 외부 이동 허용은 오픈 리다이렉트다",
+        "next_variation": "웹 취약점과 대응 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "open_redirect",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "last_verified_date": "2026-04-20",
+  "exams": [
+    {
+      "exam_id": "security_engineer",
+      "display_name": "정보보안기사",
+      "operator": "한국방송통신전파진흥원(KCA)",
+      "group": "security",
+      "confidence": "high",
+      "official_sources": [
+        {
+          "source_type": "official_exam_page",
+          "url": "https://www.cq.or.kr/qh_quagm01_020.do",
+          "note": "공식 시험 안내"
+        },
+        {
+          "source_type": "official_standard",
+          "url": "https://www.cq.or.kr/qh_cusgm10_002.do?bbscttNo=65",
+          "note": "출제기준(2023-01-01~2026-12-31)"
+        }
+      ],
+      "public_sources": [
+        {
+          "source_type": "public_archive",
+          "url": "https://www.comcbt.com/xe/ccw/5018366",
+          "note": "공개 CBT 아카이브"
+        },
+        {
+          "source_type": "public_archive",
+          "url": "https://www.comcbt.com/xe/webhaesul/8164631",
+          "note": "웹 해설 예시"
+        }
+      ],
+      "notes": [
+        "공개 기출과 웹 해설이 가장 잘 모이는 핵심 시험군이다."
+      ]
+    },
+    {
+      "exam_id": "security_industrial_engineer",
+      "display_name": "정보보안산업기사",
+      "operator": "한국방송통신전파진흥원(KCA)",
+      "group": "security",
+      "confidence": "high",
+      "official_sources": [
+        {
+          "source_type": "official_exam_page",
+          "url": "https://www.cq.or.kr/qh_quagm01_019.do",
+          "note": "공식 시험 안내"
+        }
+      ],
+      "public_sources": [
+        {
+          "source_type": "public_archive",
+          "url": "https://www.comcbt.com/xe/webhaesul/9925336",
+          "note": "공개 웹 해설 예시"
+        }
+      ],
+      "notes": [
+        "과목 공식 정보는 명확하지만 최근 회차 전체 문제 공개는 기사보다 얇다."
+      ]
+    },
+    {
+      "exam_id": "cppg",
+      "display_name": "CPPG 개인정보관리사",
+      "operator": "한국CPO포럼",
+      "group": "privacy",
+      "confidence": "high",
+      "official_sources": [
+        {
+          "source_type": "official_main",
+          "url": "https://cpptest.or.kr",
+          "note": "공식 메인"
+        },
+        {
+          "source_type": "official_notice",
+          "url": "https://cpptest.or.kr/new/board/notice.php",
+          "note": "시험 공지"
+        },
+        {
+          "source_type": "official_materials",
+          "url": "https://cpptest.or.kr/new/board/pds.php",
+          "note": "자료실"
+        }
+      ],
+      "public_sources": [],
+      "notes": [
+        "2026-02-02 게시된 제47회 시행안내 공지가 검색 결과에서 확인된다.",
+        "가이드북과 부가 자료는 응시자 대상 제공 비중이 있어 공개 접근 범위를 따져가며 수집해야 한다."
+      ]
+    },
+    {
+      "exam_id": "isrm",
+      "display_name": "정보보호위험관리사(ISRM)",
+      "operator": "한국방송통신전파진흥원(KCA)",
+      "group": "security",
+      "confidence": "high",
+      "official_sources": [
+        {
+          "source_type": "official_exam_page",
+          "url": "https://www.cq.or.kr/qh_quagm02_011.do",
+          "note": "공식 시험 안내"
+        },
+        {
+          "source_type": "official_sample_notice",
+          "url": "https://www.cq.or.kr/qh_cusgm01_003.do?bbscttNo=713",
+          "note": "샘플문제 ZIP 공지 검색 결과 기준"
+        }
+      ],
+      "public_sources": [],
+      "notes": [
+        "공식 샘플문제 기반으로 개념형 문제 재구성이 가능하다."
+      ]
+    },
+    {
+      "exam_id": "tolis",
+      "display_name": "정보보호능력검정(TOLIS)",
+      "operator": "한국방송통신전파진흥원(KCA)",
+      "group": "security",
+      "confidence": "high",
+      "official_sources": [
+        {
+          "source_type": "official_exam_page",
+          "url": "https://www.cq.or.kr/qh_quagm02_012.do",
+          "note": "공식 시험 안내"
+        },
+        {
+          "source_type": "official_sample_notice",
+          "url": "https://www.cq.or.kr/qh_cusgm01_003.do?bbscttNo=714",
+          "note": "샘플문제 ZIP 공지 검색 결과 기준"
+        }
+      ],
+      "public_sources": [],
+      "notes": [
+        "입문형 보안 개념 반복 문제를 만들기 좋은 시험군이다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_11_secure_development",
+  "title": "애플리케이션 보안·보안 개발",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_11_secure_development_sdlc_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_sdlc",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식",
+      "choices": [
+        "위협 모델링",
+        "코드 리뷰",
+        "의존성 관리",
+        "보안 개발 수명주기"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "보안 개발 수명주기은(는) 기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식입니다.",
+        "distinction": "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "trap": "배포 직전 점검만 하면 충분하다고 생각하면 수명주기 관점을 놓친다 개발 전 과정의 보안 내재화는 보안 개발 수명주기다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sdlc",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sdlc_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_sdlc",
+      "variation": 2,
+      "prompt": "다음 중 보안 개발 수명주기에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식",
+        "시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동",
+        "코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동",
+        "외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "보안 개발 수명주기은(는) 기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식입니다.",
+        "distinction": "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "trap": "배포 직전 점검만 하면 충분하다고 생각하면 수명주기 관점을 놓친다 개발 전 과정의 보안 내재화는 보안 개발 수명주기다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sdlc",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sdlc_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_sdlc",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+      "choices": [
+        "위협 모델링",
+        "보안 개발 수명주기",
+        "코드 리뷰",
+        "의존성 관리"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "보안 개발 수명주기은(는) 기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식입니다.",
+        "distinction": "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "trap": "배포 직전 점검만 하면 충분하다고 생각하면 수명주기 관점을 놓친다 개발 전 과정의 보안 내재화는 보안 개발 수명주기다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sdlc",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sdlc_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_sdlc",
+      "variation": 4,
+      "prompt": "다음 중 보안 개발 수명주기과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "보안 개발 수명주기은(는) 기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식입니다.",
+        "distinction": "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "trap": "배포 직전 점검만 하면 충분하다고 생각하면 수명주기 관점을 놓친다 개발 전 과정의 보안 내재화는 보안 개발 수명주기다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sdlc",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sdlc_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_sdlc",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n요구사항 정의 단계부터 보안 요구를 문서화해야 하는 상황",
+      "choices": [
+        "위협 모델링",
+        "코드 리뷰",
+        "의존성 관리",
+        "보안 개발 수명주기"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "보안 개발 수명주기은(는) 기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식입니다.",
+        "distinction": "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "trap": "배포 직전 점검만 하면 충분하다고 생각하면 수명주기 관점을 놓친다 개발 전 과정의 보안 내재화는 보안 개발 수명주기다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sdlc",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_threat_modeling_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_threat_modeling",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동",
+      "choices": [
+        "위협 모델링",
+        "코드 리뷰",
+        "의존성 관리",
+        "비밀정보 관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위협 모델링은(는) 시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동입니다.",
+        "distinction": "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "trap": "취약점 스캐닝 결과만으로 설계 위험까지 다 봤다고 판단하면 부족하다 설계 단계 위험 식별은 위협 모델링이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "threat_modeling",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_threat_modeling_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_threat_modeling",
+      "variation": 2,
+      "prompt": "다음 중 위협 모델링에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동",
+        "시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동",
+        "외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동",
+        "API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위협 모델링은(는) 시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동입니다.",
+        "distinction": "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "trap": "취약점 스캐닝 결과만으로 설계 위험까지 다 봤다고 판단하면 부족하다 설계 단계 위험 식별은 위협 모델링이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "threat_modeling",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_threat_modeling_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_threat_modeling",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+      "choices": [
+        "코드 리뷰",
+        "의존성 관리",
+        "위협 모델링",
+        "비밀정보 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위협 모델링은(는) 시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동입니다.",
+        "distinction": "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "trap": "취약점 스캐닝 결과만으로 설계 위험까지 다 봤다고 판단하면 부족하다 설계 단계 위험 식별은 위협 모델링이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "threat_modeling",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_threat_modeling_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_threat_modeling",
+      "variation": 4,
+      "prompt": "다음 중 위협 모델링과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위협 모델링은(는) 시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동입니다.",
+        "distinction": "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "trap": "취약점 스캐닝 결과만으로 설계 위험까지 다 봤다고 판단하면 부족하다 설계 단계 위험 식별은 위협 모델링이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "threat_modeling",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_threat_modeling_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_threat_modeling",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n새로운 서비스 아키텍처에서 데이터 흐름별 공격 지점을 미리 찾는 상황",
+      "choices": [
+        "위협 모델링",
+        "코드 리뷰",
+        "의존성 관리",
+        "비밀정보 관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위협 모델링은(는) 시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동입니다.",
+        "distinction": "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "trap": "취약점 스캐닝 결과만으로 설계 위험까지 다 봤다고 판단하면 부족하다 설계 단계 위험 식별은 위협 모델링이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "threat_modeling",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_code_review_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_code_review",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동",
+      "choices": [
+        "의존성 관리",
+        "코드 리뷰",
+        "비밀정보 관리",
+        "입력 검증"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "코드 리뷰은(는) 코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동입니다.",
+        "distinction": "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "trap": "자동 도구 결과만 보고 리뷰가 모두 대체된다고 보면 실무적으로 과하다 변경 코드 검토 절차는 코드 리뷰다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "code_review",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_code_review_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_code_review",
+      "variation": 2,
+      "prompt": "다음 중 코드 리뷰에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동",
+        "API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동",
+        "코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동",
+        "외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "코드 리뷰은(는) 코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동입니다.",
+        "distinction": "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "trap": "자동 도구 결과만 보고 리뷰가 모두 대체된다고 보면 실무적으로 과하다 변경 코드 검토 절차는 코드 리뷰다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "code_review",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_code_review_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_code_review",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+      "choices": [
+        "의존성 관리",
+        "비밀정보 관리",
+        "입력 검증",
+        "코드 리뷰"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "코드 리뷰은(는) 코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동입니다.",
+        "distinction": "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "trap": "자동 도구 결과만 보고 리뷰가 모두 대체된다고 보면 실무적으로 과하다 변경 코드 검토 절차는 코드 리뷰다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "code_review",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_code_review_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_code_review",
+      "variation": 4,
+      "prompt": "다음 중 코드 리뷰과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "코드 리뷰은(는) 코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동입니다.",
+        "distinction": "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "trap": "자동 도구 결과만 보고 리뷰가 모두 대체된다고 보면 실무적으로 과하다 변경 코드 검토 절차는 코드 리뷰다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "code_review",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_code_review_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_code_review",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n민감한 인증 로직 수정 시 동료 검토를 의무화하는 상황",
+      "choices": [
+        "의존성 관리",
+        "코드 리뷰",
+        "비밀정보 관리",
+        "입력 검증"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "코드 리뷰은(는) 코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동입니다.",
+        "distinction": "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "trap": "자동 도구 결과만 보고 리뷰가 모두 대체된다고 보면 실무적으로 과하다 변경 코드 검토 절차는 코드 리뷰다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "code_review",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dependency_management_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_dependency_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동",
+      "choices": [
+        "비밀정보 관리",
+        "입력 검증",
+        "의존성 관리",
+        "출력 인코딩"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "의존성 관리은(는) 외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동입니다.",
+        "distinction": "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "trap": "애플리케이션 코어 코드만 검사하면 충분하다고 생각하면 공급망 위험을 놓친다 외부 라이브러리 위험은 의존성 관리와 연결한다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dependency_management",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dependency_management_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_dependency_management",
+      "variation": 2,
+      "prompt": "다음 중 의존성 관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동",
+        "외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법",
+        "데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법",
+        "외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "의존성 관리은(는) 외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동입니다.",
+        "distinction": "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "trap": "애플리케이션 코어 코드만 검사하면 충분하다고 생각하면 공급망 위험을 놓친다 외부 라이브러리 위험은 의존성 관리와 연결한다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dependency_management",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dependency_management_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_dependency_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+      "choices": [
+        "의존성 관리",
+        "비밀정보 관리",
+        "입력 검증",
+        "출력 인코딩"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "의존성 관리은(는) 외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동입니다.",
+        "distinction": "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "trap": "애플리케이션 코어 코드만 검사하면 충분하다고 생각하면 공급망 위험을 놓친다 외부 라이브러리 위험은 의존성 관리와 연결한다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dependency_management",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dependency_management_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_dependency_management",
+      "variation": 4,
+      "prompt": "다음 중 의존성 관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "의존성 관리은(는) 외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동입니다.",
+        "distinction": "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "trap": "애플리케이션 코어 코드만 검사하면 충분하다고 생각하면 공급망 위험을 놓친다 외부 라이브러리 위험은 의존성 관리와 연결한다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dependency_management",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dependency_management_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_dependency_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n오픈소스 패키지 취약점 공지를 확인하고 버전을 교체해야 하는 상황",
+      "choices": [
+        "비밀정보 관리",
+        "입력 검증",
+        "의존성 관리",
+        "출력 인코딩"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "의존성 관리은(는) 외부 라이브러리와 패키지의 버전·취약점·출처를 관리하는 활동입니다.",
+        "distinction": "자체 코드만 안전해도 외부 구성요소가 약하면 전체가 취약해질 수 있다",
+        "trap": "애플리케이션 코어 코드만 검사하면 충분하다고 생각하면 공급망 위험을 놓친다 외부 라이브러리 위험은 의존성 관리와 연결한다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dependency_management",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_secret_management_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_secret_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\nAPI 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동",
+      "choices": [
+        "입력 검증",
+        "출력 인코딩",
+        "Prepared Statement",
+        "비밀정보 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "비밀정보 관리은(는) API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동입니다.",
+        "distinction": "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "trap": "설정 파일 암호화만으로 운영 접근 통제가 끝난다고 보면 부족하다 코드 밖에 두고 접근을 통제하면 비밀정보 관리다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secret_management",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_secret_management_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_secret_management",
+      "variation": 2,
+      "prompt": "다음 중 비밀정보 관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동",
+        "외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법",
+        "데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법",
+        "쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "비밀정보 관리은(는) API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동입니다.",
+        "distinction": "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "trap": "설정 파일 암호화만으로 운영 접근 통제가 끝난다고 보면 부족하다 코드 밖에 두고 접근을 통제하면 비밀정보 관리다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secret_management",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_secret_management_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_secret_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+      "choices": [
+        "입력 검증",
+        "비밀정보 관리",
+        "출력 인코딩",
+        "Prepared Statement"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "비밀정보 관리은(는) API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동입니다.",
+        "distinction": "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "trap": "설정 파일 암호화만으로 운영 접근 통제가 끝난다고 보면 부족하다 코드 밖에 두고 접근을 통제하면 비밀정보 관리다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secret_management",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_secret_management_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_secret_management",
+      "variation": 4,
+      "prompt": "다음 중 비밀정보 관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "비밀정보 관리은(는) API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동입니다.",
+        "distinction": "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "trap": "설정 파일 암호화만으로 운영 접근 통제가 끝난다고 보면 부족하다 코드 밖에 두고 접근을 통제하면 비밀정보 관리다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secret_management",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_secret_management_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_secret_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n개발자가 소스 저장소에 DB 비밀번호를 넣지 않도록 해야 하는 상황",
+      "choices": [
+        "입력 검증",
+        "출력 인코딩",
+        "Prepared Statement",
+        "비밀정보 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "비밀정보 관리은(는) API 키와 비밀번호 같은 민감 정보를 코드와 분리해 안전하게 저장·통제하는 활동입니다.",
+        "distinction": "환경 변수나 비밀 저장소를 활용해 노출을 줄이는 것이 핵심이다",
+        "trap": "설정 파일 암호화만으로 운영 접근 통제가 끝난다고 보면 부족하다 코드 밖에 두고 접근을 통제하면 비밀정보 관리다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secret_management",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_input_validation_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_input_validation",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법",
+      "choices": [
+        "입력 검증",
+        "출력 인코딩",
+        "Prepared Statement",
+        "SAST"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "입력 검증은(는) 외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법입니다.",
+        "distinction": "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "trap": "입력 검증만으로 저장형 XSS까지 모두 막는다고 단정하면 부족하다 입력 형식 제한은 입력 검증이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "input_validation",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_input_validation_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_input_validation",
+      "variation": 2,
+      "prompt": "다음 중 입력 검증에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법",
+        "외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법",
+        "쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식",
+        "소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "입력 검증은(는) 외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법입니다.",
+        "distinction": "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "trap": "입력 검증만으로 저장형 XSS까지 모두 막는다고 단정하면 부족하다 입력 형식 제한은 입력 검증이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "input_validation",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_input_validation_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_input_validation",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+      "choices": [
+        "출력 인코딩",
+        "Prepared Statement",
+        "입력 검증",
+        "SAST"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "입력 검증은(는) 외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법입니다.",
+        "distinction": "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "trap": "입력 검증만으로 저장형 XSS까지 모두 막는다고 단정하면 부족하다 입력 형식 제한은 입력 검증이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "input_validation",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_input_validation_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_input_validation",
+      "variation": 4,
+      "prompt": "다음 중 입력 검증과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "입력 검증은(는) 외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법입니다.",
+        "distinction": "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "trap": "입력 검증만으로 저장형 XSS까지 모두 막는다고 단정하면 부족하다 입력 형식 제한은 입력 검증이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "input_validation",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_input_validation_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_input_validation",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n숫자만 와야 하는 파라미터에 스크립트 문자열이 들어오지 못하게 하는 상황",
+      "choices": [
+        "입력 검증",
+        "출력 인코딩",
+        "Prepared Statement",
+        "SAST"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "입력 검증은(는) 외부 입력이 형식·범위·유형 기준을 만족하는지 확인하는 방어 기법입니다.",
+        "distinction": "출력 인코딩이 표시 시점 방어라면 입력 검증은 수신 시점 방어다",
+        "trap": "입력 검증만으로 저장형 XSS까지 모두 막는다고 단정하면 부족하다 입력 형식 제한은 입력 검증이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "input_validation",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_output_encoding_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_output_encoding",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법",
+      "choices": [
+        "Prepared Statement",
+        "출력 인코딩",
+        "SAST",
+        "DAST"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "출력 인코딩은(는) 데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법입니다.",
+        "distinction": "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "trap": "저장 시점 필터만으로 출력 맥락 차이를 모두 해결한다고 보면 위험하다 출력 위치에 맞는 인코딩은 XSS 방어 핵심이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "output_encoding",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_output_encoding_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_output_encoding",
+      "variation": 2,
+      "prompt": "다음 중 출력 인코딩에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식",
+        "소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트",
+        "데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법",
+        "실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "출력 인코딩은(는) 데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법입니다.",
+        "distinction": "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "trap": "저장 시점 필터만으로 출력 맥락 차이를 모두 해결한다고 보면 위험하다 출력 위치에 맞는 인코딩은 XSS 방어 핵심이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "output_encoding",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_output_encoding_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_output_encoding",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+      "choices": [
+        "Prepared Statement",
+        "SAST",
+        "DAST",
+        "출력 인코딩"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "출력 인코딩은(는) 데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법입니다.",
+        "distinction": "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "trap": "저장 시점 필터만으로 출력 맥락 차이를 모두 해결한다고 보면 위험하다 출력 위치에 맞는 인코딩은 XSS 방어 핵심이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "output_encoding",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_output_encoding_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_output_encoding",
+      "variation": 4,
+      "prompt": "다음 중 출력 인코딩과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "SAST보다 실제 구동 환경과 응답을 중심으로 본다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "출력 인코딩은(는) 데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법입니다.",
+        "distinction": "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "trap": "저장 시점 필터만으로 출력 맥락 차이를 모두 해결한다고 보면 위험하다 출력 위치에 맞는 인코딩은 XSS 방어 핵심이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "output_encoding",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_output_encoding_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_output_encoding",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n게시판 내용이 HTML 본문에 출력될 때 특수문자를 안전하게 처리하는 상황",
+      "choices": [
+        "Prepared Statement",
+        "출력 인코딩",
+        "SAST",
+        "DAST"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "출력 인코딩은(는) 데이터를 출력 위치에 맞게 안전한 문자 표현으로 변환하는 방어 기법입니다.",
+        "distinction": "입력 검증과 달리 브라우저 해석 맥락에서 스크립트 실행을 막는 데 중요하다",
+        "trap": "저장 시점 필터만으로 출력 맥락 차이를 모두 해결한다고 보면 위험하다 출력 위치에 맞는 인코딩은 XSS 방어 핵심이다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "output_encoding",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_prepared_statement_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_prepared_statement",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식",
+      "choices": [
+        "SAST",
+        "DAST",
+        "Prepared Statement",
+        "보안 개발 수명주기"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "Prepared Statement은(는) 쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식입니다.",
+        "distinction": "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "trap": "특수문자 치환만으로 충분하다고 생각하면 기사형 함정에 빠지기 쉽다 쿼리 구조 분리는 Prepared Statement다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "prepared_statement",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_prepared_statement_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_prepared_statement",
+      "variation": 2,
+      "prompt": "다음 중 Prepared Statement에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트",
+        "실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트",
+        "기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식",
+        "쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "Prepared Statement은(는) 쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식입니다.",
+        "distinction": "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "trap": "특수문자 치환만으로 충분하다고 생각하면 기사형 함정에 빠지기 쉽다 쿼리 구조 분리는 Prepared Statement다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "prepared_statement",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_prepared_statement_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_prepared_statement",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+      "choices": [
+        "Prepared Statement",
+        "SAST",
+        "DAST",
+        "보안 개발 수명주기"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "Prepared Statement은(는) 쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식입니다.",
+        "distinction": "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "trap": "특수문자 치환만으로 충분하다고 생각하면 기사형 함정에 빠지기 쉽다 쿼리 구조 분리는 Prepared Statement다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "prepared_statement",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_prepared_statement_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_prepared_statement",
+      "variation": 4,
+      "prompt": "다음 중 Prepared Statement과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "Prepared Statement은(는) 쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식입니다.",
+        "distinction": "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "trap": "특수문자 치환만으로 충분하다고 생각하면 기사형 함정에 빠지기 쉽다 쿼리 구조 분리는 Prepared Statement다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "prepared_statement",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_prepared_statement_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_prepared_statement",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n사용자 입력이 포함된 검색 조건을 안전하게 DB에 전달해야 하는 상황",
+      "choices": [
+        "SAST",
+        "DAST",
+        "Prepared Statement",
+        "보안 개발 수명주기"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "Prepared Statement은(는) 쿼리 구조와 입력값을 분리해 SQL Injection 위험을 줄이는 방식입니다.",
+        "distinction": "단순 문자열 치환보다 쿼리 파라미터 바인딩이 핵심이다",
+        "trap": "특수문자 치환만으로 충분하다고 생각하면 기사형 함정에 빠지기 쉽다 쿼리 구조 분리는 Prepared Statement다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "prepared_statement",
+        "secure-dev",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sast_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_sast",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트",
+      "choices": [
+        "DAST",
+        "보안 개발 수명주기",
+        "위협 모델링",
+        "SAST"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SAST은(는) 소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트입니다.",
+        "distinction": "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "trap": "동적 요청 기반 테스트를 SAST로 답하면 DAST와 혼동한 것이다 실행 전 정적 분석이면 SAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sast_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_sast",
+      "variation": 2,
+      "prompt": "다음 중 SAST에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트",
+        "실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트",
+        "기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식",
+        "시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SAST은(는) 소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트입니다.",
+        "distinction": "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "trap": "동적 요청 기반 테스트를 SAST로 답하면 DAST와 혼동한 것이다 실행 전 정적 분석이면 SAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sast_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_sast",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nDAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+      "choices": [
+        "DAST",
+        "SAST",
+        "보안 개발 수명주기",
+        "위협 모델링"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SAST은(는) 소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트입니다.",
+        "distinction": "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "trap": "동적 요청 기반 테스트를 SAST로 답하면 DAST와 혼동한 것이다 실행 전 정적 분석이면 SAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sast_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_sast",
+      "variation": 4,
+      "prompt": "다음 중 SAST과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SAST은(는) 소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트입니다.",
+        "distinction": "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "trap": "동적 요청 기반 테스트를 SAST로 답하면 DAST와 혼동한 것이다 실행 전 정적 분석이면 SAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_sast_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_sast",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n빌드 파이프라인에서 소스 단계 취약 패턴을 자동 탐지하는 상황",
+      "choices": [
+        "DAST",
+        "보안 개발 수명주기",
+        "위협 모델링",
+        "SAST"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SAST은(는) 소스코드나 바이너리를 실행하지 않고 정적으로 분석하는 보안 테스트입니다.",
+        "distinction": "DAST는 실행 중인 애플리케이션을 대상으로 한다는 점이 다르다",
+        "trap": "동적 요청 기반 테스트를 SAST로 답하면 DAST와 혼동한 것이다 실행 전 정적 분석이면 SAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dast_q1",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_dast",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트",
+      "choices": [
+        "DAST",
+        "보안 개발 수명주기",
+        "위협 모델링",
+        "코드 리뷰"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DAST은(는) 실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트입니다.",
+        "distinction": "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "trap": "소스코드를 직접 읽는 분석까지 DAST에 포함시키면 구분이 흐려진다 실행 중 응답 관찰은 DAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dast_q2",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_1",
+      "repeat_group": "module_11_secure_development_dast",
+      "variation": 2,
+      "prompt": "다음 중 DAST에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "기획부터 운영까지 각 단계에 보안 활동을 내재화하는 개발 방식",
+        "실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트",
+        "시스템 구조와 자산을 바탕으로 가능한 위협을 체계적으로 식별하는 활동",
+        "코드 변경 내용을 사람이나 도구가 검토해 오류와 취약점을 줄이는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DAST은(는) 실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트입니다.",
+        "distinction": "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "trap": "소스코드를 직접 읽는 분석까지 DAST에 포함시키면 구분이 흐려진다 실행 중 응답 관찰은 DAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dast_q3",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_dast",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSAST보다 실제 구동 환경과 응답을 중심으로 본다",
+      "choices": [
+        "보안 개발 수명주기",
+        "위협 모델링",
+        "DAST",
+        "코드 리뷰"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "DAST은(는) 실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트입니다.",
+        "distinction": "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "trap": "소스코드를 직접 읽는 분석까지 DAST에 포함시키면 구분이 흐려진다 실행 중 응답 관찰은 DAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dast_q4",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_2",
+      "repeat_group": "module_11_secure_development_dast",
+      "variation": 4,
+      "prompt": "다음 중 DAST과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단일 테스트 도구가 아니라 전 주기 프로세스라는 점이 중요하다",
+        "코드 작성 후 테스트보다 앞단에서 설계 위험을 찾는 데 강점이 있다",
+        "SAST는 자동 정적 분석 도구이고 코드 리뷰는 사람 중심 검토를 포함한다",
+        "SAST보다 실제 구동 환경과 응답을 중심으로 본다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "DAST은(는) 실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트입니다.",
+        "distinction": "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "trap": "소스코드를 직접 읽는 분석까지 DAST에 포함시키면 구분이 흐려진다 실행 중 응답 관찰은 DAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_11_secure_development_dast_q5",
+      "module_id": "module_11_secure_development",
+      "stage_id": "stage_3",
+      "repeat_group": "module_11_secure_development_dast",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n배포 전 테스트 서버에 공격형 요청을 보내 취약점을 찾는 상황",
+      "choices": [
+        "DAST",
+        "보안 개발 수명주기",
+        "위협 모델링",
+        "코드 리뷰"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DAST은(는) 실행 중인 애플리케이션에 요청을 보내 동작 기반 취약점을 찾는 테스트입니다.",
+        "distinction": "SAST보다 실제 구동 환경과 응답을 중심으로 본다",
+        "trap": "소스코드를 직접 읽는 분석까지 DAST에 포함시키면 구분이 흐려진다 실행 중 응답 관찰은 DAST다",
+        "next_variation": "애플리케이션 보안·보안 개발 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dast",
+        "secure-dev",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공개 개발보안 자료 흐름",
+        "자체 생성"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1957 @@
+{
+  "module_id": "module_06_system_hardening",
+  "title": "시스템 강화·로그·권한·취약점 관리",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_06_system_hardening_minimal_services_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_minimal_services",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙",
+      "choices": [
+        "패치 관리",
+        "로그 수집",
+        "최소 서비스",
+        "권한 검토"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "최소 서비스은(는) 업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙입니다.",
+        "distinction": "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "trap": "취약점이 없다는 이유로 모든 서비스 노출을 허용하면 공격면 관리가 빠진다 불필요한 기능 제거는 가장 기본적인 강화 조치다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "minimal_services",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_minimal_services_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_minimal_services",
+      "variation": 2,
+      "prompt": "다음 중 최소 서비스에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "보안 업데이트를 식별·검토·적용·검증하는 운영 절차",
+        "시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동",
+        "부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동",
+        "업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "최소 서비스은(는) 업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙입니다.",
+        "distinction": "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "trap": "취약점이 없다는 이유로 모든 서비스 노출을 허용하면 공격면 관리가 빠진다 불필요한 기능 제거는 가장 기본적인 강화 조치다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "minimal_services",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_minimal_services_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_minimal_services",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+      "choices": [
+        "최소 서비스",
+        "패치 관리",
+        "로그 수집",
+        "권한 검토"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "최소 서비스은(는) 업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙입니다.",
+        "distinction": "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "trap": "취약점이 없다는 이유로 모든 서비스 노출을 허용하면 공격면 관리가 빠진다 불필요한 기능 제거는 가장 기본적인 강화 조치다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "minimal_services",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_minimal_services_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_minimal_services",
+      "variation": 4,
+      "prompt": "다음 중 최소 서비스과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "최소권한은 원칙이고 권한 검토는 운영 점검 절차다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "최소 서비스은(는) 업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙입니다.",
+        "distinction": "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "trap": "취약점이 없다는 이유로 모든 서비스 노출을 허용하면 공격면 관리가 빠진다 불필요한 기능 제거는 가장 기본적인 강화 조치다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "minimal_services",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_minimal_services_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_minimal_services",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n새 서버 배포 후 사용하지 않는 데몬과 포트를 비활성화하는 상황",
+      "choices": [
+        "패치 관리",
+        "로그 수집",
+        "최소 서비스",
+        "권한 검토"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "최소 서비스은(는) 업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙입니다.",
+        "distinction": "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "trap": "취약점이 없다는 이유로 모든 서비스 노출을 허용하면 공격면 관리가 빠진다 불필요한 기능 제거는 가장 기본적인 강화 조치다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "minimal_services",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_patch_management_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_patch_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n보안 업데이트를 식별·검토·적용·검증하는 운영 절차",
+      "choices": [
+        "로그 수집",
+        "권한 검토",
+        "취약점 진단",
+        "패치 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "패치 관리은(는) 보안 업데이트를 식별·검토·적용·검증하는 운영 절차입니다.",
+        "distinction": "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "trap": "패치 파일만 받았다고 관리가 끝난다고 보면 운영 검증 단계를 놓친다 업데이트 반영 주기와 검증이 보이면 패치 관리다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "patch_management",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_patch_management_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_patch_management",
+      "variation": 2,
+      "prompt": "다음 중 패치 관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "보안 업데이트를 식별·검토·적용·검증하는 운영 절차",
+        "시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동",
+        "부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동",
+        "시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "패치 관리은(는) 보안 업데이트를 식별·검토·적용·검증하는 운영 절차입니다.",
+        "distinction": "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "trap": "패치 파일만 받았다고 관리가 끝난다고 보면 운영 검증 단계를 놓친다 업데이트 반영 주기와 검증이 보이면 패치 관리다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "patch_management",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_patch_management_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_patch_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+      "choices": [
+        "로그 수집",
+        "패치 관리",
+        "권한 검토",
+        "취약점 진단"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "패치 관리은(는) 보안 업데이트를 식별·검토·적용·검증하는 운영 절차입니다.",
+        "distinction": "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "trap": "패치 파일만 받았다고 관리가 끝난다고 보면 운영 검증 단계를 놓친다 업데이트 반영 주기와 검증이 보이면 패치 관리다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "patch_management",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_patch_management_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_patch_management",
+      "variation": 4,
+      "prompt": "다음 중 패치 관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "패치 관리은(는) 보안 업데이트를 식별·검토·적용·검증하는 운영 절차입니다.",
+        "distinction": "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "trap": "패치 파일만 받았다고 관리가 끝난다고 보면 운영 검증 단계를 놓친다 업데이트 반영 주기와 검증이 보이면 패치 관리다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "patch_management",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_patch_management_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_patch_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n운영체제와 라이브러리 보안 업데이트를 정기 창구에 맞춰 반영하는 상황",
+      "choices": [
+        "로그 수집",
+        "권한 검토",
+        "취약점 진단",
+        "패치 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "패치 관리은(는) 보안 업데이트를 식별·검토·적용·검증하는 운영 절차입니다.",
+        "distinction": "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "trap": "패치 파일만 받았다고 관리가 끝난다고 보면 운영 검증 단계를 놓친다 업데이트 반영 주기와 검증이 보이면 패치 관리다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "patch_management",
+        "hardening",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_log_collection_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_log_collection",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동",
+      "choices": [
+        "로그 수집",
+        "권한 검토",
+        "취약점 진단",
+        "구성 기준선"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "로그 수집은(는) 시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동입니다.",
+        "distinction": "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "trap": "로그 분석이나 SIEM 상관분석까지 로그 수집 자체와 혼동하면 범위가 커진다 여러 곳의 기록을 모은다면 로그 수집이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "log_collection",
+        "log",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_log_collection_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_log_collection",
+      "variation": 2,
+      "prompt": "다음 중 로그 수집에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동",
+        "시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동",
+        "시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동",
+        "허용된 안전 설정 상태를 표준값으로 정리한 운영 기준"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "로그 수집은(는) 시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동입니다.",
+        "distinction": "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "trap": "로그 분석이나 SIEM 상관분석까지 로그 수집 자체와 혼동하면 범위가 커진다 여러 곳의 기록을 모은다면 로그 수집이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "log_collection",
+        "log",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_log_collection_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_log_collection",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+      "choices": [
+        "권한 검토",
+        "취약점 진단",
+        "로그 수집",
+        "구성 기준선"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "로그 수집은(는) 시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동입니다.",
+        "distinction": "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "trap": "로그 분석이나 SIEM 상관분석까지 로그 수집 자체와 혼동하면 범위가 커진다 여러 곳의 기록을 모은다면 로그 수집이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "log_collection",
+        "log",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_log_collection_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_log_collection",
+      "variation": 4,
+      "prompt": "다음 중 로그 수집과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "로그 수집은(는) 시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동입니다.",
+        "distinction": "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "trap": "로그 분석이나 SIEM 상관분석까지 로그 수집 자체와 혼동하면 범위가 커진다 여러 곳의 기록을 모은다면 로그 수집이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "log_collection",
+        "log",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_log_collection_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_log_collection",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n여러 서버의 인증 실패 기록을 중앙 서버로 전달하는 상황",
+      "choices": [
+        "로그 수집",
+        "권한 검토",
+        "취약점 진단",
+        "구성 기준선"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "로그 수집은(는) 시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동입니다.",
+        "distinction": "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다",
+        "trap": "로그 분석이나 SIEM 상관분석까지 로그 수집 자체와 혼동하면 범위가 커진다 여러 곳의 기록을 모은다면 로그 수집이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "log_collection",
+        "log",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_privilege_review_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_privilege_review",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동",
+      "choices": [
+        "취약점 진단",
+        "권한 검토",
+        "구성 기준선",
+        "백업"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "권한 검토은(는) 부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동입니다.",
+        "distinction": "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "trap": "권한 최초 부여와 정기 검토를 하나로만 보면 운영 통제가 흐려진다 정기 재검토와 잔존 권한 제거는 권한 검토다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privilege_review",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_privilege_review_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_privilege_review",
+      "variation": 2,
+      "prompt": "다음 중 권한 검토에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동",
+        "허용된 안전 설정 상태를 표준값으로 정리한 운영 기준",
+        "부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동",
+        "사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "권한 검토은(는) 부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동입니다.",
+        "distinction": "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "trap": "권한 최초 부여와 정기 검토를 하나로만 보면 운영 통제가 흐려진다 정기 재검토와 잔존 권한 제거는 권한 검토다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privilege_review",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_privilege_review_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_privilege_review",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+      "choices": [
+        "취약점 진단",
+        "구성 기준선",
+        "백업",
+        "권한 검토"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "권한 검토은(는) 부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동입니다.",
+        "distinction": "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "trap": "권한 최초 부여와 정기 검토를 하나로만 보면 운영 통제가 흐려진다 정기 재검토와 잔존 권한 제거는 권한 검토다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privilege_review",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_privilege_review_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_privilege_review",
+      "variation": 4,
+      "prompt": "다음 중 권한 검토과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "권한 검토은(는) 부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동입니다.",
+        "distinction": "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "trap": "권한 최초 부여와 정기 검토를 하나로만 보면 운영 통제가 흐려진다 정기 재검토와 잔존 권한 제거는 권한 검토다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privilege_review",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_privilege_review_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_privilege_review",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n부서 이동 후에도 예전 관리자 권한이 남아 있는지 확인하는 상황",
+      "choices": [
+        "취약점 진단",
+        "권한 검토",
+        "구성 기준선",
+        "백업"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "권한 검토은(는) 부여된 권한이 현재 업무에 적절한지 주기적으로 재점검하는 활동입니다.",
+        "distinction": "최소권한은 원칙이고 권한 검토는 운영 점검 절차다",
+        "trap": "권한 최초 부여와 정기 검토를 하나로만 보면 운영 통제가 흐려진다 정기 재검토와 잔존 권한 제거는 권한 검토다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privilege_review",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_vulnerability_assessment_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_vulnerability_assessment",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동",
+      "choices": [
+        "구성 기준선",
+        "백업",
+        "취약점 진단",
+        "무결성 점검"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "취약점 진단은(는) 시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동입니다.",
+        "distinction": "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "trap": "발견된 취약점 조치까지 자동 포함한다고 보면 패치 관리와 경계가 흐린다 식별·점검·진단이라는 표현이면 취약점 진단이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vulnerability_assessment",
+        "assessment",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_vulnerability_assessment_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_vulnerability_assessment",
+      "variation": 2,
+      "prompt": "다음 중 취약점 진단에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "허용된 안전 설정 상태를 표준값으로 정리한 운영 기준",
+        "사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동",
+        "중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동",
+        "시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "취약점 진단은(는) 시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동입니다.",
+        "distinction": "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "trap": "발견된 취약점 조치까지 자동 포함한다고 보면 패치 관리와 경계가 흐린다 식별·점검·진단이라는 표현이면 취약점 진단이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vulnerability_assessment",
+        "assessment",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_vulnerability_assessment_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_vulnerability_assessment",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+      "choices": [
+        "취약점 진단",
+        "구성 기준선",
+        "백업",
+        "무결성 점검"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "취약점 진단은(는) 시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동입니다.",
+        "distinction": "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "trap": "발견된 취약점 조치까지 자동 포함한다고 보면 패치 관리와 경계가 흐린다 식별·점검·진단이라는 표현이면 취약점 진단이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vulnerability_assessment",
+        "assessment",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_vulnerability_assessment_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_vulnerability_assessment",
+      "variation": 4,
+      "prompt": "다음 중 취약점 진단과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "취약점 진단은(는) 시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동입니다.",
+        "distinction": "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "trap": "발견된 취약점 조치까지 자동 포함한다고 보면 패치 관리와 경계가 흐린다 식별·점검·진단이라는 표현이면 취약점 진단이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vulnerability_assessment",
+        "assessment",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_vulnerability_assessment_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_vulnerability_assessment",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n서버 설정과 버전 정보를 검사해 취약 항목을 목록화하는 상황",
+      "choices": [
+        "구성 기준선",
+        "백업",
+        "취약점 진단",
+        "무결성 점검"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "취약점 진단은(는) 시스템 설정과 소프트웨어 상태를 점검해 취약 요소를 식별하는 활동입니다.",
+        "distinction": "패치 적용과 달리 진단은 현재 취약 상태를 찾는 데 초점이 있다",
+        "trap": "발견된 취약점 조치까지 자동 포함한다고 보면 패치 관리와 경계가 흐린다 식별·점검·진단이라는 표현이면 취약점 진단이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vulnerability_assessment",
+        "assessment",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_baseline_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_baseline",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n허용된 안전 설정 상태를 표준값으로 정리한 운영 기준",
+      "choices": [
+        "백업",
+        "무결성 점검",
+        "원격관리 보안",
+        "구성 기준선"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "구성 기준선은(는) 허용된 안전 설정 상태를 표준값으로 정리한 운영 기준입니다.",
+        "distinction": "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "trap": "실제 변경 이력 관리와 기준선을 동일시하면 변경관리와 섞인다 기준 상태를 정한다는 점이 기준선의 핵심이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "baseline",
+        "configuration",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_baseline_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_baseline",
+      "variation": 2,
+      "prompt": "다음 중 구성 기준선에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "허용된 안전 설정 상태를 표준값으로 정리한 운영 기준",
+        "사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동",
+        "중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동",
+        "관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "구성 기준선은(는) 허용된 안전 설정 상태를 표준값으로 정리한 운영 기준입니다.",
+        "distinction": "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "trap": "실제 변경 이력 관리와 기준선을 동일시하면 변경관리와 섞인다 기준 상태를 정한다는 점이 기준선의 핵심이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "baseline",
+        "configuration",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_baseline_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_baseline",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+      "choices": [
+        "백업",
+        "구성 기준선",
+        "무결성 점검",
+        "원격관리 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "구성 기준선은(는) 허용된 안전 설정 상태를 표준값으로 정리한 운영 기준입니다.",
+        "distinction": "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "trap": "실제 변경 이력 관리와 기준선을 동일시하면 변경관리와 섞인다 기준 상태를 정한다는 점이 기준선의 핵심이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "baseline",
+        "configuration",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_baseline_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_baseline",
+      "variation": 4,
+      "prompt": "다음 중 구성 기준선과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "구성 기준선은(는) 허용된 안전 설정 상태를 표준값으로 정리한 운영 기준입니다.",
+        "distinction": "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "trap": "실제 변경 이력 관리와 기준선을 동일시하면 변경관리와 섞인다 기준 상태를 정한다는 점이 기준선의 핵심이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "baseline",
+        "configuration",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_baseline_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_baseline",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n운영체제별 보안 설정 표준값을 문서화하고 비교하는 상황",
+      "choices": [
+        "백업",
+        "무결성 점검",
+        "원격관리 보안",
+        "구성 기준선"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "구성 기준선은(는) 허용된 안전 설정 상태를 표준값으로 정리한 운영 기준입니다.",
+        "distinction": "취약점 진단이 현재 상태를 보는 것이라면 기준선은 목표 상태를 제시한다",
+        "trap": "실제 변경 이력 관리와 기준선을 동일시하면 변경관리와 섞인다 기준 상태를 정한다는 점이 기준선의 핵심이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "baseline",
+        "configuration",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_backup_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_backup",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동",
+      "choices": [
+        "백업",
+        "무결성 점검",
+        "원격관리 보안",
+        "계정 잠금"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "백업은(는) 사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동입니다.",
+        "distinction": "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "trap": "실시간 장애 전환 문제를 백업 하나로만 설명하면 이중화와 혼동한다 복구 가능한 사본 보관은 백업으로 묶는다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_backup_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_backup",
+      "variation": 2,
+      "prompt": "다음 중 백업에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동",
+        "사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동",
+        "관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제",
+        "반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "백업은(는) 사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동입니다.",
+        "distinction": "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "trap": "실시간 장애 전환 문제를 백업 하나로만 설명하면 이중화와 혼동한다 복구 가능한 사본 보관은 백업으로 묶는다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_backup_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_backup",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+      "choices": [
+        "무결성 점검",
+        "원격관리 보안",
+        "백업",
+        "계정 잠금"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "백업은(는) 사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동입니다.",
+        "distinction": "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "trap": "실시간 장애 전환 문제를 백업 하나로만 설명하면 이중화와 혼동한다 복구 가능한 사본 보관은 백업으로 묶는다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_backup_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_backup",
+      "variation": 4,
+      "prompt": "다음 중 백업과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "백업은(는) 사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동입니다.",
+        "distinction": "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "trap": "실시간 장애 전환 문제를 백업 하나로만 설명하면 이중화와 혼동한다 복구 가능한 사본 보관은 백업으로 묶는다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_backup_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_backup",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n랜섬웨어 감염 후 데이터를 되살리기 위해 주기 백업이 필요한 상황",
+      "choices": [
+        "백업",
+        "무결성 점검",
+        "원격관리 보안",
+        "계정 잠금"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "백업은(는) 사고나 오류 발생 시 데이터를 복구할 수 있도록 별도 사본을 보관하는 활동입니다.",
+        "distinction": "가용성과 복구성 확보에 가깝고, 실시간 이중화와는 목적과 시점이 다르다",
+        "trap": "실시간 장애 전환 문제를 백업 하나로만 설명하면 이중화와 혼동한다 복구 가능한 사본 보관은 백업으로 묶는다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_file_integrity_monitoring_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_file_integrity_monitoring",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동",
+      "choices": [
+        "원격관리 보안",
+        "무결성 점검",
+        "계정 잠금",
+        "최소 서비스"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "무결성 점검은(는) 중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동입니다.",
+        "distinction": "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "trap": "실시간 침입차단 기능까지 무결성 점검이 대신한다고 보면 기능 범위를 넘는다 파일 변경 여부 확인은 무결성 점검이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_integrity_monitoring",
+        "integrity",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_file_integrity_monitoring_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_file_integrity_monitoring",
+      "variation": 2,
+      "prompt": "다음 중 무결성 점검에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제",
+        "반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제",
+        "중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동",
+        "업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "무결성 점검은(는) 중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동입니다.",
+        "distinction": "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "trap": "실시간 침입차단 기능까지 무결성 점검이 대신한다고 보면 기능 범위를 넘는다 파일 변경 여부 확인은 무결성 점검이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_integrity_monitoring",
+        "integrity",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_file_integrity_monitoring_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_file_integrity_monitoring",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+      "choices": [
+        "원격관리 보안",
+        "계정 잠금",
+        "최소 서비스",
+        "무결성 점검"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "무결성 점검은(는) 중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동입니다.",
+        "distinction": "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "trap": "실시간 침입차단 기능까지 무결성 점검이 대신한다고 보면 기능 범위를 넘는다 파일 변경 여부 확인은 무결성 점검이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_integrity_monitoring",
+        "integrity",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_file_integrity_monitoring_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_file_integrity_monitoring",
+      "variation": 4,
+      "prompt": "다음 중 무결성 점검과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "무결성 점검은(는) 중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동입니다.",
+        "distinction": "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "trap": "실시간 침입차단 기능까지 무결성 점검이 대신한다고 보면 기능 범위를 넘는다 파일 변경 여부 확인은 무결성 점검이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_integrity_monitoring",
+        "integrity",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_file_integrity_monitoring_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_file_integrity_monitoring",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n시스템 바이너리와 설정 파일 해시를 주기적으로 비교하는 상황",
+      "choices": [
+        "원격관리 보안",
+        "무결성 점검",
+        "계정 잠금",
+        "최소 서비스"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "무결성 점검은(는) 중요 파일이나 설정 값이 허가 없이 바뀌었는지 탐지하는 활동입니다.",
+        "distinction": "로그 수집이 행위 기록을 모으는 것이라면 무결성 점검은 결과 변경 자체를 감시한다",
+        "trap": "실시간 침입차단 기능까지 무결성 점검이 대신한다고 보면 기능 범위를 넘는다 파일 변경 여부 확인은 무결성 점검이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "file_integrity_monitoring",
+        "integrity",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_secure_remote_admin_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_secure_remote_admin",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제",
+      "choices": [
+        "계정 잠금",
+        "최소 서비스",
+        "원격관리 보안",
+        "패치 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "원격관리 보안은(는) 관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제입니다.",
+        "distinction": "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "trap": "원격 접속 허용 여부만 보고 네트워크 방화벽 문제로 한정하면 운영 통제가 빠진다 관리 채널 분리와 강한 인증이 보이면 원격관리 보안이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secure_remote_admin",
+        "admin",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_secure_remote_admin_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_secure_remote_admin",
+      "variation": 2,
+      "prompt": "다음 중 원격관리 보안에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제",
+        "업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙",
+        "보안 업데이트를 식별·검토·적용·검증하는 운영 절차",
+        "관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "원격관리 보안은(는) 관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제입니다.",
+        "distinction": "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "trap": "원격 접속 허용 여부만 보고 네트워크 방화벽 문제로 한정하면 운영 통제가 빠진다 관리 채널 분리와 강한 인증이 보이면 원격관리 보안이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secure_remote_admin",
+        "admin",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_secure_remote_admin_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_secure_remote_admin",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+      "choices": [
+        "원격관리 보안",
+        "계정 잠금",
+        "최소 서비스",
+        "패치 관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "원격관리 보안은(는) 관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제입니다.",
+        "distinction": "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "trap": "원격 접속 허용 여부만 보고 네트워크 방화벽 문제로 한정하면 운영 통제가 빠진다 관리 채널 분리와 강한 인증이 보이면 원격관리 보안이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secure_remote_admin",
+        "admin",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_secure_remote_admin_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_secure_remote_admin",
+      "variation": 4,
+      "prompt": "다음 중 원격관리 보안과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "원격관리 보안은(는) 관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제입니다.",
+        "distinction": "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "trap": "원격 접속 허용 여부만 보고 네트워크 방화벽 문제로 한정하면 운영 통제가 빠진다 관리 채널 분리와 강한 인증이 보이면 원격관리 보안이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secure_remote_admin",
+        "admin",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_secure_remote_admin_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_secure_remote_admin",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n운영자가 관리망에서만 SSH 접속하고 MFA를 거치게 하는 상황",
+      "choices": [
+        "계정 잠금",
+        "최소 서비스",
+        "원격관리 보안",
+        "패치 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "원격관리 보안은(는) 관리자 원격 접속 채널을 제한하고 보호해 관리 행위를 안전하게 만드는 통제입니다.",
+        "distinction": "일반 사용자 접속과 달리 관리자 채널은 더 강한 인증과 제한이 필요하다",
+        "trap": "원격 접속 허용 여부만 보고 네트워크 방화벽 문제로 한정하면 운영 통제가 빠진다 관리 채널 분리와 강한 인증이 보이면 원격관리 보안이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "secure_remote_admin",
+        "admin",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_account_lockout_q1",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_account_lockout",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제",
+      "choices": [
+        "최소 서비스",
+        "패치 관리",
+        "로그 수집",
+        "계정 잠금"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "계정 잠금은(는) 반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제입니다.",
+        "distinction": "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "trap": "사용자 불편을 우려해 무제한 시도를 허용하면 대입 공격 통제를 놓친다 시도 횟수 제한과 잠금은 계정 잠금 정책이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_lockout",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_account_lockout_q2",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_1",
+      "repeat_group": "module_06_system_hardening_account_lockout",
+      "variation": 2,
+      "prompt": "다음 중 계정 잠금에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제",
+        "업무에 필요하지 않은 서비스와 포트를 제거해 공격면을 줄이는 원칙",
+        "보안 업데이트를 식별·검토·적용·검증하는 운영 절차",
+        "시스템과 보안 장비에서 발생한 이벤트를 중앙에서 모으는 활동"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "계정 잠금은(는) 반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제입니다.",
+        "distinction": "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "trap": "사용자 불편을 우려해 무제한 시도를 허용하면 대입 공격 통제를 놓친다 시도 횟수 제한과 잠금은 계정 잠금 정책이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_lockout",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_account_lockout_q3",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_account_lockout",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nMFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+      "choices": [
+        "최소 서비스",
+        "계정 잠금",
+        "패치 관리",
+        "로그 수집"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "계정 잠금은(는) 반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제입니다.",
+        "distinction": "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "trap": "사용자 불편을 우려해 무제한 시도를 허용하면 대입 공격 통제를 놓친다 시도 횟수 제한과 잠금은 계정 잠금 정책이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_lockout",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_account_lockout_q4",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_2",
+      "repeat_group": "module_06_system_hardening_account_lockout",
+      "variation": 4,
+      "prompt": "다음 중 계정 잠금과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "패치 관리는 취약점을 막고 최소 서비스는 불필요한 노출 자체를 줄인다",
+        "취약점 진단이 발견 중심이라면 패치 관리는 조치 적용 중심이다",
+        "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "모니터링은 활용 단계이고 로그 수집은 원천 데이터를 모으는 단계에 가깝다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "계정 잠금은(는) 반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제입니다.",
+        "distinction": "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "trap": "사용자 불편을 우려해 무제한 시도를 허용하면 대입 공격 통제를 놓친다 시도 횟수 제한과 잠금은 계정 잠금 정책이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_lockout",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_06_system_hardening_account_lockout_q5",
+      "module_id": "module_06_system_hardening",
+      "stage_id": "stage_3",
+      "repeat_group": "module_06_system_hardening_account_lockout",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n비밀번호 대입 공격을 막기 위해 실패 횟수 초과 시 로그인을 막는 상황",
+      "choices": [
+        "최소 서비스",
+        "패치 관리",
+        "로그 수집",
+        "계정 잠금"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "계정 잠금은(는) 반복된 인증 실패 시 계정 사용을 일시 제한해 추측 공격을 줄이는 통제입니다.",
+        "distinction": "MFA와 달리 인증 강도를 높이는 것이 아니라 시도 횟수를 제어한다",
+        "trap": "사용자 불편을 우려해 무제한 시도를 허용하면 대입 공격 통제를 놓친다 시도 횟수 제한과 잠금은 계정 잠금 정책이다",
+        "next_variation": "시스템 강화·로그·권한·취약점 관리 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "ISRM"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "account_lockout",
+        "account",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    }
+  ]
+}

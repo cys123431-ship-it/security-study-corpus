@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_09_web_foundation",
+  "title": "웹 구조·세션·인증·쿠키·SOP/CORS",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_09_web_foundation_http_method_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_http_method",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식",
+      "choices": [
+        "세션",
+        "HTTP 메서드",
+        "쿠키",
+        "SameSite"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "HTTP 메서드은(는) 클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식입니다.",
+        "distinction": "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "trap": "메서드와 상태 코드, 헤더 역할을 뒤섞으면 웹 기본기가 흔들린다 행위 구분은 HTTP 메서드가 맡는다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_method",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_method_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_http_method",
+      "variation": 2,
+      "prompt": "다음 중 HTTP 메서드에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보",
+        "브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각",
+        "클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식",
+        "브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "HTTP 메서드은(는) 클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식입니다.",
+        "distinction": "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "trap": "메서드와 상태 코드, 헤더 역할을 뒤섞으면 웹 기본기가 흔들린다 행위 구분은 HTTP 메서드가 맡는다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_method",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_method_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_http_method",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nURL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+      "choices": [
+        "세션",
+        "쿠키",
+        "SameSite",
+        "HTTP 메서드"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "HTTP 메서드은(는) 클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식입니다.",
+        "distinction": "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "trap": "메서드와 상태 코드, 헤더 역할을 뒤섞으면 웹 기본기가 흔들린다 행위 구분은 HTTP 메서드가 맡는다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_method",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_method_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_http_method",
+      "variation": 4,
+      "prompt": "다음 중 HTTP 메서드과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "HTTP 메서드은(는) 클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식입니다.",
+        "distinction": "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "trap": "메서드와 상태 코드, 헤더 역할을 뒤섞으면 웹 기본기가 흔들린다 행위 구분은 HTTP 메서드가 맡는다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_method",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_method_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_http_method",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n조회 요청은 읽기 전용으로 설계하고 변경 작업은 별도 메서드로 분리해야 하는 상황",
+      "choices": [
+        "세션",
+        "HTTP 메서드",
+        "쿠키",
+        "SameSite"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "HTTP 메서드은(는) 클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식입니다.",
+        "distinction": "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "trap": "메서드와 상태 코드, 헤더 역할을 뒤섞으면 웹 기본기가 흔들린다 행위 구분은 HTTP 메서드가 맡는다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_method",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_session_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_session",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보",
+      "choices": [
+        "쿠키",
+        "SameSite",
+        "세션",
+        "JWT"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "세션은(는) 사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보입니다.",
+        "distinction": "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "trap": "클라이언트 저장 수단과 서버 상태 개념을 구분하지 않으면 쿠키와 섞인다 상태 유지의 중심은 세션이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_session_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_session",
+      "variation": 2,
+      "prompt": "다음 중 세션에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각",
+        "브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성",
+        "서명된 토큰 형태로 클레임을 전달하는 구조",
+        "사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "세션은(는) 사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보입니다.",
+        "distinction": "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "trap": "클라이언트 저장 수단과 서버 상태 개념을 구분하지 않으면 쿠키와 섞인다 상태 유지의 중심은 세션이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_session_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_session",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+      "choices": [
+        "세션",
+        "쿠키",
+        "SameSite",
+        "JWT"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "세션은(는) 사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보입니다.",
+        "distinction": "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "trap": "클라이언트 저장 수단과 서버 상태 개념을 구분하지 않으면 쿠키와 섞인다 상태 유지의 중심은 세션이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_session_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_session",
+      "variation": 4,
+      "prompt": "다음 중 세션과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "세션은(는) 사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보입니다.",
+        "distinction": "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "trap": "클라이언트 저장 수단과 서버 상태 개념을 구분하지 않으면 쿠키와 섞인다 상태 유지의 중심은 세션이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_session_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_session",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인 후 장바구니 정보가 계속 유지되어야 하는 상황",
+      "choices": [
+        "쿠키",
+        "SameSite",
+        "세션",
+        "JWT"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "세션은(는) 사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보입니다.",
+        "distinction": "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "trap": "클라이언트 저장 수단과 서버 상태 개념을 구분하지 않으면 쿠키와 섞인다 상태 유지의 중심은 세션이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "session",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cookie_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_cookie",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각",
+      "choices": [
+        "SameSite",
+        "JWT",
+        "동일 출처 정책",
+        "쿠키"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "쿠키은(는) 브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각입니다.",
+        "distinction": "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "trap": "쿠키에 저장된 값이 곧 서버 측 세션 상태 전체라고 보면 틀리기 쉽다 브라우저 저장 데이터는 쿠키로 정리한다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cookie",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cookie_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_cookie",
+      "variation": 2,
+      "prompt": "다음 중 쿠키에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각",
+        "브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성",
+        "서명된 토큰 형태로 클레임을 전달하는 구조",
+        "브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "쿠키은(는) 브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각입니다.",
+        "distinction": "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "trap": "쿠키에 저장된 값이 곧 서버 측 세션 상태 전체라고 보면 틀리기 쉽다 브라우저 저장 데이터는 쿠키로 정리한다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cookie",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cookie_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_cookie",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+      "choices": [
+        "SameSite",
+        "쿠키",
+        "JWT",
+        "동일 출처 정책"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "쿠키은(는) 브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각입니다.",
+        "distinction": "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "trap": "쿠키에 저장된 값이 곧 서버 측 세션 상태 전체라고 보면 틀리기 쉽다 브라우저 저장 데이터는 쿠키로 정리한다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cookie",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cookie_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_cookie",
+      "variation": 4,
+      "prompt": "다음 중 쿠키과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "CORS는 SOP 예외를 안전하게 허용하는 장치다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "쿠키은(는) 브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각입니다.",
+        "distinction": "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "trap": "쿠키에 저장된 값이 곧 서버 측 세션 상태 전체라고 보면 틀리기 쉽다 브라우저 저장 데이터는 쿠키로 정리한다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cookie",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cookie_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_cookie",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n브라우저가 다음 요청에도 세션 식별자를 보내야 하는 상황",
+      "choices": [
+        "SameSite",
+        "JWT",
+        "동일 출처 정책",
+        "쿠키"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "쿠키은(는) 브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각입니다.",
+        "distinction": "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다",
+        "trap": "쿠키에 저장된 값이 곧 서버 측 세션 상태 전체라고 보면 틀리기 쉽다 브라우저 저장 데이터는 쿠키로 정리한다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cookie",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_samesite_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_samesite",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성",
+      "choices": [
+        "SameSite",
+        "JWT",
+        "동일 출처 정책",
+        "CORS"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SameSite은(는) 브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성입니다.",
+        "distinction": "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "trap": "쿠키 암호화와 SameSite를 같은 통제로 생각하면 목적이 다르다 교차 사이트 쿠키 전송 제어는 SameSite다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "samesite",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_samesite_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_samesite",
+      "variation": 2,
+      "prompt": "다음 중 SameSite에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서명된 토큰 형태로 클레임을 전달하는 구조",
+        "브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성",
+        "브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책",
+        "서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SameSite은(는) 브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성입니다.",
+        "distinction": "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "trap": "쿠키 암호화와 SameSite를 같은 통제로 생각하면 목적이 다르다 교차 사이트 쿠키 전송 제어는 SameSite다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "samesite",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_samesite_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_samesite",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSecure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+      "choices": [
+        "JWT",
+        "동일 출처 정책",
+        "SameSite",
+        "CORS"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SameSite은(는) 브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성입니다.",
+        "distinction": "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "trap": "쿠키 암호화와 SameSite를 같은 통제로 생각하면 목적이 다르다 교차 사이트 쿠키 전송 제어는 SameSite다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "samesite",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_samesite_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_samesite",
+      "variation": 4,
+      "prompt": "다음 중 SameSite과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SameSite은(는) 브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성입니다.",
+        "distinction": "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "trap": "쿠키 암호화와 SameSite를 같은 통제로 생각하면 목적이 다르다 교차 사이트 쿠키 전송 제어는 SameSite다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "samesite",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_samesite_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_samesite",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n타 사이트에서 날아온 요청에 세션 쿠키 전송을 줄여 CSRF 위험을 낮추는 상황",
+      "choices": [
+        "SameSite",
+        "JWT",
+        "동일 출처 정책",
+        "CORS"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SameSite은(는) 브라우저가 교차 사이트 요청 시 쿠키 전송 범위를 제한하는 속성입니다.",
+        "distinction": "Secure는 전송 채널, HttpOnly는 스크립트 접근 제한, SameSite는 교차 사이트 전송 제어다",
+        "trap": "쿠키 암호화와 SameSite를 같은 통제로 생각하면 목적이 다르다 교차 사이트 쿠키 전송 제어는 SameSite다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "samesite",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_jwt_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_jwt",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서명된 토큰 형태로 클레임을 전달하는 구조",
+      "choices": [
+        "동일 출처 정책",
+        "JWT",
+        "CORS",
+        "CSRF 토큰"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "JWT은(는) 서명된 토큰 형태로 클레임을 전달하는 구조입니다.",
+        "distinction": "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "trap": "토큰이라는 이유만으로 자동 암호화된다고 보면 서명과 암호화 차이를 놓친다 서명된 클레임 토큰이라는 점이 JWT의 핵심이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "jwt",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_jwt_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_jwt",
+      "variation": 2,
+      "prompt": "다음 중 JWT에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책",
+        "서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘",
+        "서명된 토큰 형태로 클레임을 전달하는 구조",
+        "사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "JWT은(는) 서명된 토큰 형태로 클레임을 전달하는 구조입니다.",
+        "distinction": "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "trap": "토큰이라는 이유만으로 자동 암호화된다고 보면 서명과 암호화 차이를 놓친다 서명된 클레임 토큰이라는 점이 JWT의 핵심이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "jwt",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_jwt_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_jwt",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+      "choices": [
+        "동일 출처 정책",
+        "CORS",
+        "CSRF 토큰",
+        "JWT"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "JWT은(는) 서명된 토큰 형태로 클레임을 전달하는 구조입니다.",
+        "distinction": "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "trap": "토큰이라는 이유만으로 자동 암호화된다고 보면 서명과 암호화 차이를 놓친다 서명된 클레임 토큰이라는 점이 JWT의 핵심이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "jwt",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_jwt_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_jwt",
+      "variation": 4,
+      "prompt": "다음 중 JWT과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "JWT은(는) 서명된 토큰 형태로 클레임을 전달하는 구조입니다.",
+        "distinction": "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "trap": "토큰이라는 이유만으로 자동 암호화된다고 보면 서명과 암호화 차이를 놓친다 서명된 클레임 토큰이라는 점이 JWT의 핵심이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "jwt",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_jwt_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_jwt",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n여러 API 서버가 공통 토큰 기반 인증을 확인해야 하는 상황",
+      "choices": [
+        "동일 출처 정책",
+        "JWT",
+        "CORS",
+        "CSRF 토큰"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "JWT은(는) 서명된 토큰 형태로 클레임을 전달하는 구조입니다.",
+        "distinction": "세션과 달리 서버 저장 상태 없이도 인증 정보를 담을 수 있지만 무효화 전략이 중요하다",
+        "trap": "토큰이라는 이유만으로 자동 암호화된다고 보면 서명과 암호화 차이를 놓친다 서명된 클레임 토큰이라는 점이 JWT의 핵심이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "jwt",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_sop_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_sop",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책",
+      "choices": [
+        "CORS",
+        "CSRF 토큰",
+        "동일 출처 정책",
+        "OAuth"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "동일 출처 정책은(는) 브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책입니다.",
+        "distinction": "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "trap": "교차 출처 허용 헤더를 SOP 자체로 설명하면 CORS와 경계가 흐린다 브라우저 기본 차단 원칙은 SOP다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sop",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_sop_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_sop",
+      "variation": 2,
+      "prompt": "다음 중 동일 출처 정책에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘",
+        "사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값",
+        "사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크",
+        "브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "동일 출처 정책은(는) 브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책입니다.",
+        "distinction": "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "trap": "교차 출처 허용 헤더를 SOP 자체로 설명하면 CORS와 경계가 흐린다 브라우저 기본 차단 원칙은 SOP다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sop",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_sop_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_sop",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nCORS는 SOP 예외를 안전하게 허용하는 장치다",
+      "choices": [
+        "동일 출처 정책",
+        "CORS",
+        "CSRF 토큰",
+        "OAuth"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "동일 출처 정책은(는) 브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책입니다.",
+        "distinction": "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "trap": "교차 출처 허용 헤더를 SOP 자체로 설명하면 CORS와 경계가 흐린다 브라우저 기본 차단 원칙은 SOP다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sop",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_sop_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_sop",
+      "variation": 4,
+      "prompt": "다음 중 동일 출처 정책과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "동일 출처 정책은(는) 브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책입니다.",
+        "distinction": "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "trap": "교차 출처 허용 헤더를 SOP 자체로 설명하면 CORS와 경계가 흐린다 브라우저 기본 차단 원칙은 SOP다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sop",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_sop_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_sop",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n악성 페이지가 다른 사이트의 응답 내용을 자유롭게 읽지 못하게 해야 하는 상황",
+      "choices": [
+        "CORS",
+        "CSRF 토큰",
+        "동일 출처 정책",
+        "OAuth"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "동일 출처 정책은(는) 브라우저가 서로 다른 출처 간 스크립트 접근을 기본적으로 제한하는 정책입니다.",
+        "distinction": "CORS는 SOP 예외를 안전하게 허용하는 장치다",
+        "trap": "교차 출처 허용 헤더를 SOP 자체로 설명하면 CORS와 경계가 흐린다 브라우저 기본 차단 원칙은 SOP다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sop",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cors_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_cors",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘",
+      "choices": [
+        "CSRF 토큰",
+        "OAuth",
+        "HttpOnly",
+        "CORS"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "CORS은(는) 서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘입니다.",
+        "distinction": "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "trap": "모든 출처를 무분별하게 허용하면 보안 통제 목적이 사라진다 교차 출처 예외 허용은 CORS다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cors",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cors_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_cors",
+      "variation": 2,
+      "prompt": "다음 중 CORS에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘",
+        "사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값",
+        "사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크",
+        "브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "CORS은(는) 서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘입니다.",
+        "distinction": "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "trap": "모든 출처를 무분별하게 허용하면 보안 통제 목적이 사라진다 교차 출처 예외 허용은 CORS다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cors",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cors_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_cors",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+      "choices": [
+        "CSRF 토큰",
+        "CORS",
+        "OAuth",
+        "HttpOnly"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "CORS은(는) 서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘입니다.",
+        "distinction": "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "trap": "모든 출처를 무분별하게 허용하면 보안 통제 목적이 사라진다 교차 출처 예외 허용은 CORS다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cors",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cors_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_cors",
+      "variation": 4,
+      "prompt": "다음 중 CORS과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "CORS은(는) 서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘입니다.",
+        "distinction": "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "trap": "모든 출처를 무분별하게 허용하면 보안 통제 목적이 사라진다 교차 출처 예외 허용은 CORS다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cors",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_cors_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_cors",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n프론트엔드 도메인과 API 도메인이 달라도 정해진 출처만 호출하도록 허용하는 상황",
+      "choices": [
+        "CSRF 토큰",
+        "OAuth",
+        "HttpOnly",
+        "CORS"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "CORS은(는) 서버가 특정 교차 출처 요청을 브라우저에 허용하도록 명시하는 메커니즘입니다.",
+        "distinction": "SOP를 완전히 없애는 것이 아니라 통제된 예외를 제공한다",
+        "trap": "모든 출처를 무분별하게 허용하면 보안 통제 목적이 사라진다 교차 출처 예외 허용은 CORS다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "cors",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_csrf_token_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_csrf_token",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값",
+      "choices": [
+        "CSRF 토큰",
+        "OAuth",
+        "HttpOnly",
+        "HTTP 메서드"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "CSRF 토큰은(는) 사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값입니다.",
+        "distinction": "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "trap": "토큰이라는 단어만 보고 JWT와 같은 용도로 답하면 안 된다 요청마다 검증하는 랜덤 값은 CSRF 토큰이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf_token",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_csrf_token_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_csrf_token",
+      "variation": 2,
+      "prompt": "다음 중 CSRF 토큰에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크",
+        "사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값",
+        "브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성",
+        "클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "CSRF 토큰은(는) 사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값입니다.",
+        "distinction": "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "trap": "토큰이라는 단어만 보고 JWT와 같은 용도로 답하면 안 된다 요청마다 검증하는 랜덤 값은 CSRF 토큰이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf_token",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_csrf_token_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_csrf_token",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+      "choices": [
+        "OAuth",
+        "HttpOnly",
+        "CSRF 토큰",
+        "HTTP 메서드"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "CSRF 토큰은(는) 사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값입니다.",
+        "distinction": "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "trap": "토큰이라는 단어만 보고 JWT와 같은 용도로 답하면 안 된다 요청마다 검증하는 랜덤 값은 CSRF 토큰이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf_token",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_csrf_token_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_csrf_token",
+      "variation": 4,
+      "prompt": "다음 중 CSRF 토큰과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "CSRF 토큰은(는) 사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값입니다.",
+        "distinction": "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "trap": "토큰이라는 단어만 보고 JWT와 같은 용도로 답하면 안 된다 요청마다 검증하는 랜덤 값은 CSRF 토큰이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf_token",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_csrf_token_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_csrf_token",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n관리자 비밀번호 변경 요청에 위조 방지를 위한 숨은 값을 넣는 상황",
+      "choices": [
+        "CSRF 토큰",
+        "OAuth",
+        "HttpOnly",
+        "HTTP 메서드"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "CSRF 토큰은(는) 사용자가 의도한 요청인지 검증하기 위해 폼이나 요청에 넣는 예측 불가능한 값입니다.",
+        "distinction": "SameSite는 브라우저 동작 제어, CSRF 토큰은 요청 단위 검증이다",
+        "trap": "토큰이라는 단어만 보고 JWT와 같은 용도로 답하면 안 된다 요청마다 검증하는 랜덤 값은 CSRF 토큰이다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "csrf_token",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_oauth_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_oauth",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크",
+      "choices": [
+        "HttpOnly",
+        "OAuth",
+        "HTTP 메서드",
+        "세션"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "OAuth은(는) 사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크입니다.",
+        "distinction": "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "trap": "로그인만 된다고 해서 OAuth를 인증 프로토콜 그 자체로만 보면 범위가 좁다 권한 위임이 핵심이면 OAuth다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "oauth",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_oauth_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_oauth",
+      "variation": 2,
+      "prompt": "다음 중 OAuth에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성",
+        "클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식",
+        "사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크",
+        "사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "OAuth은(는) 사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크입니다.",
+        "distinction": "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "trap": "로그인만 된다고 해서 OAuth를 인증 프로토콜 그 자체로만 보면 범위가 좁다 권한 위임이 핵심이면 OAuth다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "oauth",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_oauth_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_oauth",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+      "choices": [
+        "HttpOnly",
+        "HTTP 메서드",
+        "세션",
+        "OAuth"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "OAuth은(는) 사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크입니다.",
+        "distinction": "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "trap": "로그인만 된다고 해서 OAuth를 인증 프로토콜 그 자체로만 보면 범위가 좁다 권한 위임이 핵심이면 OAuth다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "oauth",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_oauth_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_oauth",
+      "variation": 4,
+      "prompt": "다음 중 OAuth과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "OAuth은(는) 사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크입니다.",
+        "distinction": "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "trap": "로그인만 된다고 해서 OAuth를 인증 프로토콜 그 자체로만 보면 범위가 좁다 권한 위임이 핵심이면 OAuth다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "oauth",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_oauth_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_oauth",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n외부 서비스가 사용자 비밀번호를 모르고도 일정 범위의 API 접근 권한을 얻어야 하는 상황",
+      "choices": [
+        "HttpOnly",
+        "OAuth",
+        "HTTP 메서드",
+        "세션"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "OAuth은(는) 사용자 자격증명을 직접 공유하지 않고 권한 위임을 수행하는 프레임워크입니다.",
+        "distinction": "인증 자체보다 제3자 애플리케이션에 권한을 위임하는 목적이 더 크다",
+        "trap": "로그인만 된다고 해서 OAuth를 인증 프로토콜 그 자체로만 보면 범위가 좁다 권한 위임이 핵심이면 OAuth다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "oauth",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_only_q1",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_http_only",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성",
+      "choices": [
+        "HTTP 메서드",
+        "세션",
+        "HttpOnly",
+        "쿠키"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "HttpOnly은(는) 브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성입니다.",
+        "distinction": "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "trap": "교차 사이트 전송 제어 문제를 HttpOnly로 답하면 SameSite와 혼동한 것이다 스크립트 접근 차단은 HttpOnly다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_only",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_only_q2",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_1",
+      "repeat_group": "module_09_web_foundation_http_only",
+      "variation": 2,
+      "prompt": "다음 중 HttpOnly에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "클라이언트가 자원에 대해 수행할 행위를 표현하는 요청 방식",
+        "사용자와 서버 간 연속된 상호작용 상태를 식별·유지하기 위한 정보",
+        "브라우저에 저장되어 요청과 함께 전송될 수 있는 작은 데이터 조각",
+        "브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "HttpOnly은(는) 브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성입니다.",
+        "distinction": "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "trap": "교차 사이트 전송 제어 문제를 HttpOnly로 답하면 SameSite와 혼동한 것이다 스크립트 접근 차단은 HttpOnly다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_only",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_only_q3",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_http_only",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSecure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+      "choices": [
+        "HttpOnly",
+        "HTTP 메서드",
+        "세션",
+        "쿠키"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "HttpOnly은(는) 브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성입니다.",
+        "distinction": "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "trap": "교차 사이트 전송 제어 문제를 HttpOnly로 답하면 SameSite와 혼동한 것이다 스크립트 접근 차단은 HttpOnly다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_only",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_only_q4",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_2",
+      "repeat_group": "module_09_web_foundation_http_only",
+      "variation": 4,
+      "prompt": "다음 중 HttpOnly과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "URL이 자원을 가리킨다면 메서드는 그 자원에 무엇을 할지 나타낸다",
+        "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "쿠키는 저장 매체일 수 있고 세션은 서버 측 상태 개념에 더 가깝다",
+        "세션 식별자를 담을 수 있지만 세션 그 자체와는 다르다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "HttpOnly은(는) 브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성입니다.",
+        "distinction": "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "trap": "교차 사이트 전송 제어 문제를 HttpOnly로 답하면 SameSite와 혼동한 것이다 스크립트 접근 차단은 HttpOnly다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_only",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_09_web_foundation_http_only_q5",
+      "module_id": "module_09_web_foundation",
+      "stage_id": "stage_3",
+      "repeat_group": "module_09_web_foundation_http_only",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\nXSS가 있어도 세션 쿠키를 스크립트에서 읽기 어렵게 해야 하는 상황",
+      "choices": [
+        "HTTP 메서드",
+        "세션",
+        "HttpOnly",
+        "쿠키"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "HttpOnly은(는) 브라우저 스크립트가 쿠키에 직접 접근하지 못하게 하는 속성입니다.",
+        "distinction": "Secure는 HTTPS 전송 제한, HttpOnly는 자바스크립트 접근 제한이다",
+        "trap": "교차 사이트 전송 제어 문제를 HttpOnly로 답하면 SameSite와 혼동한 것이다 스크립트 접근 차단은 HttpOnly다",
+        "next_variation": "웹 구조·세션·인증·쿠키·SOP/CORS 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "http_only",
+        "web",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    }
+  ]
+}

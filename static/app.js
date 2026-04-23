@@ -1,29 +1,42 @@
-const STORAGE_KEY = "security-study-corpus-progress-v1";
+const STORAGE_KEY = "security-study-corpus-progress-v2";
+
+const STAGE_META = {
+  stage_1: { id: "stage_1", title: "1단계 개념 고정" },
+  stage_2: { id: "stage_2", title: "2단계 구분 훈련" },
+  stage_3: { id: "stage_3", title: "3단계 상황 적용" }
+};
 
 const state = {
-  path: null,
-  drills: [],
+  modulesData: null,
+  questionManifest: null,
   publicTracks: [],
   securityExams: [],
+  moduleIndex: new Map(),
+  packCache: new Map(),
+  questionIndex: new Map(),
   filters: {
+    module: "all",
     stage: "all",
-    concept: "all",
     exam: "all",
-    reviewMode: "all"
+    reviewMode: "all",
+    repeatGroup: null
   },
   filtered: [],
   currentQuestionId: null,
   explanationOpen: false,
   currentAnswerIndex: null,
   lastAnswerCorrect: null,
+  mockSession: null,
   progress: loadProgress()
 };
 
 function createEmptyProgress() {
   return {
+    version: 2,
     answers: {},
     favorites: {},
-    history: []
+    history: [],
+    mock_history: []
   };
 }
 
@@ -31,13 +44,28 @@ function loadProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) {
-      return createEmptyProgress();
+      const legacy = localStorage.getItem("security-study-corpus-progress-v1");
+      if (!legacy) {
+        return createEmptyProgress();
+      }
+
+      const parsedLegacy = JSON.parse(legacy);
+      return {
+        version: 2,
+        answers: parsedLegacy.answers ?? {},
+        favorites: parsedLegacy.favorites ?? {},
+        history: Array.isArray(parsedLegacy.history) ? parsedLegacy.history : [],
+        mock_history: []
+      };
     }
+
     const parsed = JSON.parse(raw);
     return {
+      version: 2,
       answers: parsed.answers ?? {},
       favorites: parsed.favorites ?? {},
-      history: Array.isArray(parsed.history) ? parsed.history : []
+      history: Array.isArray(parsed.history) ? parsed.history : [],
+      mock_history: Array.isArray(parsed.mock_history) ? parsed.mock_history : []
     };
   } catch (error) {
     return createEmptyProgress();
@@ -48,43 +76,95 @@ function saveProgress() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
 }
 
+async function loadJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`필수 파일을 불러오지 못했습니다: ${url}`);
+  }
+  return response.json();
+}
+
 async function loadData() {
-  const [pathRes, drillsRes, publicTracksRes, securityExamsRes] = await Promise.all([
-    fetch("data/concept-learning-path.json"),
-    fetch("data/concept-drills.json"),
-    fetch("data/public-service-tracks.json"),
-    fetch("data/security-exams.json")
+  const [modulesData, questionManifest, publicTracks, securityExams] = await Promise.all([
+    loadJson("data/modules.json"),
+    loadJson("data/question-bank-manifest.json"),
+    loadJson("data/public-service-tracks.json"),
+    loadJson("data/security-exams.json")
   ]);
 
-  if (!pathRes.ok || !drillsRes.ok || !publicTracksRes.ok || !securityExamsRes.ok) {
-    throw new Error("필수 데이터 파일을 불러오지 못했습니다.");
-  }
+  state.modulesData = modulesData;
+  state.questionManifest = questionManifest;
+  state.publicTracks = publicTracks.tracks;
+  state.securityExams = securityExams.exams;
+  state.moduleIndex = new Map(modulesData.modules.map((module) => [module.module_id, module]));
 
-  state.path = await pathRes.json();
-  state.drills = (await drillsRes.json()).drills;
-  state.publicTracks = (await publicTracksRes.json()).tracks;
-  state.securityExams = (await securityExamsRes.json()).exams;
-  applyFilters({ preserveCurrent: false });
+  await ensureLoadedModuleIds(getSelectedModuleIds());
+  await applyFilters({ preserveCurrent: false, finishMock: false });
 }
 
 function byId(id) {
   return document.getElementById(id);
 }
 
+function getSelectedModuleIds() {
+  if (!state.modulesData) {
+    return [];
+  }
+  if (state.filters.module === "all") {
+    return state.modulesData.modules.map((module) => module.module_id);
+  }
+  return [state.filters.module];
+}
+
+function getPackMeta(moduleId) {
+  return state.questionManifest.packs.find((pack) => pack.module_id === moduleId) ?? null;
+}
+
+async function ensureLoadedModuleIds(moduleIds) {
+  const tasks = moduleIds
+    .filter((moduleId) => !state.packCache.has(moduleId))
+    .map(async (moduleId) => {
+      const packMeta = getPackMeta(moduleId);
+      if (!packMeta) {
+        throw new Error(`문제팩 메타데이터를 찾지 못했습니다: ${moduleId}`);
+      }
+      const pack = await loadJson(packMeta.pack_path);
+      state.packCache.set(moduleId, pack.questions);
+      pack.questions.forEach((question) => {
+        state.questionIndex.set(question.id, question);
+      });
+    });
+
+  await Promise.all(tasks);
+}
+
+function getAllQuestions() {
+  return [...state.questionIndex.values()];
+}
+
+function getQuestionById(questionId) {
+  return state.questionIndex.get(questionId) ?? null;
+}
+
+function getModule(moduleId) {
+  return state.moduleIndex.get(moduleId) ?? null;
+}
+
 function getCurrentQuestion() {
-  return state.filtered.find((item) => item.id === state.currentQuestionId) ?? state.filtered[0] ?? null;
+  const pool = getWorkingPool();
+  return pool.find((question) => question.id === state.currentQuestionId) ?? pool[0] ?? null;
 }
 
-function getConcept(conceptId) {
-  return state.path.concepts.find((item) => item.concept_id === conceptId) ?? null;
+function getWorkingPool() {
+  if (state.mockSession) {
+    return state.mockSession.questionIds.map((questionId) => getQuestionById(questionId)).filter(Boolean);
+  }
+  return state.filtered;
 }
 
-function getStage(stageId) {
-  return state.path.stages.find((item) => item.stage_id === stageId) ?? null;
-}
-
-function getAnswerRecord(questionId) {
+function getQuestionRecord(questionId) {
   return state.progress.answers[questionId] ?? {
+    module_id: getQuestionById(questionId)?.module_id ?? null,
     attempts: 0,
     correct: 0,
     wrong: 0,
@@ -97,10 +177,6 @@ function isFavorite(questionId) {
   return Boolean(state.progress.favorites[questionId]);
 }
 
-function getUniqueExamNames() {
-  return [...new Set(state.drills.flatMap((item) => item.exam_overlap))].sort((left, right) => left.localeCompare(right, "ko"));
-}
-
 function formatPercent(numerator, denominator) {
   if (!denominator) {
     return "0%";
@@ -110,72 +186,70 @@ function formatPercent(numerator, denominator) {
 
 function getOverallStats() {
   const records = Object.values(state.progress.answers);
-  const answered = records.filter((item) => item.attempts > 0).length;
-  const attempts = records.reduce((sum, item) => sum + item.attempts, 0);
-  const correct = records.reduce((sum, item) => sum + item.correct, 0);
-  const wrong = records.reduce((sum, item) => sum + item.wrong, 0);
-  const favorites = Object.keys(state.progress.favorites).length;
+  const answered = records.filter((record) => record.attempts > 0).length;
+  const attempts = records.reduce((sum, record) => sum + record.attempts, 0);
+  const correct = records.reduce((sum, record) => sum + record.correct, 0);
 
   return {
     answered,
     attempts,
     correct,
-    wrong,
-    favorites,
+    wrong: attempts - correct,
+    favorites: Object.keys(state.progress.favorites).length,
     accuracy: formatPercent(correct, attempts)
   };
 }
 
-function getConceptStats(conceptId) {
-  const questions = state.drills.filter((item) => item.concept_id === conceptId);
+function getModuleStats(moduleId) {
+  const questions = getAllQuestions().filter((question) => question.module_id === moduleId);
   const totals = questions.reduce(
-    (acc, question) => {
-      const record = getAnswerRecord(question.id);
-      acc.questionCount += 1;
-      acc.attempts += record.attempts;
-      acc.correct += record.correct;
-      acc.wrong += record.wrong;
-      acc.answered += record.attempts > 0 ? 1 : 0;
-      return acc;
+    (accumulator, question) => {
+      const record = getQuestionRecord(question.id);
+      accumulator.questions += 1;
+      accumulator.answered += record.attempts > 0 ? 1 : 0;
+      accumulator.attempts += record.attempts;
+      accumulator.correct += record.correct;
+      accumulator.wrong += record.wrong;
+      return accumulator;
     },
-    { questionCount: 0, attempts: 0, correct: 0, wrong: 0, answered: 0 }
+    { questions: 0, answered: 0, attempts: 0, correct: 0, wrong: 0 }
   );
 
   return {
     ...totals,
-    accuracy: formatPercent(totals.correct, totals.attempts),
-    coverage: formatPercent(totals.answered, totals.questionCount)
+    coverage: formatPercent(totals.answered, totals.questions),
+    accuracy: formatPercent(totals.correct, totals.attempts)
   };
 }
 
-function getRecommendedConcept() {
-  const ranked = state.path.concepts
-    .map((concept) => ({
-      concept,
-      stats: getConceptStats(concept.concept_id)
-    }))
+function getRecommendedModule() {
+  return state.modulesData.modules
+    .map((module) => ({ module, stats: getModuleStats(module.module_id) }))
     .sort((left, right) => {
-      const leftScore = left.stats.answered === 0 ? -1 : left.stats.correct / Math.max(left.stats.attempts, 1);
-      const rightScore = right.stats.answered === 0 ? -1 : right.stats.correct / Math.max(right.stats.attempts, 1);
+      const leftScore = left.stats.attempts ? left.stats.correct / left.stats.attempts : -1;
+      const rightScore = right.stats.attempts ? right.stats.correct / right.stats.attempts : -1;
+      const leftCoverage = left.stats.questions ? left.stats.answered / left.stats.questions : 0;
+      const rightCoverage = right.stats.questions ? right.stats.answered / right.stats.questions : 0;
       if (leftScore !== rightScore) {
         return leftScore - rightScore;
       }
-      return left.concept.priority - right.concept.priority;
-    });
-
-  return ranked[0] ?? null;
+      if (leftCoverage !== rightCoverage) {
+        return leftCoverage - rightCoverage;
+      }
+      return left.module.order - right.module.order;
+    })[0];
 }
 
 function getQuestionScore(question) {
-  const record = getAnswerRecord(question.id);
-  if (record.attempts === 0) {
+  const record = getQuestionRecord(question.id);
+  if (!record.attempts) {
     return -1;
   }
   return record.correct / record.attempts;
 }
 
-function getReviewModePredicate(question) {
-  const record = getAnswerRecord(question.id);
+function matchesReviewMode(question) {
+  const record = getQuestionRecord(question.id);
   switch (state.filters.reviewMode) {
     case "fresh":
       return record.attempts === 0;
@@ -188,44 +262,43 @@ function getReviewModePredicate(question) {
   }
 }
 
-function sortFilteredQuestions(questions) {
+function matchesFilters(question) {
+  const stageOk = state.filters.stage === "all" || question.stage_id === state.filters.stage;
+  const examOk = state.filters.exam === "all" || question.exam_overlap.includes(state.filters.exam);
+  const reviewOk = matchesReviewMode(question);
+  const repeatGroupOk = !state.filters.repeatGroup || question.repeat_group === state.filters.repeatGroup;
+  return stageOk && examOk && reviewOk && repeatGroupOk;
+}
+
+function sortQuestions(questions) {
   return [...questions].sort((left, right) => {
-    const leftConcept = getConcept(left.concept_id);
-    const rightConcept = getConcept(right.concept_id);
-    const leftScore = getQuestionScore(left);
-    const rightScore = getQuestionScore(right);
+    const leftModule = getModule(left.module_id);
+    const rightModule = getModule(right.module_id);
 
-    if (state.filters.reviewMode === "wrong") {
-      if (leftScore !== rightScore) {
-        return leftScore - rightScore;
-      }
+    if ((leftModule?.order ?? 999) !== (rightModule?.order ?? 999)) {
+      return (leftModule?.order ?? 999) - (rightModule?.order ?? 999);
     }
 
-    if (leftConcept?.priority !== rightConcept?.priority) {
-      return (leftConcept?.priority ?? 999) - (rightConcept?.priority ?? 999);
-    }
-
-    if (left.stage_id !== right.stage_id) {
-      return left.stage_id.localeCompare(right.stage_id);
+    if (left.repeat_group !== right.repeat_group) {
+      return left.repeat_group.localeCompare(right.repeat_group, "ko");
     }
 
     return left.variation - right.variation;
   });
 }
 
-function applyFilters({ preserveCurrent = true } = {}) {
+async function applyFilters({ preserveCurrent = true, finishMock = true } = {}) {
+  if (finishMock && state.mockSession) {
+    finishMockSession("filter-change");
+  }
+
   const previousQuestionId = preserveCurrent ? state.currentQuestionId : null;
+  await ensureLoadedModuleIds(getSelectedModuleIds());
 
-  const filtered = state.drills.filter((question) => {
-    const stageOk = state.filters.stage === "all" || question.stage_id === state.filters.stage;
-    const conceptOk = state.filters.concept === "all" || question.concept_id === state.filters.concept;
-    const examOk = state.filters.exam === "all" || question.exam_overlap.includes(state.filters.exam);
-    const reviewOk = getReviewModePredicate(question);
-    return stageOk && conceptOk && examOk && reviewOk;
-  });
-
-  state.filtered = sortFilteredQuestions(filtered);
-  state.currentQuestionId = state.filtered.some((item) => item.id === previousQuestionId)
+  const selectedModules = new Set(getSelectedModuleIds());
+  const pool = getAllQuestions().filter((question) => selectedModules.has(question.module_id));
+  state.filtered = sortQuestions(pool.filter(matchesFilters));
+  state.currentQuestionId = state.filtered.some((question) => question.id === previousQuestionId)
     ? previousQuestionId
     : state.filtered[0]?.id ?? null;
   resetQuestionView();
@@ -236,6 +309,60 @@ function resetQuestionView() {
   state.explanationOpen = false;
   state.currentAnswerIndex = null;
   state.lastAnswerCorrect = null;
+}
+
+function randomize(array) {
+  const copy = [...array];
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [copy[index], copy[swapIndex]] = [copy[swapIndex], copy[index]];
+  }
+  return copy;
+}
+
+function startMockSession(size) {
+  const basePool = state.filtered.length ? state.filtered : getAllQuestions();
+  const shuffled = randomize(basePool);
+  const picked = shuffled.slice(0, Math.min(size, shuffled.length));
+  if (!picked.length) {
+    return;
+  }
+
+  state.mockSession = {
+    startedAt: new Date().toISOString(),
+    size: picked.length,
+    questionIds: picked.map((question) => question.id),
+    results: {}
+  };
+  state.currentQuestionId = state.mockSession.questionIds[0];
+  resetQuestionView();
+  renderAll();
+}
+
+function finishMockSession(reason = "manual") {
+  if (!state.mockSession) {
+    return;
+  }
+
+  const resultEntries = Object.entries(state.mockSession.results);
+  const correct = resultEntries.filter(([, value]) => value === true).length;
+  const wrong = resultEntries.filter(([, value]) => value === false).length;
+  const unanswered = state.mockSession.questionIds.length - resultEntries.length;
+
+  state.progress.mock_history.unshift({
+    started_at: state.mockSession.startedAt,
+    finished_at: new Date().toISOString(),
+    size: state.mockSession.size,
+    correct,
+    wrong,
+    unanswered,
+    reason,
+    modules: [...new Set(state.mockSession.questionIds.map((questionId) => getQuestionById(questionId)?.module_id).filter(Boolean))]
+  });
+  state.progress.mock_history = state.progress.mock_history.slice(0, 20);
+  saveProgress();
+
+  state.mockSession = null;
 }
 
 function makeButton(label, active, onClick) {
@@ -249,75 +376,87 @@ function makeButton(label, active, onClick) {
 
 function renderStats() {
   const overall = getOverallStats();
-  byId("stage-count").textContent = state.path.stages.length;
-  byId("concept-count").textContent = state.path.concepts.length;
-  byId("question-count").textContent = state.drills.length;
+  const sourceCount = state.publicTracks.reduce((sum, track) => sum + track.official_sources.length + track.public_sources.length, 0)
+    + state.securityExams.reduce((sum, exam) => sum + exam.official_sources.length + exam.public_sources.length, 0);
+
+  byId("module-count").textContent = state.modulesData.total_modules;
+  byId("generated-count").textContent = state.questionManifest.total_questions;
   byId("answered-count").textContent = overall.answered;
   byId("accuracy-rate").textContent = overall.accuracy;
+  byId("mock-count").textContent = state.progress.mock_history.length;
+  byId("source-count").textContent = sourceCount;
+}
+
+function renderModuleFilters() {
+  const root = byId("module-filters");
+  root.innerHTML = "";
+  root.appendChild(
+    makeButton("전체", state.filters.module === "all", async () => {
+      state.filters.module = "all";
+      state.filters.repeatGroup = null;
+      await applyFilters();
+    })
+  );
+
+  state.modulesData.modules.forEach((module) => {
+    root.appendChild(
+      makeButton(`${module.order}. ${module.title}`, state.filters.module === module.module_id, async () => {
+        state.filters.module = module.module_id;
+        state.filters.repeatGroup = null;
+        await applyFilters({ preserveCurrent: false });
+      })
+    );
+  });
 }
 
 function renderStageFilters() {
   const root = byId("stage-filters");
   root.innerHTML = "";
+
   root.appendChild(
-    makeButton("전체", state.filters.stage === "all", () => {
+    makeButton("전체", state.filters.stage === "all", async () => {
       state.filters.stage = "all";
-      applyFilters();
+      await applyFilters();
     })
   );
 
-  state.path.stages.forEach((stage) => {
+  Object.values(STAGE_META).forEach((stage) => {
     root.appendChild(
-      makeButton(stage.title, state.filters.stage === stage.stage_id, () => {
-        state.filters.stage = stage.stage_id;
-        applyFilters();
+      makeButton(stage.title, state.filters.stage === stage.id, async () => {
+        state.filters.stage = stage.id;
+        await applyFilters();
       })
     );
   });
 }
 
-function renderConceptFilters() {
-  const root = byId("concept-filters");
-  root.innerHTML = "";
-  root.appendChild(
-    makeButton("전체", state.filters.concept === "all", () => {
-      state.filters.concept = "all";
-      applyFilters();
-    })
-  );
-
-  state.path.concepts.forEach((concept) => {
-    root.appendChild(
-      makeButton(concept.title, state.filters.concept === concept.concept_id, () => {
-        state.filters.concept = concept.concept_id;
-        applyFilters();
-      })
-    );
-  });
+function getUniqueExamNames() {
+  return [...new Set(state.modulesData.modules.flatMap((module) => module.related_exams))].sort((left, right) => left.localeCompare(right, "ko"));
 }
 
 function renderExamFilters() {
   const root = byId("exam-filters");
   root.innerHTML = "";
   root.appendChild(
-    makeButton("전체", state.filters.exam === "all", () => {
+    makeButton("전체", state.filters.exam === "all", async () => {
       state.filters.exam = "all";
-      applyFilters();
+      await applyFilters();
     })
   );
 
   getUniqueExamNames().forEach((examName) => {
     root.appendChild(
-      makeButton(examName, state.filters.exam === examName, () => {
+      makeButton(examName, state.filters.exam === examName, async () => {
         state.filters.exam = examName;
-        applyFilters();
+        await applyFilters();
       })
     );
   });
 }
 
-function renderReviewModeFilters() {
-  const root = byId("review-mode-filters");
+function renderReviewFilters() {
+  const root = byId("review-filters");
+  root.innerHTML = "";
   const modes = [
     { id: "all", label: "전체" },
     { id: "fresh", label: "새 문제" },
@@ -325,114 +464,103 @@ function renderReviewModeFilters() {
     { id: "favorite", label: "즐겨찾기" }
   ];
 
-  root.innerHTML = "";
   modes.forEach((mode) => {
     root.appendChild(
-      makeButton(mode.label, state.filters.reviewMode === mode.id, () => {
+      makeButton(mode.label, state.filters.reviewMode === mode.id, async () => {
         state.filters.reviewMode = mode.id;
-        applyFilters();
+        await applyFilters();
       })
     );
   });
 }
 
-function renderConceptSummary() {
-  const root = byId("concept-summary");
+function renderMockStatus() {
+  const root = byId("mock-status");
+  if (!state.mockSession) {
+    root.innerHTML = "<p>현재 필터를 기준으로 25문항 또는 50문항 모의 테스트를 시작할 수 있습니다.</p>";
+    return;
+  }
 
-  if (state.filters.concept === "all") {
-    const recommended = getRecommendedConcept();
+  const answered = Object.keys(state.mockSession.results).length;
+  const correct = Object.values(state.mockSession.results).filter((value) => value === true).length;
+  root.innerHTML = `
+    <strong>모의 진행 중</strong>
+    <p>${answered}/${state.mockSession.size}문항 풀이 완료 · 현재 정답 ${correct}문항</p>
+    <p>필터나 반복팩을 바꾸면 현재 모의 기록이 종료 처리됩니다.</p>
+  `;
+}
+
+function renderModuleSummary() {
+  const root = byId("module-summary");
+  if (state.filters.module === "all") {
+    const recommended = getRecommendedModule();
     if (!recommended) {
-      root.innerHTML = "<p>개념 요약을 불러올 수 없습니다.</p>";
+      root.innerHTML = "<p>추천 모듈을 계산할 수 없습니다.</p>";
       return;
     }
 
     root.innerHTML = `
       <strong>전체 모드</strong>
-      <p>현재는 전체 드릴을 섞어 푸는 중입니다. 가장 먼저 보강할 개념으로 <strong>${recommended.concept.title}</strong>을 추천합니다.</p>
-      <p>이유: 시도 ${recommended.stats.attempts}회, 정답률 ${recommended.stats.accuracy}, 커버리지 ${recommended.stats.coverage}</p>
+      <p>현재 가장 먼저 보는 것이 좋은 모듈은 <strong>${recommended.module.title}</strong>입니다.</p>
+      <p>커버리지 ${recommended.stats.coverage} · 정답률 ${recommended.stats.accuracy}</p>
+      <p>${recommended.module.description}</p>
     `;
     return;
   }
 
-  const concept = getConcept(state.filters.concept);
-  if (!concept) {
-    root.innerHTML = "<p>개념 정보를 찾을 수 없습니다.</p>";
+  const module = getModule(state.filters.module);
+  if (!module) {
+    root.innerHTML = "<p>모듈 정보를 찾을 수 없습니다.</p>";
     return;
   }
 
-  const stats = getConceptStats(concept.concept_id);
-  const goals = concept.learning_goals.map((goal) => `<li>${goal}</li>`).join("");
-  const overlaps = concept.common_exams.join(", ");
+  const summary = module.concept_summary;
+  const core = summary.core_definitions.map((entry) => `<li>${entry}</li>`).join("");
+  const confusions = summary.common_confusions.map((entry) => `<li>${entry}</li>`).join("");
+  const memory = summary.memory_points.map((entry) => `<li>${entry}</li>`).join("");
+  const traps = summary.common_traps.map((entry) => `<li>${entry}</li>`).join("");
+
   root.innerHTML = `
-    <strong>${concept.title}</strong>
-    <p>겹치는 시험: ${overlaps}</p>
-    <p>커버리지 ${stats.coverage} · 정답률 ${stats.accuracy}</p>
-    <ul>${goals}</ul>
+    <strong>${module.title}</strong>
+    <p>${module.description}</p>
+    <p>관련 시험: ${module.related_exams.join(", ")}</p>
+    <p>학습 목표: ${module.learning_goals.join(" / ")}</p>
+    <h3>핵심 정의</h3>
+    <ul>${core}</ul>
+    <h3>헷갈리는 개념 비교</h3>
+    <ul>${confusions}</ul>
+    <h3>암기 포인트</h3>
+    <ul>${memory}</ul>
+    <h3>자주 틀리는 함정</h3>
+    <ul>${traps}</ul>
   `;
-}
-
-function renderSidebarMetrics() {
-  const wrongCount = state.filtered.filter((item) => getAnswerRecord(item.id).wrong > 0).length;
-  byId("pool-count").textContent = state.filtered.length;
-  byId("pool-wrong-count").textContent = wrongCount;
-  byId("favorite-count").textContent = Object.keys(state.progress.favorites).length;
-
-  const recommended = getRecommendedConcept();
-  byId("recommended-focus").textContent = recommended
-    ? `${recommended.concept.title} · 정답률 ${recommended.stats.accuracy} · 커버리지 ${recommended.stats.coverage}`
-    : "추천 포커스를 계산할 수 없습니다.";
-}
-
-function getQuestionStatusClass(questionId) {
-  const record = getAnswerRecord(questionId);
-  if (record.attempts === 0) {
-    return "fresh";
-  }
-  if (record.wrong > 0 && record.lastResult === false) {
-    return "wrong";
-  }
-  if (record.correct > 0) {
-    return "mastered";
-  }
-  return "fresh";
-}
-
-function getQuestionStatusLabel(questionId) {
-  const record = getAnswerRecord(questionId);
-  if (record.attempts === 0) {
-    return "새 문제";
-  }
-  if (record.lastResult === false) {
-    return "최근 오답";
-  }
-  return "최근 정답";
 }
 
 function renderQuestionList() {
   const root = byId("question-list");
+  const pool = getWorkingPool();
   root.innerHTML = "";
-  byId("pool-badge").textContent = `${state.filtered.length}문항`;
+  byId("pool-badge").textContent = `${pool.length}문항`;
 
-  if (!state.filtered.length) {
-    root.innerHTML = "<p>현재 필터에 맞는 문제가 없습니다.</p>";
+  if (!pool.length) {
+    root.innerHTML = "<p>현재 조건에 맞는 문제가 없습니다.</p>";
     return;
   }
 
-  state.filtered.forEach((question, index) => {
-    const concept = getConcept(question.concept_id);
-    const stage = getStage(question.stage_id);
+  pool.forEach((question, index) => {
+    const module = getModule(question.module_id);
     const button = document.createElement("button");
-    const statusClass = getQuestionStatusClass(question.id);
-    const favoriteClass = isFavorite(question.id) ? " favorite" : "";
+    const record = getQuestionRecord(question.id);
+    const statusClass = record.attempts === 0 ? "fresh" : record.lastResult === false ? "wrong" : "mastered";
     button.type = "button";
-    button.className = `question-chip ${statusClass}${question.id === state.currentQuestionId ? " active" : ""}${favoriteClass}`;
+    button.className = `question-chip ${statusClass}${isFavorite(question.id) ? " favorite" : ""}${question.id === state.currentQuestionId ? " active" : ""}`;
     button.innerHTML = `
       <span class="chip-order">${index + 1}</span>
       <div class="chip-copy">
-        <strong>${concept?.title ?? question.concept_id}</strong>
-        <small>${stage?.title ?? question.stage_id} · 변형 ${question.variation}</small>
+        <strong>${module?.title ?? question.module_id}</strong>
+        <small>${STAGE_META[question.stage_id]?.title ?? question.stage_id} · 변형 ${question.variation}</small>
       </div>
-      <span class="chip-status">${getQuestionStatusLabel(question.id)}</span>
+      <span class="chip-status">${record.attempts === 0 ? "새 문제" : record.lastResult === false ? "최근 오답" : "최근 정답"}</span>
     `;
     button.addEventListener("click", () => {
       state.currentQuestionId = question.id;
@@ -443,40 +571,65 @@ function renderQuestionList() {
   });
 }
 
+function renderRepeatGroupBox(question) {
+  const root = byId("repeat-group-box");
+  if (!question) {
+    root.innerHTML = "<p>반복 그룹을 기준으로 같은 개념의 변형 문제를 연속해서 학습할 수 있습니다.</p>";
+    return;
+  }
+
+  const groupQuestions = getAllQuestions()
+    .filter((item) => item.repeat_group === question.repeat_group)
+    .sort((left, right) => left.variation - right.variation);
+  const index = groupQuestions.findIndex((item) => item.id === question.id) + 1;
+  const answered = groupQuestions.filter((item) => getQuestionRecord(item.id).attempts > 0).length;
+
+  root.innerHTML = `
+    <strong>반복 그룹 ${index}/${groupQuestions.length}</strong>
+    <p>${getModule(question.module_id)?.title ?? question.module_id} 안에서 같은 개념을 정의형, 구분형, 상황형으로 다시 묻는 묶음입니다.</p>
+    <div class="repeat-group-metrics">
+      <span>풀이 ${answered}/${groupQuestions.length}</span>
+      <span>반복팩 ${state.filters.repeatGroup === question.repeat_group ? "고정 중" : "해제됨"}</span>
+    </div>
+  `;
+}
+
 function renderQuestionDetail() {
   const question = getCurrentQuestion();
   const result = byId("result-banner");
   const favoriteButton = byId("favorite-btn");
+  const repeatButton = byId("repeat-pack-btn");
 
   if (!question) {
-    byId("question-meta").textContent = "선택된 문제가 없습니다.";
-    byId("question-prompt").textContent = "문제를 찾을 수 없습니다.";
+    byId("question-meta").textContent = "문제를 찾을 수 없습니다.";
+    byId("question-prompt").textContent = "필터를 조정하거나 모듈을 선택하세요.";
     byId("choices").innerHTML = "";
-    favoriteButton.textContent = "별표";
-    result.className = "result-banner hidden";
     byId("explanation").classList.add("hidden");
+    favoriteButton.textContent = "즐겨찾기";
+    repeatButton.textContent = "반복팩";
+    result.className = "result-banner hidden";
+    renderRepeatGroupBox(null);
     return;
   }
 
-  const concept = getConcept(question.concept_id);
-  const stage = getStage(question.stage_id);
-  byId("question-meta").textContent = `${stage?.title ?? question.stage_id} · ${concept?.title ?? question.concept_id} · 변형 ${question.variation}`;
+  const module = getModule(question.module_id);
+  byId("question-meta").textContent = `${module?.title ?? question.module_id} · ${STAGE_META[question.stage_id]?.title ?? question.stage_id} · ${question.difficulty}`;
   byId("question-prompt").textContent = question.prompt;
-  favoriteButton.textContent = isFavorite(question.id) ? "별표 해제" : "별표";
+  favoriteButton.textContent = isFavorite(question.id) ? "즐겨찾기 해제" : "즐겨찾기";
+  repeatButton.textContent = state.filters.repeatGroup === question.repeat_group ? "반복팩 해제" : "반복팩 고정";
+  renderRepeatGroupBox(question);
 
   result.className = "result-banner hidden";
   result.textContent = "";
-
   if (state.lastAnswerCorrect !== null) {
     result.className = `result-banner ${state.lastAnswerCorrect ? "success" : "fail"}`;
     result.textContent = state.lastAnswerCorrect
-      ? "정답입니다. 해설을 바로 읽고 같은 개념 변형으로 이어가면 효과가 좋습니다."
-      : `오답입니다. 정답은 ${question.answer_index + 1}번입니다. 바로 아래 해설에서 구분 포인트를 확인하세요.`;
+      ? "정답입니다. 해설을 열고 같은 반복 그룹을 한 번 더 이어가면 개념이 더 오래 남습니다."
+      : `오답입니다. 정답은 ${question.answer_index + 1}번입니다. 아래 해설에서 구분 포인트를 확인하세요.`;
   }
 
   const choicesRoot = byId("choices");
   choicesRoot.innerHTML = "";
-
   question.choices.forEach((choice, index) => {
     const button = document.createElement("button");
     const answered = state.currentAnswerIndex !== null;
@@ -502,14 +655,30 @@ function renderQuestionDetail() {
   renderExplanation(question);
 }
 
+function renderExplanation(question) {
+  byId("exp-core").textContent = question.explanation.core;
+  byId("exp-distinction").textContent = question.explanation.distinction;
+  byId("exp-trap").textContent = question.explanation.trap;
+  byId("exp-next").textContent = question.explanation.next_variation;
+
+  const examTags = byId("exam-tags");
+  examTags.innerHTML = question.exam_overlap.map((examName) => `<span>${examName}</span>`).join("");
+  const sourceTags = byId("source-basis-tags");
+  sourceTags.innerHTML = question.source_basis.map((source) => `<span>${source}</span>`).join("");
+
+  byId("toggle-explanation").textContent = state.explanationOpen ? "해설 숨기기" : "해설 보기";
+  byId("explanation").classList.toggle("hidden", !state.explanationOpen);
+}
+
 function answerQuestion(question, selectedIndex) {
   if (state.currentAnswerIndex !== null) {
     return;
   }
 
   const correct = selectedIndex === question.answer_index;
-  const record = getAnswerRecord(question.id);
+  const record = getQuestionRecord(question.id);
   state.progress.answers[question.id] = {
+    module_id: question.module_id,
     attempts: record.attempts + 1,
     correct: record.correct + (correct ? 1 : 0),
     wrong: record.wrong + (correct ? 0 : 1),
@@ -519,12 +688,16 @@ function answerQuestion(question, selectedIndex) {
 
   state.progress.history.unshift({
     id: question.id,
-    concept_id: question.concept_id,
+    module_id: question.module_id,
     prompt: question.prompt,
     correct,
     answeredAt: new Date().toISOString()
   });
-  state.progress.history = state.progress.history.slice(0, 60);
+  state.progress.history = state.progress.history.slice(0, 120);
+
+  if (state.mockSession) {
+    state.mockSession.results[question.id] = correct;
+  }
 
   state.currentAnswerIndex = selectedIndex;
   state.lastAnswerCorrect = correct;
@@ -533,101 +706,41 @@ function answerQuestion(question, selectedIndex) {
   renderAll();
 }
 
-function renderExplanation(question) {
-  byId("exp-core").textContent = question.explanation.core;
-  byId("exp-distinction").textContent = question.explanation.distinction;
-  byId("exp-trap").textContent = question.explanation.trap;
-  byId("exp-next").textContent = question.explanation.next_variation;
-
-  const tagRoot = byId("exam-tags");
-  tagRoot.innerHTML = "";
-  question.exam_overlap.forEach((examName) => {
-    const tag = document.createElement("span");
-    tag.textContent = examName;
-    tagRoot.appendChild(tag);
-  });
-
-  byId("toggle-explanation").textContent = state.explanationOpen ? "해설 숨기기" : "해설 보기";
-  byId("explanation").classList.toggle("hidden", !state.explanationOpen);
-}
-
 function updateSessionCopy() {
-  const total = state.filtered.length;
-  const index = state.filtered.findIndex((item) => item.id === state.currentQuestionId) + 1;
-  byId("session-title").textContent = total ? `드릴 세션 ${index}/${total}` : "드릴 세션";
+  const pool = getWorkingPool();
+  const currentIndex = pool.findIndex((question) => question.id === state.currentQuestionId) + 1;
+  const total = pool.length;
 
-  const parts = [];
-  if (state.filters.stage !== "all") {
-    parts.push(getStage(state.filters.stage)?.title ?? state.filters.stage);
+  byId("session-title").textContent = state.mockSession ? `모의 테스트 ${currentIndex}/${total}` : `학습 세션 ${currentIndex > 0 ? currentIndex : 0}/${total}`;
+
+  const fragments = [];
+  if (state.mockSession) {
+    fragments.push(`${state.mockSession.size}문항 모의`);
   }
-  if (state.filters.concept !== "all") {
-    parts.push(getConcept(state.filters.concept)?.title ?? state.filters.concept);
+  if (state.filters.module !== "all") {
+    fragments.push(getModule(state.filters.module)?.title ?? state.filters.module);
+  }
+  if (state.filters.stage !== "all") {
+    fragments.push(STAGE_META[state.filters.stage]?.title ?? state.filters.stage);
   }
   if (state.filters.exam !== "all") {
-    parts.push(state.filters.exam);
+    fragments.push(state.filters.exam);
   }
   if (state.filters.reviewMode !== "all") {
-    const labels = {
+    const reviewText = {
       fresh: "새 문제 모드",
       wrong: "오답 복습 모드",
       favorite: "즐겨찾기 모드"
     };
-    parts.push(labels[state.filters.reviewMode]);
+    fragments.push(reviewText[state.filters.reviewMode]);
+  }
+  if (state.filters.repeatGroup) {
+    fragments.push("반복팩 고정");
   }
 
-  byId("session-subtitle").textContent = parts.length
-    ? `${parts.join(" · ")} 기준으로 묶인 드릴입니다.`
-    : "전체 개념을 섞어 푸는 기본 모드입니다.";
-}
-
-function moveQuestion(step) {
-  if (!state.filtered.length) {
-    return;
-  }
-
-  const currentIndex = state.filtered.findIndex((item) => item.id === state.currentQuestionId);
-  const nextIndex = (currentIndex + step + state.filtered.length) % state.filtered.length;
-  state.currentQuestionId = state.filtered[nextIndex].id;
-  resetQuestionView();
-  renderAll();
-}
-
-function moveSameConceptVariation() {
-  const current = getCurrentQuestion();
-  if (!current) {
-    return;
-  }
-
-  const sameGroup = state.drills.filter((item) => item.repeat_group === current.repeat_group);
-  const pool = sameGroup.length > 1 ? sameGroup : state.drills.filter((item) => item.concept_id === current.concept_id);
-  const currentIndex = pool.findIndex((item) => item.id === current.id);
-  const nextIndex = (currentIndex + 1) % pool.length;
-  state.currentQuestionId = pool[nextIndex].id;
-  resetQuestionView();
-  renderAll();
-}
-
-function moveWeakSpot() {
-  const pool = state.filtered.length ? state.filtered : state.drills;
-  const weakPool = [...pool].sort((left, right) => getQuestionScore(left) - getQuestionScore(right));
-  if (!weakPool.length) {
-    return;
-  }
-  state.currentQuestionId = weakPool[0].id;
-  resetQuestionView();
-  renderAll();
-}
-
-function shuffleCurrentPool() {
-  const shuffled = [...state.filtered];
-  for (let i = shuffled.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-  }
-  state.filtered = shuffled;
-  state.currentQuestionId = shuffled[0]?.id ?? null;
-  resetQuestionView();
-  renderAll();
+  byId("session-subtitle").textContent = fragments.length
+    ? `${fragments.join(" · ")} 기준으로 문제 풀이 중입니다.`
+    : "전체 1000제를 대상으로 기본 학습 모드가 열려 있습니다.";
 }
 
 function toggleFavoriteForCurrentQuestion() {
@@ -645,42 +758,86 @@ function toggleFavoriteForCurrentQuestion() {
   renderAll();
 }
 
-function resetProgress() {
-  if (!window.confirm("학습 기록과 즐겨찾기를 모두 지울까요?")) {
+function moveQuestion(step) {
+  const pool = getWorkingPool();
+  if (!pool.length) {
+    return;
+  }
+  const currentIndex = pool.findIndex((question) => question.id === state.currentQuestionId);
+  const nextIndex = (currentIndex + step + pool.length) % pool.length;
+  state.currentQuestionId = pool[nextIndex].id;
+  resetQuestionView();
+  renderAll();
+}
+
+function moveSameRepeatGroup() {
+  const question = getCurrentQuestion();
+  if (!question) {
+    return;
+  }
+  const pool = getWorkingPool().filter((item) => item.repeat_group === question.repeat_group);
+  const targetPool = pool.length > 1 ? pool : getAllQuestions().filter((item) => item.repeat_group === question.repeat_group);
+  const sorted = sortQuestions(targetPool);
+  const currentIndex = sorted.findIndex((item) => item.id === question.id);
+  const nextIndex = (currentIndex + 1) % sorted.length;
+  state.currentQuestionId = sorted[nextIndex].id;
+  resetQuestionView();
+  renderAll();
+}
+
+function toggleRepeatPack() {
+  const question = getCurrentQuestion();
+  if (!question) {
+    return;
+  }
+  if (state.mockSession) {
+    finishMockSession("repeat-pack");
+  }
+  state.filters.repeatGroup = state.filters.repeatGroup === question.repeat_group ? null : question.repeat_group;
+  applyFilters({ preserveCurrent: false });
+}
+
+function moveWeakSpot() {
+  const pool = state.filtered.length ? state.filtered : getAllQuestions();
+  if (!pool.length) {
+    return;
+  }
+  const target = [...pool].sort((left, right) => getQuestionScore(left) - getQuestionScore(right))[0];
+  state.currentQuestionId = target.id;
+  resetQuestionView();
+  renderAll();
+}
+
+function shuffleCurrentPool() {
+  if (state.mockSession) {
+    state.mockSession.questionIds = randomize(state.mockSession.questionIds);
+    state.currentQuestionId = state.mockSession.questionIds[0] ?? null;
+    resetQuestionView();
+    renderAll();
     return;
   }
 
-  state.progress = createEmptyProgress();
-  saveProgress();
-  applyFilters({ preserveCurrent: false });
+  state.filtered = randomize(state.filtered);
+  state.currentQuestionId = state.filtered[0]?.id ?? null;
+  resetQuestionView();
+  renderAll();
 }
 
 function renderProgressCards() {
   const root = byId("progress-cards");
   const overall = getOverallStats();
-  const current = getCurrentQuestion();
-  const currentConceptStats = current ? getConceptStats(current.concept_id) : null;
+  const currentQuestion = getCurrentQuestion();
+  const currentModule = currentQuestion ? getModule(currentQuestion.module_id) : null;
+  const currentStats = currentModule ? getModuleStats(currentModule.module_id) : null;
 
   const cards = [
+    { label: "전체 시도", value: overall.attempts, hint: "누적 풀이 횟수" },
+    { label: "전체 정답", value: overall.correct, hint: "누적 정답 수" },
+    { label: "즐겨찾기", value: overall.favorites, hint: "다시 볼 문제 수" },
     {
-      label: "누적 시도",
-      value: overall.attempts,
-      hint: "중복 풀이 포함"
-    },
-    {
-      label: "누적 정답",
-      value: overall.correct,
-      hint: "학습 기록 전체"
-    },
-    {
-      label: "누적 오답",
-      value: overall.wrong,
-      hint: "오답 복습 재료"
-    },
-    {
-      label: "현재 개념 정답률",
-      value: currentConceptStats?.accuracy ?? "0%",
-      hint: current ? getConcept(current.concept_id)?.title ?? "" : "선택된 문제 없음"
+      label: "현재 모듈 정답률",
+      value: currentStats?.accuracy ?? "0%",
+      hint: currentModule ? currentModule.title : "선택된 문제 없음"
     }
   ];
 
@@ -699,126 +856,94 @@ function renderProgressCards() {
 
 function renderWrongNoteList() {
   const root = byId("wrong-note-list");
-  const wrongHistory = state.progress.history.filter((item) => !item.correct).slice(0, 6);
-
+  const wrongHistory = state.progress.history.filter((entry) => !entry.correct).slice(0, 6);
   if (!wrongHistory.length) {
-    root.innerHTML = "<p>아직 오답이 없습니다. 문제를 풀면 이곳에 최근 오답이 쌓입니다.</p>";
+    root.innerHTML = "<p>아직 최근 오답이 없습니다. 문제를 풀면 여기에서 약점 복습이 가능합니다.</p>";
     return;
   }
 
   root.innerHTML = "";
   wrongHistory.forEach((entry) => {
-    const question = state.drills.find((item) => item.id === entry.id);
-    const concept = question ? getConcept(question.concept_id) : null;
+    const question = getQuestionById(entry.id);
+    const module = question ? getModule(question.module_id) : null;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "note-item";
     button.innerHTML = `
-      <strong>${concept?.title ?? entry.concept_id}</strong>
+      <strong>${module?.title ?? entry.module_id ?? "모듈 없음"}</strong>
       <span>${question?.prompt ?? entry.prompt}</span>
     `;
     button.addEventListener("click", () => {
       state.currentQuestionId = entry.id;
       resetQuestionView();
       renderAll();
+      window.location.hash = "#study";
     });
     root.appendChild(button);
   });
 }
 
-function renderStudyLoopSummary() {
-  const root = byId("study-loop-summary");
-  const recommended = getRecommendedConcept();
-  root.innerHTML = `
-    <div class="loop-step">
-      <strong>1</strong>
-      <p>새 문제로 시작하고, 틀린 개념은 즉시 해설에서 구분 포인트를 확인합니다.</p>
-    </div>
-    <div class="loop-step">
-      <strong>2</strong>
-      <p>같은 개념 변형 버튼으로 같은 묶음을 한 번 더 풀어 기억을 박습니다.</p>
-    </div>
-    <div class="loop-step">
-      <strong>3</strong>
-      <p>오답 복습 모드에서 최근 틀린 문제만 다시 돌립니다.</p>
-    </div>
-    <div class="loop-step">
-      <strong>4</strong>
-      <p>현재 추천 포커스는 ${recommended?.concept.title ?? "없음"}입니다.</p>
-    </div>
-  `;
+function renderMockHistory() {
+  const root = byId("mock-history-list");
+  if (!state.progress.mock_history.length) {
+    root.innerHTML = "<p>아직 모의 테스트 기록이 없습니다.</p>";
+    return;
+  }
+
+  root.innerHTML = "";
+  state.progress.mock_history.slice(0, 6).forEach((item) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "note-item";
+    button.innerHTML = `
+      <strong>${item.size}문항 · 정답 ${item.correct} · 오답 ${item.wrong} · 미응답 ${item.unanswered}</strong>
+      <span>${item.modules.map((moduleId) => getModule(moduleId)?.title ?? moduleId).join(" / ")}</span>
+    `;
+    button.addEventListener("click", () => {
+      if (item.modules.length === 1) {
+        state.filters.module = item.modules[0];
+        applyFilters({ preserveCurrent: false });
+        window.location.hash = "#study";
+      }
+    });
+    root.appendChild(button);
+  });
 }
 
-function renderConceptRoadmap() {
-  const root = byId("concept-roadmap");
+function renderModuleRoadmap() {
+  const root = byId("module-roadmap");
   root.innerHTML = "";
 
-  state.path.concepts
-    .slice()
-    .sort((left, right) => left.priority - right.priority)
-    .forEach((concept) => {
-      const stats = getConceptStats(concept.concept_id);
-      const card = document.createElement("article");
-      card.className = "roadmap-card";
-      card.innerHTML = `
-        <div class="roadmap-top">
-          <div>
-            <span class="roadmap-priority">Priority ${concept.priority}</span>
-            <h3>${concept.title}</h3>
-          </div>
-          <button class="inline-link" type="button">이 개념 풀기</button>
+  state.modulesData.modules.forEach((module) => {
+    const stats = getModuleStats(module.module_id);
+    const card = document.createElement("article");
+    card.className = "roadmap-card";
+    card.innerHTML = `
+      <div class="roadmap-top">
+        <div>
+          <span class="roadmap-priority">Module ${String(module.order).padStart(2, "0")}</span>
+          <h3>${module.title}</h3>
         </div>
-        <p>${concept.learning_goals.join(" / ")}</p>
-        <div class="roadmap-meter">
-          <span>커버리지 ${stats.coverage}</span>
-          <div class="meter"><div style="width:${stats.coverage}"></div></div>
-        </div>
-        <div class="roadmap-meter">
-          <span>정답률 ${stats.accuracy}</span>
-          <div class="meter warm"><div style="width:${stats.accuracy}"></div></div>
-        </div>
-        <div class="roadmap-tags">
-          ${concept.common_exams.map((examName) => `<span>${examName}</span>`).join("")}
-        </div>
-      `;
-      card.querySelector("button").addEventListener("click", () => {
-        state.filters.concept = concept.concept_id;
-        applyFilters({ preserveCurrent: false });
-        window.location.hash = "#drill";
-      });
-      root.appendChild(card);
+        <button class="inline-link" type="button">이 모듈 열기</button>
+      </div>
+      <p>${module.description}</p>
+      <div class="roadmap-meter">
+        <span>커버리지 ${stats.coverage}</span>
+        <div class="meter"><div style="width:${stats.coverage}"></div></div>
+      </div>
+      <div class="roadmap-meter">
+        <span>정답률 ${stats.accuracy}</span>
+        <div class="meter warm"><div style="width:${stats.accuracy}"></div></div>
+      </div>
+      <div class="roadmap-tags">${module.related_exams.map((exam) => `<span>${exam}</span>`).join("")}</div>
+    `;
+    card.querySelector("button").addEventListener("click", async () => {
+      state.filters.module = module.module_id;
+      state.filters.repeatGroup = null;
+      await applyFilters({ preserveCurrent: false });
+      window.location.hash = "#study";
     });
-}
-
-function renderTrackCards() {
-  const publicRoot = byId("public-track-cards");
-  const securityRoot = byId("security-exam-cards");
-  publicRoot.innerHTML = "";
-  securityRoot.innerHTML = "";
-
-  state.publicTracks.forEach((track) => {
-    const card = document.createElement("article");
-    card.className = "library-card";
-    card.innerHTML = `
-      <h3>${track.display_name}</h3>
-      <p>${(track.levels ?? []).join(", ")}</p>
-      <p class="muted">${(track.subject_bundle ?? track.subject_family ?? []).join(" · ")}</p>
-      <div class="card-links">${renderLinks(track.official_sources.concat(track.public_sources))}</div>
-      <p class="card-note">${track.notes[0] ?? ""}</p>
-    `;
-    publicRoot.appendChild(card);
-  });
-
-  state.securityExams.forEach((exam) => {
-    const card = document.createElement("article");
-    card.className = "library-card";
-    card.innerHTML = `
-      <h3>${exam.display_name}</h3>
-      <p>${exam.operator}</p>
-      <div class="card-links">${renderLinks(exam.official_sources.concat(exam.public_sources))}</div>
-      <p class="card-note">${exam.notes[0] ?? ""}</p>
-    `;
-    securityRoot.appendChild(card);
+    root.appendChild(card);
   });
 }
 
@@ -835,41 +960,57 @@ function renderLinks(links) {
     .join("");
 }
 
+function renderTrackCards() {
+  const publicRoot = byId("public-track-cards");
+  const securityRoot = byId("security-exam-cards");
+  publicRoot.innerHTML = "";
+  securityRoot.innerHTML = "";
+
+  state.publicTracks.forEach((track) => {
+    const card = document.createElement("article");
+    card.className = "library-card";
+    card.innerHTML = `
+      <h3>${track.display_name}</h3>
+      <p>${(track.levels ?? []).join(", ")}</p>
+      <p>${(track.subject_bundle ?? track.subject_family ?? []).join(" · ")}</p>
+      <div class="card-links">${renderLinks(track.official_sources.concat(track.public_sources))}</div>
+      <p>${track.notes[0] ?? ""}</p>
+    `;
+    publicRoot.appendChild(card);
+  });
+
+  state.securityExams.forEach((exam) => {
+    const card = document.createElement("article");
+    card.className = "library-card";
+    card.innerHTML = `
+      <h3>${exam.display_name}</h3>
+      <p>${exam.operator}</p>
+      <div class="card-links">${renderLinks(exam.official_sources.concat(exam.public_sources))}</div>
+      <p>${exam.notes[0] ?? ""}</p>
+    `;
+    securityRoot.appendChild(card);
+  });
+}
+
 function renderSourceLibrary() {
   const root = byId("source-library-list");
   const entries = [];
 
   state.publicTracks.forEach((track) => {
     track.official_sources.forEach((source) => {
-      entries.push({
-        group: "공무원 · 공식",
-        owner: track.display_name,
-        ...source
-      });
+      entries.push({ group: "공무원·공식", owner: track.display_name, ...source });
     });
     track.public_sources.forEach((source) => {
-      entries.push({
-        group: "공무원 · 공개",
-        owner: track.display_name,
-        ...source
-      });
+      entries.push({ group: "공무원·공개", owner: track.display_name, ...source });
     });
   });
 
   state.securityExams.forEach((exam) => {
     exam.official_sources.forEach((source) => {
-      entries.push({
-        group: "시험군 · 공식",
-        owner: exam.display_name,
-        ...source
-      });
+      entries.push({ group: "시험군·공식", owner: exam.display_name, ...source });
     });
     exam.public_sources.forEach((source) => {
-      entries.push({
-        group: "시험군 · 공개",
-        owner: exam.display_name,
-        ...source
-      });
+      entries.push({ group: "시험군·공개", owner: exam.display_name, ...source });
     });
   });
 
@@ -891,34 +1032,96 @@ function renderSourceLibrary() {
 
 function renderAll() {
   renderStats();
+  renderModuleFilters();
   renderStageFilters();
-  renderConceptFilters();
   renderExamFilters();
-  renderReviewModeFilters();
-  renderConceptSummary();
-  renderSidebarMetrics();
+  renderReviewFilters();
+  renderMockStatus();
+  renderModuleSummary();
   renderQuestionList();
   renderQuestionDetail();
   renderProgressCards();
   renderWrongNoteList();
-  renderStudyLoopSummary();
-  renderConceptRoadmap();
+  renderMockHistory();
+  renderModuleRoadmap();
   renderTrackCards();
   renderSourceLibrary();
   updateSessionCopy();
 }
 
+function handleKeyboardShortcut(event) {
+  const target = event.target;
+  if (target instanceof HTMLElement) {
+    const tag = target.tagName.toLowerCase();
+    if (["input", "textarea", "select"].includes(tag) || target.isContentEditable) {
+      return;
+    }
+  }
+
+  const question = getCurrentQuestion();
+  if (!question) {
+    return;
+  }
+
+  if (/^[1-4]$/u.test(event.key) && state.currentAnswerIndex === null) {
+    event.preventDefault();
+    answerQuestion(question, Number(event.key) - 1);
+    return;
+  }
+
+  if (event.key === "Enter" || event.key.toLowerCase() === "n") {
+    event.preventDefault();
+    moveQuestion(1);
+    return;
+  }
+
+  if (event.key.toLowerCase() === "g") {
+    event.preventDefault();
+    moveSameRepeatGroup();
+    return;
+  }
+
+  if (event.key.toLowerCase() === "r") {
+    event.preventDefault();
+    toggleRepeatPack();
+    return;
+  }
+
+  if (event.key.toLowerCase() === "e") {
+    event.preventDefault();
+    state.explanationOpen = !state.explanationOpen;
+    renderQuestionDetail();
+  }
+}
+
 function bindActions() {
   byId("next-btn").addEventListener("click", () => moveQuestion(1));
   byId("shuffle-btn").addEventListener("click", shuffleCurrentPool);
-  byId("same-concept-btn").addEventListener("click", moveSameConceptVariation);
+  byId("same-group-btn").addEventListener("click", moveSameRepeatGroup);
+  byId("repeat-pack-btn").addEventListener("click", toggleRepeatPack);
   byId("weakest-btn").addEventListener("click", moveWeakSpot);
   byId("favorite-btn").addEventListener("click", toggleFavoriteForCurrentQuestion);
-  byId("reset-progress-btn").addEventListener("click", resetProgress);
   byId("toggle-explanation").addEventListener("click", () => {
     state.explanationOpen = !state.explanationOpen;
     renderQuestionDetail();
   });
+  byId("mock-25-btn").addEventListener("click", () => startMockSession(25));
+  byId("mock-50-btn").addEventListener("click", () => startMockSession(50));
+  byId("finish-mock-btn").addEventListener("click", () => {
+    finishMockSession("manual");
+    renderAll();
+  });
+  window.addEventListener("keydown", handleKeyboardShortcut);
+}
+
+function showError(message) {
+  document.body.innerHTML = `
+    <div style="max-width: 760px; margin: 40px auto; padding: 24px; font-family: sans-serif;">
+      <h1>앱을 불러오지 못했습니다.</h1>
+      <p>${message}</p>
+      <p>브라우저에서 직접 파일을 열었을 때는 JSON fetch가 막힐 수 있습니다. 이 경우 <code>node server.js</code>로 로컬 서버를 띄운 뒤 접속해 주세요.</p>
+    </div>
+  `;
 }
 
 async function init() {
@@ -927,13 +1130,7 @@ async function init() {
     bindActions();
     renderAll();
   } catch (error) {
-    document.body.innerHTML = `
-      <div style="max-width: 760px; margin: 40px auto; padding: 24px; font-family: sans-serif;">
-        <h1>앱을 불러오지 못했습니다.</h1>
-        <p>${error.message}</p>
-        <p>브라우저에서 직접 파일을 열었을 때는 JSON fetch가 막힐 수 있습니다. 이 경우 <code>node server.js</code>로 정적 서버를 띄워주세요.</p>
-      </div>
-    `;
+    showError(error.message);
   }
 }
 

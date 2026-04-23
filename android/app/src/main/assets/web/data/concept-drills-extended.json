@@ -1,0 +1,437 @@
+{
+  "last_verified_date": "2026-04-21",
+  "drills": [
+    {
+      "id": "network_s1_q1",
+      "stage_id": "stage_1",
+      "concept_id": "network_protocols",
+      "repeat_group": "network_core",
+      "variation": 1,
+      "prompt": "도메인 이름을 IP 주소로 바꿔 주는 대표 프로토콜 또는 서비스는 무엇인가?",
+      "choices": ["DNS", "DHCP", "NAT", "ARP Cache Poisoning"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DNS는 사람이 읽기 쉬운 도메인 이름을 IP 주소와 연결해 준다.",
+        "distinction": "DHCP는 주소를 할당하고, NAT는 주소를 변환한다.",
+        "trap": "네트워크 용어가 같이 나오면 주소와 관련된 기능을 한 덩어리로 외우기 쉽다.",
+        "next_variation": "다음 문제에서는 반대로 IP를 자동 배정하는 기능을 따로 구분한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사", "TOLIS"],
+      "tags": ["network", "dns"]
+    },
+    {
+      "id": "network_s1_q2",
+      "stage_id": "stage_1",
+      "concept_id": "network_protocols",
+      "repeat_group": "network_core",
+      "variation": 2,
+      "prompt": "사용자 PC가 네트워크에 접속할 때 IP 주소, 게이트웨이, DNS 서버 주소를 자동으로 받게 하는 서비스는 무엇인가?",
+      "choices": ["DNS", "DHCP", "TLS", "SNMP"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DHCP는 호스트에 IP 주소와 각종 네트워크 설정값을 자동으로 배포한다.",
+        "distinction": "DNS는 이름 해석, TLS는 암호화 통신, SNMP는 관리용 프로토콜이다.",
+        "trap": "DNS 주소도 함께 내려오므로 DNS가 답처럼 느껴질 수 있지만, 실제 할당 주체는 DHCP다.",
+        "next_variation": "이제 연결 특성 차이로 TCP와 UDP를 비교한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사", "TOLIS"],
+      "tags": ["network", "dhcp"]
+    },
+    {
+      "id": "network_s2_q3",
+      "stage_id": "stage_2",
+      "concept_id": "network_protocols",
+      "repeat_group": "network_core",
+      "variation": 3,
+      "prompt": "순서 보장과 재전송 기능이 중요해서 신뢰성 있는 전송이 필요한 경우 더 적합한 것은 무엇인가?",
+      "choices": ["UDP", "TCP", "ICMP", "ARP"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "TCP는 연결 지향, 순서 보장, 재전송 등을 통해 신뢰성 있는 전송을 제공한다.",
+        "distinction": "UDP는 빠르지만 신뢰성 기능이 상대적으로 단순하다.",
+        "trap": "속도가 중요해 보인다고 무조건 UDP를 떠올리면 신뢰성 요구를 놓친다.",
+        "next_variation": "다음 변형에서는 여러 내부 IP가 하나의 공인 IP를 공유하는 기능을 묻는다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사"],
+      "tags": ["network", "tcp", "udp"]
+    },
+    {
+      "id": "network_s2_q4",
+      "stage_id": "stage_2",
+      "concept_id": "network_protocols",
+      "repeat_group": "network_core",
+      "variation": 4,
+      "prompt": "여러 내부 사설 IP 주소가 인터넷에 나갈 때 하나 또는 소수의 공인 IP로 변환되도록 하는 기능은 무엇인가?",
+      "choices": ["DNS", "NAT", "DHCP Snooping", "WAF"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "NAT는 내부 사설 주소와 외부 공인 주소 사이를 변환해 주소 절약과 은닉에 도움을 준다.",
+        "distinction": "DNS는 이름 해석이고, DHCP Snooping은 스위치 보안 기능이다.",
+        "trap": "외부와 통신한다는 느낌만 보고 DNS를 고르면 네트워크 계층 역할 구분이 흔들린다.",
+        "next_variation": "상황형에서는 실시간 통신에서 TCP 대신 무엇을 쓸지 다시 판단한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "TOLIS"],
+      "tags": ["network", "nat"]
+    },
+    {
+      "id": "network_s3_q5",
+      "stage_id": "stage_3",
+      "concept_id": "network_protocols",
+      "repeat_group": "network_core",
+      "variation": 5,
+      "prompt": "실시간 음성 통화처럼 약간의 손실보다 지연 감소가 더 중요한 서비스에 상대적으로 더 알맞은 전송 방식은 무엇인가?",
+      "choices": ["TCP", "UDP", "SSH", "SMTP"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "실시간 스트리밍이나 음성 통화는 지연에 민감해 UDP가 더 자주 쓰인다.",
+        "distinction": "TCP는 신뢰성은 높지만 재전송과 제어 때문에 지연이 커질 수 있다.",
+        "trap": "데이터는 정확해야 한다는 생각 때문에 모든 상황에서 TCP를 고르기 쉽다.",
+        "next_variation": "다음에는 사설 주소 환경에서 외부 접속이 되는 이유를 NAT로 다시 연결한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사"],
+      "tags": ["network", "상황형", "udp"]
+    },
+    {
+      "id": "network_s3_q6",
+      "stage_id": "stage_3",
+      "concept_id": "network_protocols",
+      "repeat_group": "network_core",
+      "variation": 6,
+      "prompt": "사무실 PC의 주소가 192.168.x.x 인데도 인터넷 사이트 접속이 되는 가장 직접적인 이유는 무엇인가?",
+      "choices": ["NAT 장비가 공인 주소로 변환해 주기 때문", "DNS가 사설 주소를 공인 주소로 바꾸기 때문", "DHCP가 인터넷 전체에 주소를 등록하기 때문", "ARP가 외부 라우터를 대체하기 때문"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "사설 IP 대역 호스트가 인터넷에 나갈 수 있는 직접 이유는 경계 장비의 NAT 변환이다.",
+        "distinction": "DNS는 이름 해석만 하고, DHCP는 내부 할당 역할이다.",
+        "trap": "인터넷 접속 시 DNS도 쓰이므로 DNS가 근본 원인처럼 느껴질 수 있다.",
+        "next_variation": "네트워크 기초가 익숙해지면 웹 공격과 대응을 같은 방식으로 반복한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "지방직 9급 정보보호론", "정보보안기사"],
+      "tags": ["network", "상황형", "nat"]
+    },
+    {
+      "id": "web_s1_q1",
+      "stage_id": "stage_1",
+      "concept_id": "web_attacks",
+      "repeat_group": "web_attack_core",
+      "variation": 1,
+      "prompt": "입력값 검증 없이 SQL 문을 문자열로 붙여 실행했을 때 특히 대표적으로 발생하는 공격은 무엇인가?",
+      "choices": ["SQL Injection", "XSS", "CSRF", "ARP Spoofing"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "입력값이 SQL 문 구조에 끼어드는 형태는 SQL Injection의 전형이다.",
+        "distinction": "XSS는 브라우저에서 스크립트가 실행되는 문제이고, CSRF는 사용자의 세션을 악용한다.",
+        "trap": "웹 공격이라는 공통점 때문에 이름만 대충 외우면 SQLi와 XSS가 자주 섞인다.",
+        "next_variation": "다음 문제에서는 브라우저에서 스크립트가 실행되는 XSS를 따로 구분한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사"],
+      "tags": ["web", "sqli"]
+    },
+    {
+      "id": "web_s1_q2",
+      "stage_id": "stage_1",
+      "concept_id": "web_attacks",
+      "repeat_group": "web_attack_core",
+      "variation": 2,
+      "prompt": "게시판 글이나 댓글에 삽입된 스크립트가 다른 사용자의 브라우저에서 실행되는 대표 공격은 무엇인가?",
+      "choices": ["SQL Injection", "XSS", "CSRF", "Ransomware"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "사용자 브라우저에서 악성 스크립트가 실행되는 문제는 XSS다.",
+        "distinction": "SQL Injection은 DB 질의 조작, CSRF는 사용자의 의도 없는 요청 전송이다.",
+        "trap": "웹 입력값 문제라는 공통점 때문에 모든 걸 SQLi로 몰아 생각하기 쉽다.",
+        "next_variation": "이제 사용자의 로그인 세션을 악용하는 CSRF를 구분한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사"],
+      "tags": ["web", "xss"]
+    },
+    {
+      "id": "web_s2_q3",
+      "stage_id": "stage_2",
+      "concept_id": "web_attacks",
+      "repeat_group": "web_attack_core",
+      "variation": 3,
+      "prompt": "사용자가 로그인한 상태라는 점을 악용해 원치 않는 요청을 보내게 만드는 공격은 무엇인가?",
+      "choices": ["XSS", "CSRF", "SQL Injection", "Port Scan"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "CSRF는 사용자의 인증된 세션을 이용해 의도하지 않은 요청을 보내게 만든다.",
+        "distinction": "XSS는 스크립트 실행, SQL Injection은 쿼리 구조 오염이 핵심이다.",
+        "trap": "브라우저를 이용한다는 점 때문에 XSS와 CSRF를 같은 공격처럼 외우기 쉽다.",
+        "next_variation": "다음 문제에서는 SQL Injection 대응으로 가장 기본적인 수단을 다시 묻는다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사"],
+      "tags": ["web", "csrf"]
+    },
+    {
+      "id": "web_s2_q4",
+      "stage_id": "stage_2",
+      "concept_id": "web_attacks",
+      "repeat_group": "web_attack_core",
+      "variation": 4,
+      "prompt": "SQL Injection 완화에 가장 직접적인 개발 대책으로 적절한 것은 무엇인가?",
+      "choices": ["Prepared Statement 사용", "이미지 용량 축소", "스크린 밝기 조정", "방화벽 이름 변경"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "Prepared Statement는 코드와 데이터를 분리해 SQL Injection을 줄이는 기본 대책이다.",
+        "distinction": "입력 검증과 함께 쓰면 더 좋지만, 문제는 SQL 구문 분리라는 핵심 대책을 묻고 있다.",
+        "trap": "웹 방화벽이 떠오를 수 있지만 개발 단계에서 가장 직접적인 예방은 쿼리 구성 방식이다.",
+        "next_variation": "상황형에서는 댓글창 XSS를 막기 위해 어떤 처리 방식이 필요한지 본다."
+      },
+      "exam_overlap": ["정보보안기사", "정보보안산업기사", "국가직 9급 정보보호론"],
+      "tags": ["web", "prepared-statement"]
+    },
+    {
+      "id": "web_s3_q5",
+      "stage_id": "stage_3",
+      "concept_id": "web_attacks",
+      "repeat_group": "web_attack_core",
+      "variation": 5,
+      "prompt": "댓글 게시판에 저장형 XSS를 줄이기 위해 화면 출력 직전에 가장 먼저 고려할 조치는 무엇인가?",
+      "choices": ["출력 인코딩 적용", "SQL 로그 삭제", "IP 주소를 정적으로 고정", "관리자 계정 공유"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "저장형 XSS 완화에는 출력 위치에 맞는 인코딩이 핵심이다.",
+        "distinction": "입력 검증도 중요하지만, 브라우저 해석 단계에서 스크립트가 실행되지 않게 하는 출력 인코딩이 직접적이다.",
+        "trap": "DB에 저장되는 순간만 보다가 정작 브라우저 출력 시점의 방어를 놓치기 쉽다.",
+        "next_variation": "마지막 변형에서는 계정 설정 변경 요청에 CSRF 토큰이 왜 필요한지 연결한다."
+      },
+      "exam_overlap": ["정보보안기사", "국가직 9급 정보보호론", "지방직 7급 정보보호론"],
+      "tags": ["web", "xss", "상황형"]
+    },
+    {
+      "id": "web_s3_q6",
+      "stage_id": "stage_3",
+      "concept_id": "web_attacks",
+      "repeat_group": "web_attack_core",
+      "variation": 6,
+      "prompt": "사용자가 로그인한 상태에서 비밀번호 변경 요청을 보낼 때, 사용자의 의도된 요청임을 확인하려면 어떤 방어 수단이 가장 직접적인가?",
+      "choices": ["CSRF 토큰 검증", "댓글 글자 수 제한", "모니터 절전 시간 증가", "디스크 조각 모음"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "중요 상태 변경 요청에는 CSRF 토큰 검증이 대표적인 방어 수단이다.",
+        "distinction": "세션 유지 자체와는 별개로, 요청이 정상 폼에서 생성됐는지 확인하는 장치가 필요하다.",
+        "trap": "로그인되어 있다는 사실만으로 요청의 정당성까지 보장된다고 생각하면 CSRF 개념을 놓치게 된다.",
+        "next_variation": "웹 공격과 대응이 익숙해지면 악성코드와 침해대응 흐름을 같은 방식으로 반복한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사"],
+      "tags": ["web", "csrf", "상황형"]
+    },
+    {
+      "id": "malware_s1_q1",
+      "stage_id": "stage_1",
+      "concept_id": "malware_incident",
+      "repeat_group": "malware_core",
+      "variation": 1,
+      "prompt": "파일을 암호화해 사용할 수 없게 만든 뒤 금전을 요구하는 대표 악성코드는 무엇인가?",
+      "choices": ["웜", "랜섬웨어", "백업 소프트웨어", "NAT"],
+      "answer_index": 1,
+      "explanation": {
+        "core": "랜섬웨어는 데이터나 시스템을 사용할 수 없게 만들고 대가를 요구하는 악성코드다.",
+        "distinction": "웜은 자가 전파, 트로이목마는 정상 프로그램 위장에 더 초점이 있다.",
+        "trap": "돈을 요구한다는 강한 특징을 기억하지 않으면 단순 바이러스 문제와 섞이기 쉽다.",
+        "next_variation": "다음에는 스스로 퍼지는 악성코드인 웜을 따로 분리한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사", "TOLIS"],
+      "tags": ["malware", "ransomware"]
+    },
+    {
+      "id": "malware_s1_q2",
+      "stage_id": "stage_1",
+      "concept_id": "malware_incident",
+      "repeat_group": "malware_core",
+      "variation": 2,
+      "prompt": "사용자 개입이 거의 없어도 네트워크를 통해 스스로 복제·전파되는 악성코드는 무엇인가?",
+      "choices": ["웜", "트로이목마", "백신", "방화벽"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "웜은 스스로 복제하고 네트워크를 통해 확산되는 특징이 강하다.",
+        "distinction": "트로이목마는 정상 프로그램처럼 위장해 사용자가 실행하게 만든다.",
+        "trap": "모든 악성코드를 그냥 바이러스라고 뭉뚱그리면 전파 방식 구분 문제가 자주 틀린다.",
+        "next_variation": "이제 정상 프로그램으로 위장하는 트로이목마와 피싱을 비교한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "TOLIS"],
+      "tags": ["malware", "worm"]
+    },
+    {
+      "id": "malware_s2_q3",
+      "stage_id": "stage_2",
+      "concept_id": "malware_incident",
+      "repeat_group": "malware_core",
+      "variation": 3,
+      "prompt": "정상 프로그램처럼 보이게 속여 사용자가 직접 실행하게 만드는 악성코드는 무엇인가?",
+      "choices": ["트로이목마", "웜", "백업 서버", "허브"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "트로이목마는 정상 프로그램으로 가장해 사용자가 실행하게 만든다.",
+        "distinction": "웜은 자가 전파가 핵심이고, 랜섬웨어는 암호화와 금전 요구가 핵심이다.",
+        "trap": "악성코드가 퍼진다는 공통점만 보면 웜으로 답하기 쉽지만, 문제는 '위장 실행'에 초점이 있다.",
+        "next_variation": "다음에는 사용자 계정 정보를 빼내기 위해 속이는 피싱을 다시 분리한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사"],
+      "tags": ["malware", "trojan"]
+    },
+    {
+      "id": "malware_s2_q4",
+      "stage_id": "stage_2",
+      "concept_id": "malware_incident",
+      "repeat_group": "malware_core",
+      "variation": 4,
+      "prompt": "가짜 로그인 페이지나 사칭 메일로 사용자의 계정 정보를 속여 빼내는 행위는 무엇인가?",
+      "choices": ["피싱", "백업", "가상화", "NAT"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "피싱은 사회공학적 기법으로 사용자를 속여 정보를 탈취하는 행위다.",
+        "distinction": "악성코드 감염과 함께 사용되기도 하지만, 문제의 핵심은 사용자를 속이는 수법이다.",
+        "trap": "링크를 눌렀다는 이유만으로 악성코드 분류 문제로 가면 피싱과 악성코드 구분이 흐려진다.",
+        "next_variation": "상황형에서는 감염 PC를 발견했을 때 가장 먼저 무엇을 해야 하는지 묻는다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "CPPG", "TOLIS"],
+      "tags": ["malware", "phishing"]
+    },
+    {
+      "id": "malware_s3_q5",
+      "stage_id": "stage_3",
+      "concept_id": "malware_incident",
+      "repeat_group": "malware_core",
+      "variation": 5,
+      "prompt": "랜섬웨어 감염이 의심되는 PC를 발견했다. 조직 내부 확산을 막기 위한 가장 우선적인 초동 조치는 무엇인가?",
+      "choices": ["즉시 네트워크에서 격리", "바로 포맷", "무조건 재부팅 반복", "모든 로그 삭제"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "추가 확산과 추가 피해를 막으려면 우선 감염 의심 호스트를 격리해야 한다.",
+        "distinction": "포맷과 재부팅은 원인 분석이나 증적 보존을 해치고, 로그 삭제는 대응을 더 어렵게 만든다.",
+        "trap": "빨리 복구하고 싶다는 마음 때문에 즉시 포맷을 떠올리기 쉽지만, 초동 대응은 확산 차단이 먼저다.",
+        "next_variation": "마지막 변형에서는 조사와 재발 방지를 위해 무엇을 보존해야 하는지 이어서 본다."
+      },
+      "exam_overlap": ["정보보안기사", "정보보안산업기사", "ISRM", "국가직 9급 정보보호론"],
+      "tags": ["incident", "격리", "상황형"]
+    },
+    {
+      "id": "malware_s3_q6",
+      "stage_id": "stage_3",
+      "concept_id": "malware_incident",
+      "repeat_group": "malware_core",
+      "variation": 6,
+      "prompt": "침해사고 원인 분석과 법적·감사 대응 가능성을 남기려면 감염 시스템에서 무엇을 우선 보존해야 하는가?",
+      "choices": ["로그와 디스크/메모리 등 증적", "모든 파일 즉시 삭제", "모니터 교체", "프린터 공유 해제만 수행"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "원인 분석과 추적을 위해서는 로그와 디스크 이미지, 메모리 등 증적 보존이 중요하다.",
+        "distinction": "복구 작업은 필요하지만 증적 보존 전에 무작정 삭제하면 분석 가능성이 크게 떨어진다.",
+        "trap": "빨리 깨끗하게 만들고 싶어 흔적을 지우면 오히려 대응 품질이 급격히 낮아진다.",
+        "next_variation": "침해대응이 익숙해졌으면 이제 패치, 백업, 최소권한 같은 운영 통제를 반복한다."
+      },
+      "exam_overlap": ["정보보안기사", "ISRM", "국가직 5급 정보보호"],
+      "tags": ["incident", "증적보존", "상황형"]
+    },
+    {
+      "id": "ops_s1_q1",
+      "stage_id": "stage_1",
+      "concept_id": "hardening_monitoring",
+      "repeat_group": "ops_core",
+      "variation": 1,
+      "prompt": "사용자와 시스템에 업무 수행에 필요한 최소한의 권한만 주는 원칙은 무엇인가?",
+      "choices": ["최소 권한 원칙", "무제한 관리자 원칙", "전원 공유 원칙", "영구 계정 유지 원칙"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "최소 권한 원칙은 필요한 범위의 권한만 부여해 피해 확산을 줄이는 기본 원칙이다.",
+        "distinction": "편의성을 위해 권한을 넓게 주는 것은 운영은 쉬워 보여도 사고 피해를 키운다.",
+        "trap": "관리 편의를 위해 관리자 권한을 넓게 주고 싶어지는 운영 습관이 시험 함정으로 자주 나온다.",
+        "next_variation": "다음에는 패치 관리가 왜 중요한지 기본 개념을 다시 묻는다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "ISRM", "TOLIS"],
+      "tags": ["ops", "least-privilege"]
+    },
+    {
+      "id": "ops_s1_q2",
+      "stage_id": "stage_1",
+      "concept_id": "hardening_monitoring",
+      "repeat_group": "ops_core",
+      "variation": 2,
+      "prompt": "운영체제와 애플리케이션 보안 패치를 제때 적용하는 가장 직접적인 목적은 무엇인가?",
+      "choices": ["알려진 취약점 악용 가능성 감소", "키보드 소음 감소", "모니터 색상 보정", "네트워크 이름 변경"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "패치 관리는 알려진 취약점이 악용되는 위험을 줄이는 기본 보안 활동이다.",
+        "distinction": "성능 개선이 부수적으로 있을 수 있어도 보안 패치의 핵심 목적은 취약점 보완이다.",
+        "trap": "업데이트를 단순 기능 개선으로만 생각하면 보안 운영의 기본 축을 놓치게 된다.",
+        "next_variation": "이제 점검 도구와 로그 분석 도구를 서로 구분한다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사", "ISRM"],
+      "tags": ["ops", "patch"]
+    },
+    {
+      "id": "ops_s2_q3",
+      "stage_id": "stage_2",
+      "concept_id": "hardening_monitoring",
+      "repeat_group": "ops_core",
+      "variation": 3,
+      "prompt": "시스템과 네트워크 장비의 로그를 모아 상관 분석하고 이상 징후를 통합적으로 보는 대표 플랫폼은 무엇인가?",
+      "choices": ["SIEM", "DHCP", "NAT", "ARP"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SIEM은 여러 로그를 중앙 수집하고 상관 분석해 이상 징후를 탐지한다.",
+        "distinction": "DHCP와 NAT는 네트워크 주소 관련 기능으로 로그 상관 분석 플랫폼과는 성격이 다르다.",
+        "trap": "보안 운영 문제에서 로그 저장과 로그 분석을 같은 것으로 보면 SIEM 개념이 흐려진다.",
+        "next_variation": "다음에는 취약점을 찾아내는 점검 활동을 로그 분석과 분리해 둔다."
+      },
+      "exam_overlap": ["정보보안기사", "ISRM", "국가직 5급 정보보호"],
+      "tags": ["ops", "siem"]
+    },
+    {
+      "id": "ops_s2_q4",
+      "stage_id": "stage_2",
+      "concept_id": "hardening_monitoring",
+      "repeat_group": "ops_core",
+      "variation": 4,
+      "prompt": "시스템과 서비스에 알려진 보안 취약점이 있는지 점검해 목록화하는 활동에 가장 가까운 것은 무엇인가?",
+      "choices": ["취약점 스캐닝", "데이터 백업", "모니터 교체", "방화벽 철거"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "취약점 스캐닝은 시스템의 알려진 약점을 찾아 점검 목록으로 만드는 활동이다.",
+        "distinction": "백업은 복구 대비고, 취약점 스캐닝은 예방·점검 단계다.",
+        "trap": "보안 활동이라는 공통점 때문에 백업과 스캐닝을 모두 비슷한 것으로 외우기 쉽다.",
+        "next_variation": "상황형에서는 랜섬웨어 대비를 위해 어떤 백업 전략이 필요한지 연결한다."
+      },
+      "exam_overlap": ["정보보안기사", "ISRM", "국가직 9급 정보보호론"],
+      "tags": ["ops", "vulnerability"]
+    },
+    {
+      "id": "ops_s3_q5",
+      "stage_id": "stage_3",
+      "concept_id": "hardening_monitoring",
+      "repeat_group": "ops_core",
+      "variation": 5,
+      "prompt": "랜섬웨어로부터 복구 가능성을 높이기 위한 백업 전략으로 가장 적절한 방향은 무엇인가?",
+      "choices": ["오프라인 또는 불변 백업 확보", "운영 서버 단일 디스크만 신뢰", "백업 로그 전부 삭제", "모든 계정 관리자화"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "랜섬웨어 대응에는 운영망과 분리되거나 변경이 어려운 백업을 확보하는 것이 중요하다.",
+        "distinction": "같은 망에만 있는 단일 백업은 함께 손상될 수 있다.",
+        "trap": "백업이 있다는 사실만으로 안심하면 백업의 격리성과 변경 불가성 요건을 놓치게 된다.",
+        "next_variation": "마지막 변형에서는 운영 편의보다 최소권한과 비활성화가 왜 중요한지 다시 묻는다."
+      },
+      "exam_overlap": ["정보보안기사", "ISRM", "국가직 9급 정보보호론", "TOLIS"],
+      "tags": ["ops", "backup", "상황형"]
+    },
+    {
+      "id": "ops_s3_q6",
+      "stage_id": "stage_3",
+      "concept_id": "hardening_monitoring",
+      "repeat_group": "ops_core",
+      "variation": 6,
+      "prompt": "서버를 신규 배치할 때 보안 강화를 위해 가장 먼저 검토할 조치로 적절한 것은 무엇인가?",
+      "choices": ["불필요한 서비스와 계정 비활성화", "모든 포트 개방", "공용 관리자 비밀번호 공유", "패치 미적용 상태 유지"],
+      "answer_index": 0,
+      "explanation": {
+        "core": "시스템 강화의 기본은 불필요한 서비스, 계정, 포트를 줄여 공격면을 낮추는 것이다.",
+        "distinction": "포트를 넓게 열거나 계정을 공유하면 운영은 편해 보여도 공격면과 추적 불가능성이 커진다.",
+        "trap": "초기 구축은 일단 편하게 열어두자는 실무 유혹이 시험에서도 자주 함정으로 나온다.",
+        "next_variation": "이제 확장 개념까지 붙었으니, 반복팩 모드로 같은 묶음을 계속 돌리며 암기를 굳히면 된다."
+      },
+      "exam_overlap": ["국가직 9급 정보보호론", "정보보안기사", "ISRM"],
+      "tags": ["ops", "hardening", "상황형"]
+    }
+  ]
+}

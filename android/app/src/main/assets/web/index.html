@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Security Study Corpus</title>
+    <meta
+      name="description"
+      content="정보보안기사 이상 수준을 겨냥한 1000제 오프라인 학습 앱. 기존 공개자료 메타데이터는 유지하고, 자체 생성 반복형 문제와 해설을 추가했다."
+    >
+    <link rel="stylesheet" href="static/style.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Security Study Corpus v2</p>
+          <h1>기존 공개자료는 보존하고<br>기사 이상 1000제를 추가한 보안 학습 앱</h1>
+          <p class="hero-text">
+            정보보안기사 중심 개념을 반복형 문제로 주입하고, 공무원 정보보호론·CPPG·관리체계 축을 함께 엮었습니다.
+            같은 개념을 정의형, 구분형, 상황형으로 다시 만나도록 구성해 문제를 풀면서 개념이 남게 설계했습니다.
+          </p>
+          <div class="hero-links">
+            <a class="nav-chip" href="#study">학습 시작</a>
+            <a class="nav-chip" href="#modules">모듈 로드맵</a>
+            <a class="nav-chip" href="#library">공개자료 라이브러리</a>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-label">모듈</span>
+            <strong id="module-count">-</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">생성 문제</span>
+            <strong id="generated-count">-</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">푼 문제</span>
+            <strong id="answered-count">-</strong>
+          </div>
+          <div class="stat-card accent">
+            <span class="stat-label">정답률</span>
+            <strong id="accuracy-rate">-</strong>
+          </div>
+          <div class="stat-card accent">
+            <span class="stat-label">모의 기록</span>
+            <strong id="mock-count">-</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">공개 소스</span>
+            <strong id="source-count">-</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="main-stack">
+        <section id="study" class="study-grid">
+          <aside class="sidebar">
+            <section class="panel">
+              <h2>모듈 선택</h2>
+              <div id="module-filters" class="filter-stack"></div>
+            </section>
+
+            <section class="panel">
+              <h2>학습 단계</h2>
+              <div id="stage-filters" class="filter-stack"></div>
+            </section>
+
+            <section class="panel">
+              <h2>시험 축</h2>
+              <div id="exam-filters" class="filter-stack"></div>
+            </section>
+
+            <section class="panel">
+              <h2>학습 모드</h2>
+              <div id="review-filters" class="filter-stack"></div>
+            </section>
+
+            <section class="panel">
+              <h2>모의 테스트</h2>
+              <div class="mock-actions">
+                <button id="mock-25-btn" class="secondary-btn" type="button">25문항 모의</button>
+                <button id="mock-50-btn" class="secondary-btn" type="button">50문항 모의</button>
+                <button id="finish-mock-btn" class="ghost-btn" type="button">모의 종료</button>
+              </div>
+              <div id="mock-status" class="summary-box">
+                <p>현재 필터를 기준으로 모의 테스트를 시작할 수 있습니다.</p>
+              </div>
+            </section>
+
+            <section class="panel">
+              <h2>현재 모듈</h2>
+              <div id="module-summary" class="summary-box">
+                <p>모듈을 선택하면 핵심 정의, 헷갈리는 개념 비교, 암기 포인트가 표시됩니다.</p>
+              </div>
+            </section>
+          </aside>
+
+          <section class="workspace">
+            <div class="panel toolbar">
+              <div class="toolbar-copy">
+                <p class="section-kicker">Study Session</p>
+                <h2 id="session-title">학습 세션</h2>
+                <p id="session-subtitle">필터를 선택하면 문제 풀이가 시작됩니다.</p>
+              </div>
+
+              <div class="toolbar-actions">
+                <button id="shuffle-btn" class="secondary-btn" type="button">섞기</button>
+                <button id="same-group-btn" class="secondary-btn" type="button">같은 그룹</button>
+                <button id="repeat-pack-btn" class="secondary-btn" type="button">반복팩</button>
+                <button id="weakest-btn" class="secondary-btn" type="button">약점 우선</button>
+                <button id="toggle-explanation" class="ghost-btn" type="button">해설 보기</button>
+                <button id="next-btn" class="primary-btn" type="button">다음 문제</button>
+              </div>
+            </div>
+
+            <div class="workspace-grid">
+              <section class="panel question-list-panel">
+                <div class="inline-head">
+                  <h2>문제 목록</h2>
+                  <span id="pool-badge" class="mini-badge">-</span>
+                </div>
+                <div id="question-list" class="question-list"></div>
+              </section>
+
+              <section class="panel question-panel">
+                <div class="inline-head">
+                  <div id="question-meta" class="question-meta">문제를 선택하면 모듈과 단계 정보가 표시됩니다.</div>
+                  <button id="favorite-btn" class="ghost-btn" type="button">즐겨찾기</button>
+                </div>
+
+                <h2 id="question-prompt" class="question-prompt">문제를 선택하세요.</h2>
+                <div id="repeat-group-box" class="repeat-group-box">
+                  <p>반복 그룹을 기준으로 같은 개념의 변형 문제를 연속해서 학습할 수 있습니다.</p>
+                </div>
+                <div id="choices" class="choices"></div>
+                <div id="result-banner" class="result-banner hidden"></div>
+
+                <div id="explanation" class="explanation-block hidden">
+                  <dl class="explanation-grid">
+                    <div>
+                      <dt>핵심</dt>
+                      <dd id="exp-core"></dd>
+                    </div>
+                    <div>
+                      <dt>구분</dt>
+                      <dd id="exp-distinction"></dd>
+                    </div>
+                    <div>
+                      <dt>함정</dt>
+                      <dd id="exp-trap"></dd>
+                    </div>
+                    <div>
+                      <dt>다음 변형</dt>
+                      <dd id="exp-next"></dd>
+                    </div>
+                  </dl>
+
+                  <div class="tag-block">
+                    <span class="tag-title">겹치는 시험</span>
+                    <div id="exam-tags" class="tag-list"></div>
+                  </div>
+
+                  <div class="tag-block">
+                    <span class="tag-title">출제 근거 축</span>
+                    <div id="source-basis-tags" class="tag-list muted-tags"></div>
+                  </div>
+                </div>
+              </section>
+
+              <aside class="panel insight-panel">
+                <h2>학습 인사이트</h2>
+                <div id="progress-cards" class="progress-cards"></div>
+
+                <div class="mini-section">
+                  <h3>최근 오답</h3>
+                  <div id="wrong-note-list" class="note-list"></div>
+                </div>
+
+                <div class="mini-section">
+                  <h3>모의 기록</h3>
+                  <div id="mock-history-list" class="note-list"></div>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </section>
+
+        <section id="modules" class="panel section-panel">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Module Roadmap</p>
+              <h2>20개 모듈 로드맵</h2>
+            </div>
+            <p class="section-text">
+              정보보안기사 중심 70%, 공무원 정보보호론·CPPG·관리체계 축 30%로 분배한 1000제 구조입니다.
+            </p>
+          </div>
+          <div id="module-roadmap" class="module-roadmap"></div>
+        </section>
+
+        <section id="library" class="panel section-panel">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Source Library</p>
+              <h2>기존 공개자료 메타데이터</h2>
+            </div>
+            <p class="section-text">
+              이전에 정리해 둔 공무원 정보보호론, 정보보안기사, CPPG 등 공개자료 경로는 별도 라이브러리로 그대로 보존했습니다.
+            </p>
+          </div>
+
+          <div class="library-grid">
+            <div>
+              <h3 class="library-title">공무원·공개시험 축</h3>
+              <div id="public-track-cards" class="library-card-grid"></div>
+            </div>
+            <div>
+              <h3 class="library-title">보안·개인정보 시험 축</h3>
+              <div id="security-exam-cards" class="library-card-grid"></div>
+            </div>
+          </div>
+
+          <div class="section-head compact">
+            <div>
+              <p class="section-kicker">All Links</p>
+              <h2>공개 소스 목록</h2>
+            </div>
+          </div>
+          <div id="source-library-list" class="source-library"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="static/app.js"></script>
+  </body>
+</html>

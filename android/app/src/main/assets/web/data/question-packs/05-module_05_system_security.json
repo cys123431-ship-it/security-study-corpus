@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_05_system_security",
+  "title": "운영체제/시스템 보안 기초",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_05_system_security_process_isolation_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_process_isolation",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘",
+      "choices": [
+        "메모리 보호",
+        "프로세스 격리",
+        "커널",
+        "setuid"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "프로세스 격리은(는) 프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘입니다.",
+        "distinction": "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "trap": "컨테이너 격리와 같은 규모로 확대 해석하면 범위를 잘못 잡기 쉽다 프로세스별 독립성은 기본적인 격리 개념이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "process_isolation",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_process_isolation_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_process_isolation",
+      "variation": 2,
+      "prompt": "다음 중 프로세스 격리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능",
+        "하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분",
+        "프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘",
+        "실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "프로세스 격리은(는) 프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘입니다.",
+        "distinction": "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "trap": "컨테이너 격리와 같은 규모로 확대 해석하면 범위를 잘못 잡기 쉽다 프로세스별 독립성은 기본적인 격리 개념이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "process_isolation",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_process_isolation_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_process_isolation",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+      "choices": [
+        "메모리 보호",
+        "커널",
+        "setuid",
+        "프로세스 격리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "프로세스 격리은(는) 프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘입니다.",
+        "distinction": "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "trap": "컨테이너 격리와 같은 규모로 확대 해석하면 범위를 잘못 잡기 쉽다 프로세스별 독립성은 기본적인 격리 개념이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "process_isolation",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_process_isolation_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_process_isolation",
+      "variation": 4,
+      "prompt": "다음 중 프로세스 격리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "프로세스 격리은(는) 프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘입니다.",
+        "distinction": "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "trap": "컨테이너 격리와 같은 규모로 확대 해석하면 범위를 잘못 잡기 쉽다 프로세스별 독립성은 기본적인 격리 개념이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "process_isolation",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_process_isolation_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_process_isolation",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n웹 브라우저 탭 프로세스가 서로의 메모리를 함부로 읽지 못해야 하는 상황",
+      "choices": [
+        "메모리 보호",
+        "프로세스 격리",
+        "커널",
+        "setuid"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "프로세스 격리은(는) 프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘입니다.",
+        "distinction": "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "trap": "컨테이너 격리와 같은 규모로 확대 해석하면 범위를 잘못 잡기 쉽다 프로세스별 독립성은 기본적인 격리 개념이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "process_isolation",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_memory_protection_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_memory_protection",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능",
+      "choices": [
+        "커널",
+        "setuid",
+        "메모리 보호",
+        "샌드박스"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "메모리 보호은(는) 프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능입니다.",
+        "distinction": "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "trap": "메모리 보호를 단순 백업 개념으로 보면 운영체제 문항을 놓친다 허용된 주소 공간만 접근한다는 단서면 메모리 보호다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "memory_protection",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_memory_protection_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_memory_protection",
+      "variation": 2,
+      "prompt": "다음 중 메모리 보호에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분",
+        "실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트",
+        "실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법",
+        "프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "메모리 보호은(는) 프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능입니다.",
+        "distinction": "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "trap": "메모리 보호를 단순 백업 개념으로 보면 운영체제 문항을 놓친다 허용된 주소 공간만 접근한다는 단서면 메모리 보호다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "memory_protection",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_memory_protection_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_memory_protection",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+      "choices": [
+        "메모리 보호",
+        "커널",
+        "setuid",
+        "샌드박스"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "메모리 보호은(는) 프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능입니다.",
+        "distinction": "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "trap": "메모리 보호를 단순 백업 개념으로 보면 운영체제 문항을 놓친다 허용된 주소 공간만 접근한다는 단서면 메모리 보호다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "memory_protection",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_memory_protection_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_memory_protection",
+      "variation": 4,
+      "prompt": "다음 중 메모리 보호과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "메모리 보호은(는) 프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능입니다.",
+        "distinction": "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "trap": "메모리 보호를 단순 백업 개념으로 보면 운영체제 문항을 놓친다 허용된 주소 공간만 접근한다는 단서면 메모리 보호다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "memory_protection",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_memory_protection_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_memory_protection",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n사용자 프로세스가 커널 메모리에 직접 접근하지 못하게 해야 하는 상황",
+      "choices": [
+        "커널",
+        "setuid",
+        "메모리 보호",
+        "샌드박스"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "메모리 보호은(는) 프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능입니다.",
+        "distinction": "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "trap": "메모리 보호를 단순 백업 개념으로 보면 운영체제 문항을 놓친다 허용된 주소 공간만 접근한다는 단서면 메모리 보호다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "memory_protection",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_kernel_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_kernel",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분",
+      "choices": [
+        "setuid",
+        "샌드박스",
+        "ASLR",
+        "커널"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "커널은(는) 하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분입니다.",
+        "distinction": "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "trap": "모든 시스템 서비스가 커널 모드라는 식으로 일반화하면 사용자 공간 구조를 놓친다 자원 제어의 핵심 주체는 커널이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "kernel",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_kernel_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_kernel",
+      "variation": 2,
+      "prompt": "다음 중 커널에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분",
+        "실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트",
+        "실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법",
+        "메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "커널은(는) 하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분입니다.",
+        "distinction": "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "trap": "모든 시스템 서비스가 커널 모드라는 식으로 일반화하면 사용자 공간 구조를 놓친다 자원 제어의 핵심 주체는 커널이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "kernel",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_kernel_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_kernel",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n사용자 모드 프로그램보다 높은 권한으로 동작한다",
+      "choices": [
+        "setuid",
+        "커널",
+        "샌드박스",
+        "ASLR"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "커널은(는) 하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분입니다.",
+        "distinction": "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "trap": "모든 시스템 서비스가 커널 모드라는 식으로 일반화하면 사용자 공간 구조를 놓친다 자원 제어의 핵심 주체는 커널이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "kernel",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_kernel_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_kernel",
+      "variation": 4,
+      "prompt": "다음 중 커널과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "커널은(는) 하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분입니다.",
+        "distinction": "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "trap": "모든 시스템 서비스가 커널 모드라는 식으로 일반화하면 사용자 공간 구조를 놓친다 자원 제어의 핵심 주체는 커널이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "kernel",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_kernel_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_kernel",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n장치 제어와 프로세스 스케줄링을 운영체제 핵심 부분이 담당하는 상황",
+      "choices": [
+        "setuid",
+        "샌드박스",
+        "ASLR",
+        "커널"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "커널은(는) 하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분입니다.",
+        "distinction": "사용자 모드 프로그램보다 높은 권한으로 동작한다",
+        "trap": "모든 시스템 서비스가 커널 모드라는 식으로 일반화하면 사용자 공간 구조를 놓친다 자원 제어의 핵심 주체는 커널이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "kernel",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_setuid_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_setuid",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트",
+      "choices": [
+        "setuid",
+        "샌드박스",
+        "ASLR",
+        "DEP/NX"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "setuid은(는) 실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트입니다.",
+        "distinction": "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "trap": "단순 실행권과 동일하다고 보면 권한 상승 요소를 놓친다 setuid는 편의와 위험이 동시에 있는 권한 비트다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "setuid",
+        "linux",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_setuid_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_setuid",
+      "variation": 2,
+      "prompt": "다음 중 setuid에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법",
+        "실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트",
+        "메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법",
+        "실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "setuid은(는) 실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트입니다.",
+        "distinction": "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "trap": "단순 실행권과 동일하다고 보면 권한 상승 요소를 놓친다 setuid는 편의와 위험이 동시에 있는 권한 비트다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "setuid",
+        "linux",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_setuid_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_setuid",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+      "choices": [
+        "샌드박스",
+        "ASLR",
+        "setuid",
+        "DEP/NX"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "setuid은(는) 실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트입니다.",
+        "distinction": "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "trap": "단순 실행권과 동일하다고 보면 권한 상승 요소를 놓친다 setuid는 편의와 위험이 동시에 있는 권한 비트다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "setuid",
+        "linux",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_setuid_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_setuid",
+      "variation": 4,
+      "prompt": "다음 중 setuid과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "setuid은(는) 실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트입니다.",
+        "distinction": "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "trap": "단순 실행권과 동일하다고 보면 권한 상승 요소를 놓친다 setuid는 편의와 위험이 동시에 있는 권한 비트다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "setuid",
+        "linux",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_setuid_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_setuid",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n일반 사용자가 비밀번호 변경 프로그램을 루트 소유자 권한으로 실행하는 상황",
+      "choices": [
+        "setuid",
+        "샌드박스",
+        "ASLR",
+        "DEP/NX"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "setuid은(는) 실행 파일이 소유자 권한으로 실행되게 하는 유닉스 권한 비트입니다.",
+        "distinction": "일시적인 권한 상승과 관련되며 잘못 쓰면 위험이 커진다",
+        "trap": "단순 실행권과 동일하다고 보면 권한 상승 요소를 놓친다 setuid는 편의와 위험이 동시에 있는 권한 비트다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "setuid",
+        "linux",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_sandbox_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_sandbox",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법",
+      "choices": [
+        "ASLR",
+        "샌드박스",
+        "DEP/NX",
+        "시스템 콜"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "샌드박스은(는) 실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법입니다.",
+        "distinction": "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "trap": "모든 격리를 곧바로 가상화라고 답하면 목적 차이를 놓친다 제한된 실행 환경은 샌드박스로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sandbox",
+        "isolation",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_sandbox_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_sandbox",
+      "variation": 2,
+      "prompt": "다음 중 샌드박스에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법",
+        "실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법",
+        "실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법",
+        "사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "샌드박스은(는) 실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법입니다.",
+        "distinction": "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "trap": "모든 격리를 곧바로 가상화라고 답하면 목적 차이를 놓친다 제한된 실행 환경은 샌드박스로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sandbox",
+        "isolation",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_sandbox_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_sandbox",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+      "choices": [
+        "ASLR",
+        "DEP/NX",
+        "시스템 콜",
+        "샌드박스"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "샌드박스은(는) 실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법입니다.",
+        "distinction": "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "trap": "모든 격리를 곧바로 가상화라고 답하면 목적 차이를 놓친다 제한된 실행 환경은 샌드박스로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sandbox",
+        "isolation",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_sandbox_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_sandbox",
+      "variation": 4,
+      "prompt": "다음 중 샌드박스과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "샌드박스은(는) 실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법입니다.",
+        "distinction": "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "trap": "모든 격리를 곧바로 가상화라고 답하면 목적 차이를 놓친다 제한된 실행 환경은 샌드박스로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sandbox",
+        "isolation",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_sandbox_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_sandbox",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n의심스러운 파일을 제한된 환경에서 먼저 실행해 보는 상황",
+      "choices": [
+        "ASLR",
+        "샌드박스",
+        "DEP/NX",
+        "시스템 콜"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "샌드박스은(는) 실행 환경을 제한해 프로그램이 시스템 전체에 미치는 영향을 줄이는 격리 기법입니다.",
+        "distinction": "가상화보다 범위가 좁을 수 있지만 행위 제한 목적이 뚜렷하다",
+        "trap": "모든 격리를 곧바로 가상화라고 답하면 목적 차이를 놓친다 제한된 실행 환경은 샌드박스로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sandbox",
+        "isolation",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_aslr_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_aslr",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법",
+      "choices": [
+        "DEP/NX",
+        "시스템 콜",
+        "ASLR",
+        "컨테이너 격리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "ASLR은(는) 메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법입니다.",
+        "distinction": "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "trap": "실행 금지와 주소 난수화를 동일한 메커니즘으로 보면 DEP와 섞인다 주소 난수화는 ASLR이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "aslr",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_aslr_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_aslr",
+      "variation": 2,
+      "prompt": "다음 중 ASLR에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법",
+        "사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스",
+        "커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식",
+        "메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "ASLR은(는) 메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법입니다.",
+        "distinction": "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "trap": "실행 금지와 주소 난수화를 동일한 메커니즘으로 보면 DEP와 섞인다 주소 난수화는 ASLR이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "aslr",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_aslr_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_aslr",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nDEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+      "choices": [
+        "ASLR",
+        "DEP/NX",
+        "시스템 콜",
+        "컨테이너 격리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "ASLR은(는) 메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법입니다.",
+        "distinction": "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "trap": "실행 금지와 주소 난수화를 동일한 메커니즘으로 보면 DEP와 섞인다 주소 난수화는 ASLR이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "aslr",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_aslr_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_aslr",
+      "variation": 4,
+      "prompt": "다음 중 ASLR과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "ASLR은(는) 메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법입니다.",
+        "distinction": "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "trap": "실행 금지와 주소 난수화를 동일한 메커니즘으로 보면 DEP와 섞인다 주소 난수화는 ASLR이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "aslr",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_aslr_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_aslr",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n버퍼 오버플로 공격에서 정확한 점프 주소 계산을 방해해야 하는 상황",
+      "choices": [
+        "DEP/NX",
+        "시스템 콜",
+        "ASLR",
+        "컨테이너 격리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "ASLR은(는) 메모리 배치를 무작위화해 공격자가 주소를 예측하기 어렵게 하는 기법입니다.",
+        "distinction": "DEP가 실행 차단이라면 ASLR은 주소 예측을 어렵게 만드는 기법이다",
+        "trap": "실행 금지와 주소 난수화를 동일한 메커니즘으로 보면 DEP와 섞인다 주소 난수화는 ASLR이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "aslr",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_dep_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_dep",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법",
+      "choices": [
+        "시스템 콜",
+        "컨테이너 격리",
+        "하이퍼바이저",
+        "DEP/NX"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "DEP/NX은(는) 실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법입니다.",
+        "distinction": "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "trap": "주소 랜덤화 문제를 DEP로 답하면 보호 목적이 어긋난다 실행 금지 비트는 DEP/NX로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dep",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_dep_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_dep",
+      "variation": 2,
+      "prompt": "다음 중 DEP/NX에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법",
+        "사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스",
+        "커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식",
+        "하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DEP/NX은(는) 실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법입니다.",
+        "distinction": "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "trap": "주소 랜덤화 문제를 DEP로 답하면 보호 목적이 어긋난다 실행 금지 비트는 DEP/NX로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dep",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_dep_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_dep",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+      "choices": [
+        "시스템 콜",
+        "DEP/NX",
+        "컨테이너 격리",
+        "하이퍼바이저"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DEP/NX은(는) 실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법입니다.",
+        "distinction": "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "trap": "주소 랜덤화 문제를 DEP로 답하면 보호 목적이 어긋난다 실행 금지 비트는 DEP/NX로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dep",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_dep_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_dep",
+      "variation": 4,
+      "prompt": "다음 중 DEP/NX과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "DEP/NX은(는) 실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법입니다.",
+        "distinction": "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "trap": "주소 랜덤화 문제를 DEP로 답하면 보호 목적이 어긋난다 실행 금지 비트는 DEP/NX로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dep",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_dep_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_dep",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n스택 영역에 주입된 셸코드 실행을 차단해야 하는 상황",
+      "choices": [
+        "시스템 콜",
+        "컨테이너 격리",
+        "하이퍼바이저",
+        "DEP/NX"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "DEP/NX은(는) 실행 가능하지 않은 메모리 영역에서 코드 실행을 막는 보호 기법입니다.",
+        "distinction": "ASLR이 위치 예측을 어렵게 한다면 DEP는 실행 자체를 제한한다",
+        "trap": "주소 랜덤화 문제를 DEP로 답하면 보호 목적이 어긋난다 실행 금지 비트는 DEP/NX로 기억한다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dep",
+        "memory",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_syscall_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_syscall",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스",
+      "choices": [
+        "시스템 콜",
+        "컨테이너 격리",
+        "하이퍼바이저",
+        "프로세스 격리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "시스템 콜은(는) 사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스입니다.",
+        "distinction": "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "trap": "라이브러리 함수와 시스템 콜을 완전히 같은 개념으로 보면 계층 차이를 놓친다 사용자 공간에서 커널 기능을 부를 때는 시스템 콜이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "syscall",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_syscall_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_syscall",
+      "variation": 2,
+      "prompt": "다음 중 시스템 콜에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식",
+        "사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스",
+        "하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층",
+        "프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "시스템 콜은(는) 사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스입니다.",
+        "distinction": "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "trap": "라이브러리 함수와 시스템 콜을 완전히 같은 개념으로 보면 계층 차이를 놓친다 사용자 공간에서 커널 기능을 부를 때는 시스템 콜이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "syscall",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_syscall_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_syscall",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+      "choices": [
+        "컨테이너 격리",
+        "하이퍼바이저",
+        "시스템 콜",
+        "프로세스 격리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "시스템 콜은(는) 사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스입니다.",
+        "distinction": "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "trap": "라이브러리 함수와 시스템 콜을 완전히 같은 개념으로 보면 계층 차이를 놓친다 사용자 공간에서 커널 기능을 부를 때는 시스템 콜이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "syscall",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_syscall_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_syscall",
+      "variation": 4,
+      "prompt": "다음 중 시스템 콜과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "시스템 콜은(는) 사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스입니다.",
+        "distinction": "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "trap": "라이브러리 함수와 시스템 콜을 완전히 같은 개념으로 보면 계층 차이를 놓친다 사용자 공간에서 커널 기능을 부를 때는 시스템 콜이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "syscall",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_syscall_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_syscall",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n애플리케이션이 파일을 열기 위해 운영체제 기능을 요청하는 상황",
+      "choices": [
+        "시스템 콜",
+        "컨테이너 격리",
+        "하이퍼바이저",
+        "프로세스 격리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "시스템 콜은(는) 사용자 프로그램이 커널 기능을 요청하기 위한 공식 인터페이스입니다.",
+        "distinction": "사용자 모드에서 커널 모드 서비스로 넘어가는 경로라는 점이 중요하다",
+        "trap": "라이브러리 함수와 시스템 콜을 완전히 같은 개념으로 보면 계층 차이를 놓친다 사용자 공간에서 커널 기능을 부를 때는 시스템 콜이다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "syscall",
+        "os",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_container_isolation_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_container_isolation",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식",
+      "choices": [
+        "하이퍼바이저",
+        "컨테이너 격리",
+        "프로세스 격리",
+        "메모리 보호"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "컨테이너 격리은(는) 커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식입니다.",
+        "distinction": "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "trap": "하이퍼바이저 기반 완전 가상화와 같다고 보면 틀린다 커널 공유 + 경량 격리 단서는 컨테이너다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "container_isolation",
+        "container",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_container_isolation_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_container_isolation",
+      "variation": 2,
+      "prompt": "다음 중 컨테이너 격리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층",
+        "프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘",
+        "커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식",
+        "프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "컨테이너 격리은(는) 커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식입니다.",
+        "distinction": "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "trap": "하이퍼바이저 기반 완전 가상화와 같다고 보면 틀린다 커널 공유 + 경량 격리 단서는 컨테이너다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "container_isolation",
+        "container",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_container_isolation_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_container_isolation",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+      "choices": [
+        "하이퍼바이저",
+        "프로세스 격리",
+        "메모리 보호",
+        "컨테이너 격리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "컨테이너 격리은(는) 커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식입니다.",
+        "distinction": "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "trap": "하이퍼바이저 기반 완전 가상화와 같다고 보면 틀린다 커널 공유 + 경량 격리 단서는 컨테이너다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "container_isolation",
+        "container",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_container_isolation_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_container_isolation",
+      "variation": 4,
+      "prompt": "다음 중 컨테이너 격리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "컨테이너 격리은(는) 커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식입니다.",
+        "distinction": "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "trap": "하이퍼바이저 기반 완전 가상화와 같다고 보면 틀린다 커널 공유 + 경량 격리 단서는 컨테이너다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "container_isolation",
+        "container",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_container_isolation_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_container_isolation",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n여러 애플리케이션을 가볍게 분리 배포해야 하는 상황",
+      "choices": [
+        "하이퍼바이저",
+        "컨테이너 격리",
+        "프로세스 격리",
+        "메모리 보호"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "컨테이너 격리은(는) 커널을 공유하면서 네임스페이스와 cgroup 등으로 실행 환경을 분리하는 방식입니다.",
+        "distinction": "가상머신처럼 전체 OS를 따로 두지 않는다는 점이 차이점이다",
+        "trap": "하이퍼바이저 기반 완전 가상화와 같다고 보면 틀린다 커널 공유 + 경량 격리 단서는 컨테이너다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "container_isolation",
+        "container",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_hypervisor_q1",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_hypervisor",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층",
+      "choices": [
+        "프로세스 격리",
+        "메모리 보호",
+        "하이퍼바이저",
+        "커널"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "하이퍼바이저은(는) 하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층입니다.",
+        "distinction": "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "trap": "프로세스 격리 수준의 샌드박스와 하이퍼바이저를 같은 규모로 보면 안 된다 별도 게스트 OS가 있으면 하이퍼바이저 기반을 떠올린다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "hypervisor",
+        "virtualization",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_hypervisor_q2",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_1",
+      "repeat_group": "module_05_system_security_hypervisor",
+      "variation": 2,
+      "prompt": "다음 중 하이퍼바이저에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "프로세스마다 독립된 실행 환경과 메모리 공간을 보장하는 보호 메커니즘",
+        "프로세스가 허가된 메모리 영역만 접근하도록 제한하는 기능",
+        "하드웨어와 자원을 직접 제어하며 운영체제 핵심 기능을 수행하는 부분",
+        "하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "하이퍼바이저은(는) 하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층입니다.",
+        "distinction": "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "trap": "프로세스 격리 수준의 샌드박스와 하이퍼바이저를 같은 규모로 보면 안 된다 별도 게스트 OS가 있으면 하이퍼바이저 기반을 떠올린다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "hypervisor",
+        "virtualization",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_hypervisor_q3",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_hypervisor",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+      "choices": [
+        "하이퍼바이저",
+        "프로세스 격리",
+        "메모리 보호",
+        "커널"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "하이퍼바이저은(는) 하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층입니다.",
+        "distinction": "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "trap": "프로세스 격리 수준의 샌드박스와 하이퍼바이저를 같은 규모로 보면 안 된다 별도 게스트 OS가 있으면 하이퍼바이저 기반을 떠올린다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "hypervisor",
+        "virtualization",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_hypervisor_q4",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_2",
+      "repeat_group": "module_05_system_security_hypervisor",
+      "variation": 4,
+      "prompt": "다음 중 하이퍼바이저과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "한 프로세스 오류가 다른 프로세스 주소 공간을 직접 침범하지 못하게 한다",
+        "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "프로세스 격리가 공간 분리라면 메모리 보호는 실제 접근 권한 집행까지 포함한다",
+        "사용자 모드 프로그램보다 높은 권한으로 동작한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "하이퍼바이저은(는) 하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층입니다.",
+        "distinction": "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "trap": "프로세스 격리 수준의 샌드박스와 하이퍼바이저를 같은 규모로 보면 안 된다 별도 게스트 OS가 있으면 하이퍼바이저 기반을 떠올린다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "hypervisor",
+        "virtualization",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_05_system_security_hypervisor_q5",
+      "module_id": "module_05_system_security",
+      "stage_id": "stage_3",
+      "repeat_group": "module_05_system_security_hypervisor",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n서로 다른 운영체제를 한 물리 서버에서 분리 운영해야 하는 상황",
+      "choices": [
+        "프로세스 격리",
+        "메모리 보호",
+        "하이퍼바이저",
+        "커널"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "하이퍼바이저은(는) 하드웨어 위에서 여러 가상머신을 실행·관리하는 가상화 계층입니다.",
+        "distinction": "컨테이너보다 격리 수준이 높고 각 VM이 별도 OS를 가진다",
+        "trap": "프로세스 격리 수준의 샌드박스와 하이퍼바이저를 같은 규모로 보면 안 된다 별도 게스트 OS가 있으면 하이퍼바이저 기반을 떠올린다",
+        "next_variation": "운영체제/시스템 보안 기초 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "hypervisor",
+        "virtualization",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "공무원 정보보호론 공개 시험 축",
+        "자체 생성"
+      ]
+    }
+  ]
+}

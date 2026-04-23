@@ -1,0 +1,163 @@
+{
+  "last_verified_date": "2026-04-20",
+  "method": {
+    "name": "micro_repeat_injection",
+    "summary": "같은 개념을 조금씩 다른 문제로 반복 노출해 문제풀이 과정 자체가 개념 암기가 되도록 설계한 방식",
+    "question_pattern": ["정의 확인", "구분 비교", "상황 적용"],
+    "explanation_pattern": ["core", "distinction", "trap", "next_variation"]
+  },
+  "stages": [
+    {
+      "stage_id": "stage_1",
+      "title": "1단계 개념 고정",
+      "goal": "용어 정의와 핵심 축을 빠르게 외운다",
+      "solve_mode": "한 개념씩 연속 반복"
+    },
+    {
+      "stage_id": "stage_2",
+      "title": "2단계 구분 훈련",
+      "goal": "비슷한 개념끼리 섞였을 때도 구별한다",
+      "solve_mode": "헷갈리는 보기 중심"
+    },
+    {
+      "stage_id": "stage_3",
+      "title": "3단계 적용 훈련",
+      "goal": "짧은 상황형 문항에 개념을 적용한다",
+      "solve_mode": "실무/법규/시나리오 연결"
+    }
+  ],
+  "concepts": [
+    {
+      "concept_id": "cia",
+      "title": "보안 목표 CIA",
+      "priority": 1,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "TOLIS", "ISRM"],
+      "learning_goals": [
+        "기밀성, 무결성, 가용성을 정확히 구분한다",
+        "사고 사례를 보고 어떤 목표가 깨졌는지 판단한다"
+      ]
+    },
+    {
+      "concept_id": "aaa_access",
+      "title": "인증·인가·추적과 접근통제",
+      "priority": 2,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "TOLIS"],
+      "learning_goals": [
+        "인증, 인가, 회계(추적)를 구분한다",
+        "DAC, MAC, RBAC의 핵심 차이를 기억한다"
+      ]
+    },
+    {
+      "concept_id": "crypto",
+      "title": "암호학 기본요소",
+      "priority": 3,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "TOLIS"],
+      "learning_goals": [
+        "해시, 대칭키, 공개키, 전자서명을 구분한다",
+        "무결성, 기밀성, 부인방지와 연결한다"
+      ]
+    },
+    {
+      "concept_id": "security_controls",
+      "title": "보안 솔루션 식별",
+      "priority": 4,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "TOLIS"],
+      "learning_goals": [
+        "방화벽, IDS, IPS, WAF의 기능 차이를 구분한다",
+        "공격 유형에 맞는 솔루션을 고른다"
+      ]
+    },
+    {
+      "concept_id": "risk_isms",
+      "title": "위험관리와 ISMS-P",
+      "priority": 5,
+      "common_exams": ["정보보안기사", "ISRM", "국가직 정보보호론", "CPPG"],
+      "learning_goals": [
+        "자산, 위협, 취약점, 위험의 관계를 설명한다",
+        "위험 처리 방법과 관리체계 개념을 연결한다"
+      ]
+    },
+    {
+      "concept_id": "privacy_lifecycle",
+      "title": "개인정보 전주기 관리",
+      "priority": 6,
+      "common_exams": ["CPPG", "정보보안기사", "국가직 정보보호론", "TOLIS"],
+      "learning_goals": [
+        "수집, 이용, 보관, 파기 흐름을 이해한다",
+        "최소수집, 보유기간, 파기 원칙을 구분한다"
+      ]
+    },
+    {
+      "concept_id": "network_protocols",
+      "title": "네트워크 기초와 프로토콜",
+      "priority": 7,
+      "common_exams": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사", "정보보안산업기사", "TOLIS"],
+      "learning_goals": [
+        "TCP/IP와 주요 프로토콜 역할을 구분한다",
+        "TCP와 UDP, DNS와 DHCP, NAT의 용도를 상황과 연결한다"
+      ]
+    },
+    {
+      "concept_id": "web_attacks",
+      "title": "웹 공격과 입력 검증",
+      "priority": 8,
+      "common_exams": ["국가직 9급 정보보호론", "지방직 7급 정보보호론", "정보보안기사", "정보보안산업기사"],
+      "learning_goals": [
+        "SQL Injection, XSS, CSRF를 구분한다",
+        "Prepared Statement, 출력 인코딩, 토큰 기반 방어를 연결한다"
+      ]
+    },
+    {
+      "concept_id": "malware_incident",
+      "title": "악성코드와 침해사고 대응",
+      "priority": 9,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "정보보안산업기사", "TOLIS", "ISRM"],
+      "learning_goals": [
+        "웜, 트로이목마, 랜섬웨어, 피싱을 구분한다",
+        "격리, 증적 보존, 분석, 복구 흐름을 이해한다"
+      ]
+    },
+    {
+      "concept_id": "hardening_monitoring",
+      "title": "보안 운영과 시스템 강화",
+      "priority": 10,
+      "common_exams": ["국가직 9급 정보보호론", "정보보안기사", "ISRM", "TOLIS"],
+      "learning_goals": [
+        "최소 권한, 패치, 백업, 로그 모니터링의 목적을 구분한다",
+        "취약점 점검과 운영 통제의 우선순위를 이해한다"
+      ]
+    }
+  ],
+  "study_tracks": [
+    {
+      "track_id": "foundation_loop",
+      "title": "보안 기초 회독",
+      "summary": "입문자가 가장 먼저 여러 시험 공통 핵심을 반복하는 루트",
+      "concept_ids": ["cia", "aaa_access", "crypto", "security_controls", "network_protocols"]
+    },
+    {
+      "track_id": "public_service_core",
+      "title": "공무원 정보보호론 압축",
+      "summary": "국가직·지방직 정보보호론에 자주 겹치는 축 위주 회독",
+      "concept_ids": ["cia", "aaa_access", "crypto", "security_controls", "network_protocols", "web_attacks", "privacy_lifecycle"]
+    },
+    {
+      "track_id": "security_engineer_core",
+      "title": "보안기사 코어",
+      "summary": "정보보안기사·산업기사 중심 개념을 짧게 회독하는 루트",
+      "concept_ids": ["cia", "crypto", "security_controls", "risk_isms", "network_protocols", "web_attacks", "malware_incident", "hardening_monitoring"]
+    },
+    {
+      "track_id": "privacy_focus",
+      "title": "개인정보 집중",
+      "summary": "CPPG와 법규형 문제 대비용 회독",
+      "concept_ids": ["privacy_lifecycle", "risk_isms", "crypto"]
+    },
+    {
+      "track_id": "incident_response",
+      "title": "침해대응 집중",
+      "summary": "악성코드, 운영 통제, 복구 흐름을 빠르게 반복",
+      "concept_ids": ["malware_incident", "hardening_monitoring", "network_protocols", "security_controls"]
+    }
+  ]
+}

@@ -1,0 +1,1957 @@
+{
+  "module_id": "module_19_public_service_core",
+  "title": "공무원 정보보호론 핵심암기형 종합",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_19_public_service_core_social_engineering_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_social_engineering",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법",
+      "choices": [
+        "피싱",
+        "생체인증",
+        "패스워드 정책",
+        "사회공학"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "사회공학은(는) 기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법입니다.",
+        "distinction": "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "trap": "이메일이 보이면 무조건 피싱으로만 좁히면 broader 개념을 놓친다 사람을 속여 정보를 얻으면 사회공학이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "social_engineering",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_social_engineering_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_social_engineering",
+      "variation": 2,
+      "prompt": "다음 중 사회공학에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법",
+        "정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격",
+        "지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식",
+        "비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "사회공학은(는) 기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법입니다.",
+        "distinction": "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "trap": "이메일이 보이면 무조건 피싱으로만 좁히면 broader 개념을 놓친다 사람을 속여 정보를 얻으면 사회공학이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "social_engineering",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_social_engineering_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_social_engineering",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+      "choices": [
+        "피싱",
+        "사회공학",
+        "생체인증",
+        "패스워드 정책"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "사회공학은(는) 기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법입니다.",
+        "distinction": "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "trap": "이메일이 보이면 무조건 피싱으로만 좁히면 broader 개념을 놓친다 사람을 속여 정보를 얻으면 사회공학이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "social_engineering",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_social_engineering_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_social_engineering",
+      "variation": 4,
+      "prompt": "다음 중 사회공학과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "사회공학은(는) 기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법입니다.",
+        "distinction": "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "trap": "이메일이 보이면 무조건 피싱으로만 좁히면 broader 개념을 놓친다 사람을 속여 정보를 얻으면 사회공학이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "social_engineering",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_social_engineering_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_social_engineering",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n공격자가 헬프데스크를 속여 임시 비밀번호를 발급받는 상황",
+      "choices": [
+        "피싱",
+        "생체인증",
+        "패스워드 정책",
+        "사회공학"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "사회공학은(는) 기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법입니다.",
+        "distinction": "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "trap": "이메일이 보이면 무조건 피싱으로만 좁히면 broader 개념을 놓친다 사람을 속여 정보를 얻으면 사회공학이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "social_engineering",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_phishing_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_phishing",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격",
+      "choices": [
+        "피싱",
+        "생체인증",
+        "패스워드 정책",
+        "클린 데스크"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "피싱은(는) 정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격입니다.",
+        "distinction": "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "trap": "악성코드 첨부만 보고 스피어피싱과 일반 피싱 구분을 놓칠 수 있다 사칭 입력 유도는 피싱이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "phishing",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_phishing_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_phishing",
+      "variation": 2,
+      "prompt": "다음 중 피싱에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식",
+        "정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격",
+        "비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준",
+        "민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "피싱은(는) 정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격입니다.",
+        "distinction": "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "trap": "악성코드 첨부만 보고 스피어피싱과 일반 피싱 구분을 놓칠 수 있다 사칭 입력 유도는 피싱이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "phishing",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_phishing_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_phishing",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+      "choices": [
+        "생체인증",
+        "패스워드 정책",
+        "피싱",
+        "클린 데스크"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "피싱은(는) 정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격입니다.",
+        "distinction": "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "trap": "악성코드 첨부만 보고 스피어피싱과 일반 피싱 구분을 놓칠 수 있다 사칭 입력 유도는 피싱이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "phishing",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_phishing_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_phishing",
+      "variation": 4,
+      "prompt": "다음 중 피싱과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "피싱은(는) 정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격입니다.",
+        "distinction": "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "trap": "악성코드 첨부만 보고 스피어피싱과 일반 피싱 구분을 놓칠 수 있다 사칭 입력 유도는 피싱이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "phishing",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_phishing_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_phishing",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n은행 안내 메일처럼 꾸며 로그인 정보를 입력하게 하는 상황",
+      "choices": [
+        "피싱",
+        "생체인증",
+        "패스워드 정책",
+        "클린 데스크"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "피싱은(는) 정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격입니다.",
+        "distinction": "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "trap": "악성코드 첨부만 보고 스피어피싱과 일반 피싱 구분을 놓칠 수 있다 사칭 입력 유도는 피싱이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "phishing",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_biometric_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_biometric",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식",
+      "choices": [
+        "패스워드 정책",
+        "생체인증",
+        "클린 데스크",
+        "정보 분류"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "생체인증은(는) 지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식입니다.",
+        "distinction": "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "trap": "비밀번호와 함께 썼다고 해서 생체 특성 자체가 아닌 것은 아니다 신체 특성 활용은 생체인증이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "biometric",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_biometric_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_biometric",
+      "variation": 2,
+      "prompt": "다음 중 생체인증에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준",
+        "민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제",
+        "지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식",
+        "정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "생체인증은(는) 지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식입니다.",
+        "distinction": "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "trap": "비밀번호와 함께 썼다고 해서 생체 특성 자체가 아닌 것은 아니다 신체 특성 활용은 생체인증이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "biometric",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_biometric_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_biometric",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+      "choices": [
+        "패스워드 정책",
+        "클린 데스크",
+        "정보 분류",
+        "생체인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "생체인증은(는) 지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식입니다.",
+        "distinction": "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "trap": "비밀번호와 함께 썼다고 해서 생체 특성 자체가 아닌 것은 아니다 신체 특성 활용은 생체인증이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "biometric",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_biometric_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_biometric",
+      "variation": 4,
+      "prompt": "다음 중 생체인증과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "단순 목록화보다 보호 수준 차등 적용이 핵심이다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "생체인증은(는) 지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식입니다.",
+        "distinction": "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "trap": "비밀번호와 함께 썼다고 해서 생체 특성 자체가 아닌 것은 아니다 신체 특성 활용은 생체인증이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "biometric",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_biometric_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_biometric",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n스마트폰 잠금 해제를 얼굴 정보로 수행하는 상황",
+      "choices": [
+        "패스워드 정책",
+        "생체인증",
+        "클린 데스크",
+        "정보 분류"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "생체인증은(는) 지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식입니다.",
+        "distinction": "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "trap": "비밀번호와 함께 썼다고 해서 생체 특성 자체가 아닌 것은 아니다 신체 특성 활용은 생체인증이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "biometric",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_password_policy_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_password_policy",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준",
+      "choices": [
+        "클린 데스크",
+        "정보 분류",
+        "패스워드 정책",
+        "DLP"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "패스워드 정책은(는) 비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준입니다.",
+        "distinction": "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "trap": "복잡도만 높이면 안전하다고 보고 재사용 금지와 금지목록을 빼먹기 쉽다 비밀번호 기준 문서는 패스워드 정책이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "password_policy",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_password_policy_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_password_policy",
+      "variation": 2,
+      "prompt": "다음 중 패스워드 정책에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제",
+        "정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동",
+        "중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술",
+        "비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "패스워드 정책은(는) 비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준입니다.",
+        "distinction": "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "trap": "복잡도만 높이면 안전하다고 보고 재사용 금지와 금지목록을 빼먹기 쉽다 비밀번호 기준 문서는 패스워드 정책이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "password_policy",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_password_policy_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_password_policy",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nMFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+      "choices": [
+        "패스워드 정책",
+        "클린 데스크",
+        "정보 분류",
+        "DLP"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "패스워드 정책은(는) 비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준입니다.",
+        "distinction": "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "trap": "복잡도만 높이면 안전하다고 보고 재사용 금지와 금지목록을 빼먹기 쉽다 비밀번호 기준 문서는 패스워드 정책이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "password_policy",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_password_policy_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_password_policy",
+      "variation": 4,
+      "prompt": "다음 중 패스워드 정책과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "패스워드 정책은(는) 비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준입니다.",
+        "distinction": "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "trap": "복잡도만 높이면 안전하다고 보고 재사용 금지와 금지목록을 빼먹기 쉽다 비밀번호 기준 문서는 패스워드 정책이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "password_policy",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_password_policy_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_password_policy",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n공통 패턴 비밀번호 사용을 막고 최소 길이를 요구하는 상황",
+      "choices": [
+        "클린 데스크",
+        "정보 분류",
+        "패스워드 정책",
+        "DLP"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "패스워드 정책은(는) 비밀번호 길이, 복잡도, 변경, 금지 목록 등을 정하는 관리 기준입니다.",
+        "distinction": "MFA가 인증 강도 추가라면 패스워드 정책은 기본 지식 요소 품질 관리다",
+        "trap": "복잡도만 높이면 안전하다고 보고 재사용 금지와 금지목록을 빼먹기 쉽다 비밀번호 기준 문서는 패스워드 정책이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "password_policy",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_clean_desk_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_clean_desk",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제",
+      "choices": [
+        "정보 분류",
+        "DLP",
+        "재해복구센터",
+        "클린 데스크"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "클린 데스크은(는) 민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제입니다.",
+        "distinction": "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "trap": "물리 보안 문제를 전부 네트워크 통제로 해결하려 하면 어긋난다 문서 정리와 시각 노출 방지는 클린 데스크다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "clean_desk",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_clean_desk_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_clean_desk",
+      "variation": 2,
+      "prompt": "다음 중 클린 데스크에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제",
+        "정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동",
+        "중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술",
+        "주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "클린 데스크은(는) 민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제입니다.",
+        "distinction": "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "trap": "물리 보안 문제를 전부 네트워크 통제로 해결하려 하면 어긋난다 문서 정리와 시각 노출 방지는 클린 데스크다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "clean_desk",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_clean_desk_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_clean_desk",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+      "choices": [
+        "정보 분류",
+        "클린 데스크",
+        "DLP",
+        "재해복구센터"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "클린 데스크은(는) 민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제입니다.",
+        "distinction": "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "trap": "물리 보안 문제를 전부 네트워크 통제로 해결하려 하면 어긋난다 문서 정리와 시각 노출 방지는 클린 데스크다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "clean_desk",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_clean_desk_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_clean_desk",
+      "variation": 4,
+      "prompt": "다음 중 클린 데스크과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "클린 데스크은(는) 민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제입니다.",
+        "distinction": "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "trap": "물리 보안 문제를 전부 네트워크 통제로 해결하려 하면 어긋난다 문서 정리와 시각 노출 방지는 클린 데스크다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "clean_desk",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_clean_desk_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_clean_desk",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n퇴근 전 개인정보 출력물을 서랍에 잠가 두는 상황",
+      "choices": [
+        "정보 분류",
+        "DLP",
+        "재해복구센터",
+        "클린 데스크"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "클린 데스크은(는) 민감 문서와 매체를 업무 종료 후 노출되지 않게 정리하는 물리적 통제입니다.",
+        "distinction": "논리 접근통제와 달리 사무 환경에서의 물리 노출을 줄인다",
+        "trap": "물리 보안 문제를 전부 네트워크 통제로 해결하려 하면 어긋난다 문서 정리와 시각 노출 방지는 클린 데스크다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "clean_desk",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_data_classification_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_data_classification",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동",
+      "choices": [
+        "정보 분류",
+        "DLP",
+        "재해복구센터",
+        "이메일 보안"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "정보 분류은(는) 정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동입니다.",
+        "distinction": "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "trap": "권한 설정만으로 정보 분류가 자동 완성된다고 생각하면 부족하다 보호 수준 차등의 출발점은 정보 분류다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "data_classification",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_data_classification_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_data_classification",
+      "variation": 2,
+      "prompt": "다음 중 정보 분류에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술",
+        "정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동",
+        "주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설",
+        "악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "정보 분류은(는) 정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동입니다.",
+        "distinction": "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "trap": "권한 설정만으로 정보 분류가 자동 완성된다고 생각하면 부족하다 보호 수준 차등의 출발점은 정보 분류다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "data_classification",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_data_classification_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_data_classification",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+      "choices": [
+        "DLP",
+        "재해복구센터",
+        "정보 분류",
+        "이메일 보안"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "정보 분류은(는) 정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동입니다.",
+        "distinction": "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "trap": "권한 설정만으로 정보 분류가 자동 완성된다고 생각하면 부족하다 보호 수준 차등의 출발점은 정보 분류다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "data_classification",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_data_classification_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_data_classification",
+      "variation": 4,
+      "prompt": "다음 중 정보 분류과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "단순 목록화보다 보호 수준 차등 적용이 핵심이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "정보 분류은(는) 정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동입니다.",
+        "distinction": "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "trap": "권한 설정만으로 정보 분류가 자동 완성된다고 생각하면 부족하다 보호 수준 차등의 출발점은 정보 분류다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "data_classification",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_data_classification_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_data_classification",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n기밀 문서와 공개 자료를 등급별로 다른 보관 규칙으로 관리하는 상황",
+      "choices": [
+        "정보 분류",
+        "DLP",
+        "재해복구센터",
+        "이메일 보안"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "정보 분류은(는) 정보 중요도와 민감도에 따라 등급을 나누고 보호 수준을 다르게 적용하는 활동입니다.",
+        "distinction": "단순 목록화보다 보호 수준 차등 적용이 핵심이다",
+        "trap": "권한 설정만으로 정보 분류가 자동 완성된다고 생각하면 부족하다 보호 수준 차등의 출발점은 정보 분류다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "data_classification",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dlp_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_dlp",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술",
+      "choices": [
+        "재해복구센터",
+        "DLP",
+        "이메일 보안",
+        "보안 인식 제고"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DLP은(는) 중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술입니다.",
+        "distinction": "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "trap": "문서 암호화와 DLP를 동일한 것으로만 이해하면 목적이 조금 다르다 정보 유출 통제는 DLP다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dlp",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dlp_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_dlp",
+      "variation": 2,
+      "prompt": "다음 중 DLP에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설",
+        "악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동",
+        "중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술",
+        "사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "DLP은(는) 중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술입니다.",
+        "distinction": "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "trap": "문서 암호화와 DLP를 동일한 것으로만 이해하면 목적이 조금 다르다 정보 유출 통제는 DLP다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dlp",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dlp_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_dlp",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nWAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+      "choices": [
+        "재해복구센터",
+        "이메일 보안",
+        "보안 인식 제고",
+        "DLP"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "DLP은(는) 중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술입니다.",
+        "distinction": "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "trap": "문서 암호화와 DLP를 동일한 것으로만 이해하면 목적이 조금 다르다 정보 유출 통제는 DLP다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dlp",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dlp_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_dlp",
+      "variation": 4,
+      "prompt": "다음 중 DLP과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DLP은(는) 중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술입니다.",
+        "distinction": "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "trap": "문서 암호화와 DLP를 동일한 것으로만 이해하면 목적이 조금 다르다 정보 유출 통제는 DLP다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dlp",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dlp_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_dlp",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n민감 파일이 메신저나 외부 메일로 나가는 것을 막아야 하는 상황",
+      "choices": [
+        "재해복구센터",
+        "DLP",
+        "이메일 보안",
+        "보안 인식 제고"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DLP은(는) 중요 정보가 허가되지 않은 경로로 유출되지 않도록 탐지·차단하는 기술입니다.",
+        "distinction": "WAF가 웹 요청 보호라면 DLP는 정보 자체의 유출 행위를 본다",
+        "trap": "문서 암호화와 DLP를 동일한 것으로만 이해하면 목적이 조금 다르다 정보 유출 통제는 DLP다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dlp",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dr_center_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_dr_center",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설",
+      "choices": [
+        "이메일 보안",
+        "보안 인식 제고",
+        "재해복구센터",
+        "사회공학"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "재해복구센터은(는) 주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설입니다.",
+        "distinction": "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "trap": "백업 데이터만 있으면 센터 없이도 곧바로 재해복구가 된다고 생각하면 실무성이 떨어진다 대체 전산 거점은 재해복구센터다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dr_center",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dr_center_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_dr_center",
+      "variation": 2,
+      "prompt": "다음 중 재해복구센터에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동",
+        "사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동",
+        "기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법",
+        "주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "재해복구센터은(는) 주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설입니다.",
+        "distinction": "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "trap": "백업 데이터만 있으면 센터 없이도 곧바로 재해복구가 된다고 생각하면 실무성이 떨어진다 대체 전산 거점은 재해복구센터다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dr_center",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dr_center_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_dr_center",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nBCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+      "choices": [
+        "재해복구센터",
+        "이메일 보안",
+        "보안 인식 제고",
+        "사회공학"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "재해복구센터은(는) 주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설입니다.",
+        "distinction": "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "trap": "백업 데이터만 있으면 센터 없이도 곧바로 재해복구가 된다고 생각하면 실무성이 떨어진다 대체 전산 거점은 재해복구센터다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dr_center",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dr_center_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_dr_center",
+      "variation": 4,
+      "prompt": "다음 중 재해복구센터과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "재해복구센터은(는) 주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설입니다.",
+        "distinction": "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "trap": "백업 데이터만 있으면 센터 없이도 곧바로 재해복구가 된다고 생각하면 실무성이 떨어진다 대체 전산 거점은 재해복구센터다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dr_center",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_dr_center_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_dr_center",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n주센터 정전 시 백업 사이트에서 서비스를 재개해야 하는 상황",
+      "choices": [
+        "이메일 보안",
+        "보안 인식 제고",
+        "재해복구센터",
+        "사회공학"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "재해복구센터은(는) 주센터 장애 시 서비스를 이어받도록 준비한 대체 전산 시설입니다.",
+        "distinction": "BCP가 업무 전체 계획이면 재해복구센터는 인프라 관점 대체 거점이다",
+        "trap": "백업 데이터만 있으면 센터 없이도 곧바로 재해복구가 된다고 생각하면 실무성이 떨어진다 대체 전산 거점은 재해복구센터다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "dr_center",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_mail_security_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_mail_security",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동",
+      "choices": [
+        "보안 인식 제고",
+        "사회공학",
+        "피싱",
+        "이메일 보안"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "이메일 보안은(는) 악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동입니다.",
+        "distinction": "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "trap": "피싱 예방을 전부 사용자 책임으로만 돌리면 기술 통제를 놓치게 된다 메일 경로와 첨부 통제는 이메일 보안이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "mail_security",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_mail_security_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_mail_security",
+      "variation": 2,
+      "prompt": "다음 중 이메일 보안에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동",
+        "사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동",
+        "기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법",
+        "정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "이메일 보안은(는) 악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동입니다.",
+        "distinction": "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "trap": "피싱 예방을 전부 사용자 책임으로만 돌리면 기술 통제를 놓치게 된다 메일 경로와 첨부 통제는 이메일 보안이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "mail_security",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_mail_security_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_mail_security",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+      "choices": [
+        "보안 인식 제고",
+        "이메일 보안",
+        "사회공학",
+        "피싱"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "이메일 보안은(는) 악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동입니다.",
+        "distinction": "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "trap": "피싱 예방을 전부 사용자 책임으로만 돌리면 기술 통제를 놓치게 된다 메일 경로와 첨부 통제는 이메일 보안이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "mail_security",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_mail_security_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_mail_security",
+      "variation": 4,
+      "prompt": "다음 중 이메일 보안과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "이메일 보안은(는) 악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동입니다.",
+        "distinction": "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "trap": "피싱 예방을 전부 사용자 책임으로만 돌리면 기술 통제를 놓치게 된다 메일 경로와 첨부 통제는 이메일 보안이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "mail_security",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_mail_security_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_mail_security",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n업무 메일 첨부파일을 스캔하고 외부 발송 정책을 적용해야 하는 상황",
+      "choices": [
+        "보안 인식 제고",
+        "사회공학",
+        "피싱",
+        "이메일 보안"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "이메일 보안은(는) 악성 첨부와 피싱, 오발송을 줄이기 위해 메일 경로와 내용을 통제하는 활동입니다.",
+        "distinction": "웹 보안과 달리 메일 게이트웨이와 사용자 훈련이 함께 중요하다",
+        "trap": "피싱 예방을 전부 사용자 책임으로만 돌리면 기술 통제를 놓치게 된다 메일 경로와 첨부 통제는 이메일 보안이다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "mail_security",
+        "public-service",
+        "intermediate"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_security_awareness_q1",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_security_awareness",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동",
+      "choices": [
+        "보안 인식 제고",
+        "사회공학",
+        "피싱",
+        "생체인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "보안 인식 제고은(는) 사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동입니다.",
+        "distinction": "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "trap": "한 번 공지했다고 교육이 끝났다고 보면 지속성이 부족하다 사람 행동 변화 목적은 보안 인식 제고다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "security_awareness",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_security_awareness_q2",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_1",
+      "repeat_group": "module_19_public_service_core_security_awareness",
+      "variation": 2,
+      "prompt": "다음 중 보안 인식 제고에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "기술 취약점보다 사람의 심리와 신뢰를 악용해 정보를 얻는 공격 기법",
+        "사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동",
+        "정상 기관이나 서비스를 사칭해 사용자 정보 입력을 유도하는 공격",
+        "지문·홍채·얼굴처럼 신체나 행동 특성을 이용한 인증 방식"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "보안 인식 제고은(는) 사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동입니다.",
+        "distinction": "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "trap": "한 번 공지했다고 교육이 끝났다고 보면 지속성이 부족하다 사람 행동 변화 목적은 보안 인식 제고다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "security_awareness",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_security_awareness_q3",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_security_awareness",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+      "choices": [
+        "사회공학",
+        "피싱",
+        "보안 인식 제고",
+        "생체인증"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "보안 인식 제고은(는) 사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동입니다.",
+        "distinction": "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "trap": "한 번 공지했다고 교육이 끝났다고 보면 지속성이 부족하다 사람 행동 변화 목적은 보안 인식 제고다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "security_awareness",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_security_awareness_q4",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_2",
+      "repeat_group": "module_19_public_service_core_security_awareness",
+      "variation": 4,
+      "prompt": "다음 중 보안 인식 제고과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "피싱은 사회공학의 한 형태로 볼 수 있지만 사회공학이 더 넓은 개념이다",
+        "사회공학 일반보다 전자적 사칭 유도 맥락이 강하다",
+        "소지 기반 OTP와 달리 사람 자체의 특성에 의존한다",
+        "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "보안 인식 제고은(는) 사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동입니다.",
+        "distinction": "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "trap": "한 번 공지했다고 교육이 끝났다고 보면 지속성이 부족하다 사람 행동 변화 목적은 보안 인식 제고다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "security_awareness",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_19_public_service_core_security_awareness_q5",
+      "module_id": "module_19_public_service_core",
+      "stage_id": "stage_3",
+      "repeat_group": "module_19_public_service_core_security_awareness",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n정기 훈련으로 피싱 메일 식별과 신고 절차를 익히게 하는 상황",
+      "choices": [
+        "보안 인식 제고",
+        "사회공학",
+        "피싱",
+        "생체인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "보안 인식 제고은(는) 사용자가 정책과 위협을 이해하고 안전한 행동을 하도록 교육하는 활동입니다.",
+        "distinction": "기술 통제의 빈틈을 메우는 관리적 통제라는 점이 중요하다",
+        "trap": "한 번 공지했다고 교육이 끝났다고 보면 지속성이 부족하다 사람 행동 변화 목적은 보안 인식 제고다",
+        "next_variation": "공무원 정보보호론 핵심암기형 종합 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "공무원 정보보호론",
+        "정보보안기사",
+        "CPPG"
+      ],
+      "tags": [
+        "public_service_core",
+        "security_awareness",
+        "public-service",
+        "foundation"
+      ],
+      "source_basis": [
+        "공무원 정보보호론 공개 문제 축",
+        "정보보안기사 출제기준",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    }
+  ]
+}

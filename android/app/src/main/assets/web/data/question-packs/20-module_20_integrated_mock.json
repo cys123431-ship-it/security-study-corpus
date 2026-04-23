@@ -1,0 +1,2007 @@
+{
+  "module_id": "module_20_integrated_mock",
+  "title": "기사 이상 난도 통합 실전 모의",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_20_integrated_mock_zero_trust_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_zero_trust",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델",
+      "choices": [
+        "제로 트러스트",
+        "SASE",
+        "공급망 보안",
+        "연합 인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "제로 트러스트은(는) 네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델입니다.",
+        "distinction": "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "trap": "VPN만 쓰면 제로 트러스트가 완성된다고 보면 개념이 크게 축소된다 항상 검증하고 최소 권한을 주는 모델은 제로 트러스트다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "zero_trust",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_zero_trust_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_zero_trust",
+      "variation": 2,
+      "prompt": "다음 중 제로 트러스트에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처",
+        "네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델",
+        "개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동",
+        "서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "제로 트러스트은(는) 네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델입니다.",
+        "distinction": "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "trap": "VPN만 쓰면 제로 트러스트가 완성된다고 보면 개념이 크게 축소된다 항상 검증하고 최소 권한을 주는 모델은 제로 트러스트다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "zero_trust",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_zero_trust_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_zero_trust",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+      "choices": [
+        "SASE",
+        "공급망 보안",
+        "제로 트러스트",
+        "연합 인증"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "제로 트러스트은(는) 네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델입니다.",
+        "distinction": "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "trap": "VPN만 쓰면 제로 트러스트가 완성된다고 보면 개념이 크게 축소된다 항상 검증하고 최소 권한을 주는 모델은 제로 트러스트다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "zero_trust",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_zero_trust_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_zero_trust",
+      "variation": 4,
+      "prompt": "다음 중 제로 트러스트과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "제로 트러스트은(는) 네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델입니다.",
+        "distinction": "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "trap": "VPN만 쓰면 제로 트러스트가 완성된다고 보면 개념이 크게 축소된다 항상 검증하고 최소 권한을 주는 모델은 제로 트러스트다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "zero_trust",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_zero_trust_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_zero_trust",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n사내망 접속자도 매 요청마다 신원과 기기 상태를 확인해야 하는 상황",
+      "choices": [
+        "제로 트러스트",
+        "SASE",
+        "공급망 보안",
+        "연합 인증"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "제로 트러스트은(는) 네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델입니다.",
+        "distinction": "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "trap": "VPN만 쓰면 제로 트러스트가 완성된다고 보면 개념이 크게 축소된다 항상 검증하고 최소 권한을 주는 모델은 제로 트러스트다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "zero_trust",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sase_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_sase",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처",
+      "choices": [
+        "공급망 보안",
+        "SASE",
+        "연합 인증",
+        "컨테이너 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SASE은(는) 네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처입니다.",
+        "distinction": "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "trap": "단순 VPN 업그레이드 정도로만 보면 개념 폭이 좁아진다 네트워크 + 보안 서비스 통합은 SASE다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sase",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sase_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_sase",
+      "variation": 2,
+      "prompt": "다음 중 SASE에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동",
+        "서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조",
+        "네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처",
+        "이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SASE은(는) 네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처입니다.",
+        "distinction": "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "trap": "단순 VPN 업그레이드 정도로만 보면 개념 폭이 좁아진다 네트워크 + 보안 서비스 통합은 SASE다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sase",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sase_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_sase",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+      "choices": [
+        "공급망 보안",
+        "연합 인증",
+        "컨테이너 보안",
+        "SASE"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SASE은(는) 네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처입니다.",
+        "distinction": "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "trap": "단순 VPN 업그레이드 정도로만 보면 개념 폭이 좁아진다 네트워크 + 보안 서비스 통합은 SASE다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sase",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sase_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_sase",
+      "variation": 4,
+      "prompt": "다음 중 SASE과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SASE은(는) 네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처입니다.",
+        "distinction": "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "trap": "단순 VPN 업그레이드 정도로만 보면 개념 폭이 좁아진다 네트워크 + 보안 서비스 통합은 SASE다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sase",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sase_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_sase",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n재택근무와 클라우드 서비스 이용이 많은 조직에서 접속과 보안을 통합해야 하는 상황",
+      "choices": [
+        "공급망 보안",
+        "SASE",
+        "연합 인증",
+        "컨테이너 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SASE은(는) 네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처입니다.",
+        "distinction": "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "trap": "단순 VPN 업그레이드 정도로만 보면 개념 폭이 좁아진다 네트워크 + 보안 서비스 통합은 SASE다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sase",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_supply_chain_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_supply_chain",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동",
+      "choices": [
+        "연합 인증",
+        "컨테이너 보안",
+        "공급망 보안",
+        "SBOM"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "공급망 보안은(는) 개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동입니다.",
+        "distinction": "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "trap": "오픈소스 사용 자체가 곧 위험이라고 단순화하면 대응 방향이 흐려진다 외부 구성요소와 빌드 경로 위험은 공급망 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "supply_chain",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_supply_chain_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_supply_chain",
+      "variation": 2,
+      "prompt": "다음 중 공급망 보안에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조",
+        "이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동",
+        "소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물",
+        "개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "공급망 보안은(는) 개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동입니다.",
+        "distinction": "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "trap": "오픈소스 사용 자체가 곧 위험이라고 단순화하면 대응 방향이 흐려진다 외부 구성요소와 빌드 경로 위험은 공급망 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "supply_chain",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_supply_chain_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_supply_chain",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+      "choices": [
+        "공급망 보안",
+        "연합 인증",
+        "컨테이너 보안",
+        "SBOM"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "공급망 보안은(는) 개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동입니다.",
+        "distinction": "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "trap": "오픈소스 사용 자체가 곧 위험이라고 단순화하면 대응 방향이 흐려진다 외부 구성요소와 빌드 경로 위험은 공급망 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "supply_chain",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_supply_chain_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_supply_chain",
+      "variation": 4,
+      "prompt": "다음 중 공급망 보안과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "공급망 보안은(는) 개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동입니다.",
+        "distinction": "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "trap": "오픈소스 사용 자체가 곧 위험이라고 단순화하면 대응 방향이 흐려진다 외부 구성요소와 빌드 경로 위험은 공급망 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "supply_chain",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_supply_chain_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_supply_chain",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n패키지 저장소 오염으로 악성 코드가 배포 체인에 섞이는 상황",
+      "choices": [
+        "연합 인증",
+        "컨테이너 보안",
+        "공급망 보안",
+        "SBOM"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "공급망 보안은(는) 개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동입니다.",
+        "distinction": "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다",
+        "trap": "오픈소스 사용 자체가 곧 위험이라고 단순화하면 대응 방향이 흐려진다 외부 구성요소와 빌드 경로 위험은 공급망 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "supply_chain",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_federated_identity_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_federated_identity",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조",
+      "choices": [
+        "컨테이너 보안",
+        "SBOM",
+        "위협 인텔리전스",
+        "연합 인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "연합 인증은(는) 서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조입니다.",
+        "distinction": "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "trap": "같은 도메인 내부 세션 공유만 보고 연합 인증이라고 답하면 범위가 좁다 조직 간 신원 연계는 연합 인증이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "federated_identity",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_federated_identity_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_federated_identity",
+      "variation": 2,
+      "prompt": "다음 중 연합 인증에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조",
+        "이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동",
+        "소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물",
+        "공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "연합 인증은(는) 서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조입니다.",
+        "distinction": "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "trap": "같은 도메인 내부 세션 공유만 보고 연합 인증이라고 답하면 범위가 좁다 조직 간 신원 연계는 연합 인증이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "federated_identity",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_federated_identity_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_federated_identity",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+      "choices": [
+        "컨테이너 보안",
+        "연합 인증",
+        "SBOM",
+        "위협 인텔리전스"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "연합 인증은(는) 서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조입니다.",
+        "distinction": "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "trap": "같은 도메인 내부 세션 공유만 보고 연합 인증이라고 답하면 범위가 좁다 조직 간 신원 연계는 연합 인증이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "federated_identity",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_federated_identity_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_federated_identity",
+      "variation": 4,
+      "prompt": "다음 중 연합 인증과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "연합 인증은(는) 서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조입니다.",
+        "distinction": "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "trap": "같은 도메인 내부 세션 공유만 보고 연합 인증이라고 답하면 범위가 좁다 조직 간 신원 연계는 연합 인증이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "federated_identity",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_federated_identity_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_federated_identity",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n외부 파트너 서비스가 회사 계정으로 로그인되게 해야 하는 상황",
+      "choices": [
+        "컨테이너 보안",
+        "SBOM",
+        "위협 인텔리전스",
+        "연합 인증"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "연합 인증은(는) 서로 다른 서비스나 조직 간에 신원 정보를 연계해 인증하는 구조입니다.",
+        "distinction": "단일 조직 내부 SSO보다 조직 경계를 넘는 신뢰 연계가 핵심이다",
+        "trap": "같은 도메인 내부 세션 공유만 보고 연합 인증이라고 답하면 범위가 좁다 조직 간 신원 연계는 연합 인증이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "federated_identity",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_container_security_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_container_security",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동",
+      "choices": [
+        "컨테이너 보안",
+        "SBOM",
+        "위협 인텔리전스",
+        "퍼플팀"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "컨테이너 보안은(는) 이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동입니다.",
+        "distinction": "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "trap": "호스트 보안만 챙기면 충분하다고 보면 컨테이너 특화 위험을 놓친다 이미지부터 런타임까지 보면 컨테이너 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "container_security",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_container_security_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_container_security",
+      "variation": 2,
+      "prompt": "다음 중 컨테이너 보안에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물",
+        "이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동",
+        "공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동",
+        "공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "컨테이너 보안은(는) 이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동입니다.",
+        "distinction": "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "trap": "호스트 보안만 챙기면 충분하다고 보면 컨테이너 특화 위험을 놓친다 이미지부터 런타임까지 보면 컨테이너 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "container_security",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_container_security_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_container_security",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+      "choices": [
+        "SBOM",
+        "위협 인텔리전스",
+        "컨테이너 보안",
+        "퍼플팀"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "컨테이너 보안은(는) 이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동입니다.",
+        "distinction": "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "trap": "호스트 보안만 챙기면 충분하다고 보면 컨테이너 특화 위험을 놓친다 이미지부터 런타임까지 보면 컨테이너 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "container_security",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_container_security_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_container_security",
+      "variation": 4,
+      "prompt": "다음 중 컨테이너 보안과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "컨테이너 보안은(는) 이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동입니다.",
+        "distinction": "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "trap": "호스트 보안만 챙기면 충분하다고 보면 컨테이너 특화 위험을 놓친다 이미지부터 런타임까지 보면 컨테이너 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "container_security",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_container_security_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_container_security",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n배포 이미지의 취약 라이브러리와 과도한 권한을 함께 점검해야 하는 상황",
+      "choices": [
+        "컨테이너 보안",
+        "SBOM",
+        "위협 인텔리전스",
+        "퍼플팀"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "컨테이너 보안은(는) 이미지, 레지스트리, 런타임, 오케스트레이션까지 포함해 컨테이너 환경을 보호하는 활동입니다.",
+        "distinction": "일반 시스템 강화보다 이미지 무결성과 런타임 정책이 더 중요하게 등장한다",
+        "trap": "호스트 보안만 챙기면 충분하다고 보면 컨테이너 특화 위험을 놓친다 이미지부터 런타임까지 보면 컨테이너 보안이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "container_security",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sbom_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_sbom",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물",
+      "choices": [
+        "위협 인텔리전스",
+        "SBOM",
+        "퍼플팀",
+        "데이터 손실 방지"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SBOM은(는) 소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물입니다.",
+        "distinction": "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "trap": "취약점 스캔 결과만 있고 구성요소 목록이 없으면 대응 속도가 떨어질 수 있다 구성요소 목록 관리가 SBOM이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sbom",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sbom_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_sbom",
+      "variation": 2,
+      "prompt": "다음 중 SBOM에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동",
+        "공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동",
+        "소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물",
+        "민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SBOM은(는) 소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물입니다.",
+        "distinction": "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "trap": "취약점 스캔 결과만 있고 구성요소 목록이 없으면 대응 속도가 떨어질 수 있다 구성요소 목록 관리가 SBOM이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sbom",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sbom_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_sbom",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+      "choices": [
+        "위협 인텔리전스",
+        "퍼플팀",
+        "데이터 손실 방지",
+        "SBOM"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SBOM은(는) 소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물입니다.",
+        "distinction": "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "trap": "취약점 스캔 결과만 있고 구성요소 목록이 없으면 대응 속도가 떨어질 수 있다 구성요소 목록 관리가 SBOM이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sbom",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sbom_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_sbom",
+      "variation": 4,
+      "prompt": "다음 중 SBOM과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SBOM은(는) 소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물입니다.",
+        "distinction": "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "trap": "취약점 스캔 결과만 있고 구성요소 목록이 없으면 대응 속도가 떨어질 수 있다 구성요소 목록 관리가 SBOM이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sbom",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_sbom_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_sbom",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n배포된 제품 안에 어떤 오픈소스 라이브러리가 포함됐는지 추적해야 하는 상황",
+      "choices": [
+        "위협 인텔리전스",
+        "SBOM",
+        "퍼플팀",
+        "데이터 손실 방지"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SBOM은(는) 소프트웨어를 구성하는 부품 목록을 구조화해 관리하는 산출물입니다.",
+        "distinction": "취약점 대응 시 어떤 버전의 구성요소가 들어 있는지 빠르게 파악하는 데 유용하다",
+        "trap": "취약점 스캔 결과만 있고 구성요소 목록이 없으면 대응 속도가 떨어질 수 있다 구성요소 목록 관리가 SBOM이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "sbom",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_threat_intel_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_threat_intel",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동",
+      "choices": [
+        "퍼플팀",
+        "데이터 손실 방지",
+        "위협 인텔리전스",
+        "프라이버시 중심 설계"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위협 인텔리전스은(는) 공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동입니다.",
+        "distinction": "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "trap": "단순 악성 해시 목록만 있으면 인텔리전스 전체라고 보기 어렵다 맥락 있는 위협 지식은 위협 인텔리전스다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "threat_intel",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_threat_intel_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_threat_intel",
+      "variation": 2,
+      "prompt": "다음 중 위협 인텔리전스에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동",
+        "민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제",
+        "서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근",
+        "공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위협 인텔리전스은(는) 공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동입니다.",
+        "distinction": "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "trap": "단순 악성 해시 목록만 있으면 인텔리전스 전체라고 보기 어렵다 맥락 있는 위협 지식은 위협 인텔리전스다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "threat_intel",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_threat_intel_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_threat_intel",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nIOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+      "choices": [
+        "위협 인텔리전스",
+        "퍼플팀",
+        "데이터 손실 방지",
+        "프라이버시 중심 설계"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위협 인텔리전스은(는) 공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동입니다.",
+        "distinction": "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "trap": "단순 악성 해시 목록만 있으면 인텔리전스 전체라고 보기 어렵다 맥락 있는 위협 지식은 위협 인텔리전스다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "threat_intel",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_threat_intel_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_threat_intel",
+      "variation": 4,
+      "prompt": "다음 중 위협 인텔리전스과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "운영 후 보완보다 설계 초기 반영이 핵심이다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위협 인텔리전스은(는) 공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동입니다.",
+        "distinction": "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "trap": "단순 악성 해시 목록만 있으면 인텔리전스 전체라고 보기 어렵다 맥락 있는 위협 지식은 위협 인텔리전스다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "threat_intel",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_threat_intel_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_threat_intel",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n새 공격 그룹의 인프라와 TTP 정보를 방어 정책에 반영해야 하는 상황",
+      "choices": [
+        "퍼플팀",
+        "데이터 손실 방지",
+        "위협 인텔리전스",
+        "프라이버시 중심 설계"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위협 인텔리전스은(는) 공격자, 인프라, 캠페인, 기법에 대한 지식을 수집·분석해 방어에 활용하는 활동입니다.",
+        "distinction": "IOC보다 더 넓게 맥락과 적대자 정보를 다룬다",
+        "trap": "단순 악성 해시 목록만 있으면 인텔리전스 전체라고 보기 어렵다 맥락 있는 위협 지식은 위협 인텔리전스다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "threat_intel",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_purple_team_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_purple_team",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동",
+      "choices": [
+        "데이터 손실 방지",
+        "프라이버시 중심 설계",
+        "제로 트러스트",
+        "퍼플팀"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "퍼플팀은(는) 공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동입니다.",
+        "distinction": "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "trap": "레드팀 훈련과 퍼플팀을 동일한 것으로 보면 목적 차이를 놓친다 협업형 공격·방어 개선은 퍼플팀이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "purple_team",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_purple_team_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_purple_team",
+      "variation": 2,
+      "prompt": "다음 중 퍼플팀에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동",
+        "민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제",
+        "서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근",
+        "네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "퍼플팀은(는) 공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동입니다.",
+        "distinction": "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "trap": "레드팀 훈련과 퍼플팀을 동일한 것으로 보면 목적 차이를 놓친다 협업형 공격·방어 개선은 퍼플팀이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "purple_team",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_purple_team_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_purple_team",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+      "choices": [
+        "데이터 손실 방지",
+        "퍼플팀",
+        "프라이버시 중심 설계",
+        "제로 트러스트"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "퍼플팀은(는) 공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동입니다.",
+        "distinction": "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "trap": "레드팀 훈련과 퍼플팀을 동일한 것으로 보면 목적 차이를 놓친다 협업형 공격·방어 개선은 퍼플팀이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "purple_team",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_purple_team_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_purple_team",
+      "variation": 4,
+      "prompt": "다음 중 퍼플팀과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "퍼플팀은(는) 공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동입니다.",
+        "distinction": "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "trap": "레드팀 훈련과 퍼플팀을 동일한 것으로 보면 목적 차이를 놓친다 협업형 공격·방어 개선은 퍼플팀이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "purple_team",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_purple_team_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_purple_team",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n탐지 룰을 같이 조정하며 공격 시나리오를 검증하는 상황",
+      "choices": [
+        "데이터 손실 방지",
+        "프라이버시 중심 설계",
+        "제로 트러스트",
+        "퍼플팀"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "퍼플팀은(는) 공격 시뮬레이션과 방어 조직이 협력해 탐지·대응 능력을 개선하는 활동입니다.",
+        "distinction": "레드팀과 블루팀의 대결보다 학습과 개선 협업이 강조된다",
+        "trap": "레드팀 훈련과 퍼플팀을 동일한 것으로 보면 목적 차이를 놓친다 협업형 공격·방어 개선은 퍼플팀이다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "purple_team",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_dlp_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_dlp",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제",
+      "choices": [
+        "데이터 손실 방지",
+        "프라이버시 중심 설계",
+        "제로 트러스트",
+        "SASE"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "데이터 손실 방지은(는) 민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제입니다.",
+        "distinction": "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "trap": "단순 접근 제한만으로 반출까지 다 막는다고 생각하면 부족하다 정보 반출 통제는 데이터 손실 방지다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "dlp",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_dlp_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_dlp",
+      "variation": 2,
+      "prompt": "다음 중 데이터 손실 방지에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근",
+        "민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제",
+        "네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델",
+        "네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "데이터 손실 방지은(는) 민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제입니다.",
+        "distinction": "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "trap": "단순 접근 제한만으로 반출까지 다 막는다고 생각하면 부족하다 정보 반출 통제는 데이터 손실 방지다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "dlp",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_dlp_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_dlp",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+      "choices": [
+        "프라이버시 중심 설계",
+        "제로 트러스트",
+        "데이터 손실 방지",
+        "SASE"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "데이터 손실 방지은(는) 민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제입니다.",
+        "distinction": "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "trap": "단순 접근 제한만으로 반출까지 다 막는다고 생각하면 부족하다 정보 반출 통제는 데이터 손실 방지다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "dlp",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_dlp_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_dlp",
+      "variation": 4,
+      "prompt": "다음 중 데이터 손실 방지과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "데이터 손실 방지은(는) 민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제입니다.",
+        "distinction": "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "trap": "단순 접근 제한만으로 반출까지 다 막는다고 생각하면 부족하다 정보 반출 통제는 데이터 손실 방지다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "dlp",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_dlp_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_dlp",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n소스코드와 개인정보 파일이 외부 저장소로 업로드되는 것을 막아야 하는 상황",
+      "choices": [
+        "데이터 손실 방지",
+        "프라이버시 중심 설계",
+        "제로 트러스트",
+        "SASE"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "데이터 손실 방지은(는) 민감 정보가 의도되지 않은 경로로 반출되지 않도록 탐지·차단하는 통제입니다.",
+        "distinction": "웹 취약점 방어보다 정보 반출 행위를 직접 겨냥한다",
+        "trap": "단순 접근 제한만으로 반출까지 다 막는다고 생각하면 부족하다 정보 반출 통제는 데이터 손실 방지다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "dlp",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_privacy_by_design_q1",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_privacy_by_design",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근",
+      "choices": [
+        "제로 트러스트",
+        "프라이버시 중심 설계",
+        "SASE",
+        "공급망 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "프라이버시 중심 설계은(는) 서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근입니다.",
+        "distinction": "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "trap": "출시 후 동의 문구만 추가하면 충분하다고 보면 설계 원칙이 빠진다 처음부터 보호 원칙을 넣으면 프라이버시 중심 설계다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "privacy_by_design",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_privacy_by_design_q2",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_1",
+      "repeat_group": "module_20_integrated_mock_privacy_by_design",
+      "variation": 2,
+      "prompt": "다음 중 프라이버시 중심 설계에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "네트워크 위치와 무관하게 모든 접근을 지속 검증하는 보안 모델",
+        "네트워크 연결성과 보안 기능을 클라우드 기반으로 통합 제공하는 아키텍처",
+        "서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근",
+        "개발·배포에 포함된 외부 구성요소와 파이프라인 전체의 신뢰를 관리하는 활동"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "프라이버시 중심 설계은(는) 서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근입니다.",
+        "distinction": "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "trap": "출시 후 동의 문구만 추가하면 충분하다고 보면 설계 원칙이 빠진다 처음부터 보호 원칙을 넣으면 프라이버시 중심 설계다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "privacy_by_design",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_privacy_by_design_q3",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_privacy_by_design",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n운영 후 보완보다 설계 초기 반영이 핵심이다",
+      "choices": [
+        "제로 트러스트",
+        "SASE",
+        "공급망 보안",
+        "프라이버시 중심 설계"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "프라이버시 중심 설계은(는) 서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근입니다.",
+        "distinction": "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "trap": "출시 후 동의 문구만 추가하면 충분하다고 보면 설계 원칙이 빠진다 처음부터 보호 원칙을 넣으면 프라이버시 중심 설계다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "privacy_by_design",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_privacy_by_design_q4",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_2",
+      "repeat_group": "module_20_integrated_mock_privacy_by_design",
+      "variation": 4,
+      "prompt": "다음 중 프라이버시 중심 설계과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "내부망 기본 신뢰를 전제로 한 경계형 보안과 대비된다",
+        "단일 보안 장비보다 분산 사용자와 서비스 연결을 함께 고려한다",
+        "애플리케이션 자체 취약점보다 빌드 재료와 배포 경로 위험까지 본다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "프라이버시 중심 설계은(는) 서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근입니다.",
+        "distinction": "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "trap": "출시 후 동의 문구만 추가하면 충분하다고 보면 설계 원칙이 빠진다 처음부터 보호 원칙을 넣으면 프라이버시 중심 설계다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "privacy_by_design",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_20_integrated_mock_privacy_by_design_q5",
+      "module_id": "module_20_integrated_mock",
+      "stage_id": "stage_3",
+      "repeat_group": "module_20_integrated_mock_privacy_by_design",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n신규 플랫폼 설계 단계에서 기본 설정을 최소 수집 기준으로 두는 상황",
+      "choices": [
+        "제로 트러스트",
+        "프라이버시 중심 설계",
+        "SASE",
+        "공급망 보안"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "프라이버시 중심 설계은(는) 서비스 설계 초기부터 개인정보 최소화와 보호 원칙을 내재화하는 접근입니다.",
+        "distinction": "운영 후 보완보다 설계 초기 반영이 핵심이다",
+        "trap": "출시 후 동의 문구만 추가하면 충분하다고 보면 설계 원칙이 빠진다 처음부터 보호 원칙을 넣으면 프라이버시 중심 설계다",
+        "next_variation": "기사 이상 난도 통합 실전 모의 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "ISRM",
+        "CPPG",
+        "실무 보안"
+      ],
+      "tags": [
+        "advanced_integrated",
+        "privacy_by_design",
+        "advanced",
+        "integration"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "공개 실무 보안 개념을 토대로 한 자체 생성"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2007 @@
+{
+  "module_id": "module_15_risk_management",
+  "title": "위험관리·자산/위협/취약점·통제",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_15_risk_management_asset_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_asset",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비",
+      "choices": [
+        "위협",
+        "취약점",
+        "위험",
+        "자산"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "자산은(는) 조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비입니다.",
+        "distinction": "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "trap": "단순 장비 목록만 자산이라고 생각하면 정보와 인력 자산을 빠뜨린다 가치가 있어 지켜야 하는 대상이 자산이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_asset_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_asset",
+      "variation": 2,
+      "prompt": "다음 중 자산에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비",
+        "자산에 피해를 줄 수 있는 잠재적 원인이나 행위",
+        "위협이 악용할 수 있는 자산의 약점이나 결함",
+        "위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "자산은(는) 조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비입니다.",
+        "distinction": "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "trap": "단순 장비 목록만 자산이라고 생각하면 정보와 인력 자산을 빠뜨린다 가치가 있어 지켜야 하는 대상이 자산이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_asset_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_asset",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+      "choices": [
+        "위협",
+        "자산",
+        "취약점",
+        "위험"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "자산은(는) 조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비입니다.",
+        "distinction": "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "trap": "단순 장비 목록만 자산이라고 생각하면 정보와 인력 자산을 빠뜨린다 가치가 있어 지켜야 하는 대상이 자산이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_asset_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_asset",
+      "variation": 4,
+      "prompt": "다음 중 자산과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "위협·취약점·자산이 결합될 때 위험으로 구체화된다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "자산은(는) 조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비입니다.",
+        "distinction": "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "trap": "단순 장비 목록만 자산이라고 생각하면 정보와 인력 자산을 빠뜨린다 가치가 있어 지켜야 하는 대상이 자산이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_asset_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_asset",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n고객 DB와 인증 서버를 보호 대상으로 식별하는 상황",
+      "choices": [
+        "위협",
+        "취약점",
+        "위험",
+        "자산"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "자산은(는) 조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비입니다.",
+        "distinction": "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "trap": "단순 장비 목록만 자산이라고 생각하면 정보와 인력 자산을 빠뜨린다 가치가 있어 지켜야 하는 대상이 자산이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "asset",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_threat_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_threat",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n자산에 피해를 줄 수 있는 잠재적 원인이나 행위",
+      "choices": [
+        "위협",
+        "취약점",
+        "위험",
+        "가능성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위협은(는) 자산에 피해를 줄 수 있는 잠재적 원인이나 행위입니다.",
+        "distinction": "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "trap": "시스템 설정 미흡을 위협으로 답하면 취약점과 섞인다 피해를 일으킬 수 있는 원인은 위협이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "threat",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_threat_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_threat",
+      "variation": 2,
+      "prompt": "다음 중 위협에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "위협이 악용할 수 있는 자산의 약점이나 결함",
+        "자산에 피해를 줄 수 있는 잠재적 원인이나 행위",
+        "위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합",
+        "위험 사건이 실제로 발생할 확률이나 빈도"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위협은(는) 자산에 피해를 줄 수 있는 잠재적 원인이나 행위입니다.",
+        "distinction": "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "trap": "시스템 설정 미흡을 위협으로 답하면 취약점과 섞인다 피해를 일으킬 수 있는 원인은 위협이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "threat",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_threat_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_threat",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+      "choices": [
+        "취약점",
+        "위험",
+        "위협",
+        "가능성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위협은(는) 자산에 피해를 줄 수 있는 잠재적 원인이나 행위입니다.",
+        "distinction": "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "trap": "시스템 설정 미흡을 위협으로 답하면 취약점과 섞인다 피해를 일으킬 수 있는 원인은 위협이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "threat",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_threat_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_threat",
+      "variation": 4,
+      "prompt": "다음 중 위협과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위협은(는) 자산에 피해를 줄 수 있는 잠재적 원인이나 행위입니다.",
+        "distinction": "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "trap": "시스템 설정 미흡을 위협으로 답하면 취약점과 섞인다 피해를 일으킬 수 있는 원인은 위협이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "threat",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_threat_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_threat",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n랜섬웨어 공격자와 내부 오남용 가능성을 고려하는 상황",
+      "choices": [
+        "위협",
+        "취약점",
+        "위험",
+        "가능성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위협은(는) 자산에 피해를 줄 수 있는 잠재적 원인이나 행위입니다.",
+        "distinction": "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "trap": "시스템 설정 미흡을 위협으로 답하면 취약점과 섞인다 피해를 일으킬 수 있는 원인은 위협이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "threat",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_vulnerability_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_vulnerability",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n위협이 악용할 수 있는 자산의 약점이나 결함",
+      "choices": [
+        "위험",
+        "취약점",
+        "가능성",
+        "영향도"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "취약점은(는) 위협이 악용할 수 있는 자산의 약점이나 결함입니다.",
+        "distinction": "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "trap": "공격자 존재 자체를 취약점으로 답하면 개념이 뒤바뀐다 악용될 수 있는 약점은 취약점이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "vulnerability",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_vulnerability_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_vulnerability",
+      "variation": 2,
+      "prompt": "다음 중 취약점에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합",
+        "위험 사건이 실제로 발생할 확률이나 빈도",
+        "위협이 악용할 수 있는 자산의 약점이나 결함",
+        "위험 사건이 발생했을 때 조직에 미치는 피해 크기"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "취약점은(는) 위협이 악용할 수 있는 자산의 약점이나 결함입니다.",
+        "distinction": "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "trap": "공격자 존재 자체를 취약점으로 답하면 개념이 뒤바뀐다 악용될 수 있는 약점은 취약점이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "vulnerability",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_vulnerability_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_vulnerability",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+      "choices": [
+        "위험",
+        "가능성",
+        "영향도",
+        "취약점"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "취약점은(는) 위협이 악용할 수 있는 자산의 약점이나 결함입니다.",
+        "distinction": "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "trap": "공격자 존재 자체를 취약점으로 답하면 개념이 뒤바뀐다 악용될 수 있는 약점은 취약점이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "vulnerability",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_vulnerability_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_vulnerability",
+      "variation": 4,
+      "prompt": "다음 중 취약점과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "취약점은(는) 위협이 악용할 수 있는 자산의 약점이나 결함입니다.",
+        "distinction": "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "trap": "공격자 존재 자체를 취약점으로 답하면 개념이 뒤바뀐다 악용될 수 있는 약점은 취약점이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "vulnerability",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_vulnerability_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_vulnerability",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n기본 비밀번호가 변경되지 않은 서버가 있는 상황",
+      "choices": [
+        "위험",
+        "취약점",
+        "가능성",
+        "영향도"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "취약점은(는) 위협이 악용할 수 있는 자산의 약점이나 결함입니다.",
+        "distinction": "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "trap": "공격자 존재 자체를 취약점으로 답하면 개념이 뒤바뀐다 악용될 수 있는 약점은 취약점이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "vulnerability",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합",
+      "choices": [
+        "가능성",
+        "영향도",
+        "위험",
+        "위험 수용"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험은(는) 위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합입니다.",
+        "distinction": "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "trap": "취약점 하나만 보고 위험 평가가 끝났다고 보면 영향도 계산이 빠진다 가능성과 영향이 결합되면 위험이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk",
+      "variation": 2,
+      "prompt": "다음 중 위험에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "위험 사건이 실제로 발생할 확률이나 빈도",
+        "위험 사건이 발생했을 때 조직에 미치는 피해 크기",
+        "추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택",
+        "위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험은(는) 위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합입니다.",
+        "distinction": "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "trap": "취약점 하나만 보고 위험 평가가 끝났다고 보면 영향도 계산이 빠진다 가능성과 영향이 결합되면 위험이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+      "choices": [
+        "위험",
+        "가능성",
+        "영향도",
+        "위험 수용"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험은(는) 위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합입니다.",
+        "distinction": "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "trap": "취약점 하나만 보고 위험 평가가 끝났다고 보면 영향도 계산이 빠진다 가능성과 영향이 결합되면 위험이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk",
+      "variation": 4,
+      "prompt": "다음 중 위험과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험은(는) 위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합입니다.",
+        "distinction": "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "trap": "취약점 하나만 보고 위험 평가가 끝났다고 보면 영향도 계산이 빠진다 가능성과 영향이 결합되면 위험이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_risk",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n중요 서버에 패치 누락 취약점이 있어 공격 시 서비스 중단이 우려되는 상황",
+      "choices": [
+        "가능성",
+        "영향도",
+        "위험",
+        "위험 수용"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험은(는) 위협이 취약점을 악용해 자산에 손실을 줄 가능성과 영향의 결합입니다.",
+        "distinction": "위협·취약점·자산이 결합될 때 위험으로 구체화된다",
+        "trap": "취약점 하나만 보고 위험 평가가 끝났다고 보면 영향도 계산이 빠진다 가능성과 영향이 결합되면 위험이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_likelihood_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_likelihood",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n위험 사건이 실제로 발생할 확률이나 빈도",
+      "choices": [
+        "영향도",
+        "위험 수용",
+        "위험 전가",
+        "가능성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "가능성은(는) 위험 사건이 실제로 발생할 확률이나 빈도입니다.",
+        "distinction": "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "trap": "피해 규모를 가능성으로 답하면 위험 계산 축이 어긋난다 발생 확률·빈도는 가능성이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "likelihood",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_likelihood_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_likelihood",
+      "variation": 2,
+      "prompt": "다음 중 가능성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "위험 사건이 실제로 발생할 확률이나 빈도",
+        "위험 사건이 발생했을 때 조직에 미치는 피해 크기",
+        "추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택",
+        "보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "가능성은(는) 위험 사건이 실제로 발생할 확률이나 빈도입니다.",
+        "distinction": "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "trap": "피해 규모를 가능성으로 답하면 위험 계산 축이 어긋난다 발생 확률·빈도는 가능성이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "likelihood",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_likelihood_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_likelihood",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+      "choices": [
+        "영향도",
+        "가능성",
+        "위험 수용",
+        "위험 전가"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "가능성은(는) 위험 사건이 실제로 발생할 확률이나 빈도입니다.",
+        "distinction": "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "trap": "피해 규모를 가능성으로 답하면 위험 계산 축이 어긋난다 발생 확률·빈도는 가능성이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "likelihood",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_likelihood_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_likelihood",
+      "variation": 4,
+      "prompt": "다음 중 가능성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "가능성은(는) 위험 사건이 실제로 발생할 확률이나 빈도입니다.",
+        "distinction": "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "trap": "피해 규모를 가능성으로 답하면 위험 계산 축이 어긋난다 발생 확률·빈도는 가능성이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "likelihood",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_likelihood_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_likelihood",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n외부 노출 서비스에서 공격 시도가 자주 일어날 것으로 보는 상황",
+      "choices": [
+        "영향도",
+        "위험 수용",
+        "위험 전가",
+        "가능성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "가능성은(는) 위험 사건이 실제로 발생할 확률이나 빈도입니다.",
+        "distinction": "영향도와 곱하거나 함께 고려해 위험 수준을 산정한다",
+        "trap": "피해 규모를 가능성으로 답하면 위험 계산 축이 어긋난다 발생 확률·빈도는 가능성이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "likelihood",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_impact_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_impact",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n위험 사건이 발생했을 때 조직에 미치는 피해 크기",
+      "choices": [
+        "영향도",
+        "위험 수용",
+        "위험 전가",
+        "위험 회피"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "영향도은(는) 위험 사건이 발생했을 때 조직에 미치는 피해 크기입니다.",
+        "distinction": "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "trap": "발생 가능성과 영향도를 같은 축으로 답하면 우선순위 판단이 흐려진다 피해 크기는 영향도로 정리한다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "impact",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_impact_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_impact",
+      "variation": 2,
+      "prompt": "다음 중 영향도에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택",
+        "위험 사건이 발생했을 때 조직에 미치는 피해 크기",
+        "보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식",
+        "위험을 일으키는 활동 자체를 중단하거나 제거하는 방식"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "영향도은(는) 위험 사건이 발생했을 때 조직에 미치는 피해 크기입니다.",
+        "distinction": "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "trap": "발생 가능성과 영향도를 같은 축으로 답하면 우선순위 판단이 흐려진다 피해 크기는 영향도로 정리한다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "impact",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_impact_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_impact",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+      "choices": [
+        "위험 수용",
+        "위험 전가",
+        "영향도",
+        "위험 회피"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "영향도은(는) 위험 사건이 발생했을 때 조직에 미치는 피해 크기입니다.",
+        "distinction": "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "trap": "발생 가능성과 영향도를 같은 축으로 답하면 우선순위 판단이 흐려진다 피해 크기는 영향도로 정리한다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "impact",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_impact_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_impact",
+      "variation": 4,
+      "prompt": "다음 중 영향도과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "영향도은(는) 위험 사건이 발생했을 때 조직에 미치는 피해 크기입니다.",
+        "distinction": "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "trap": "발생 가능성과 영향도를 같은 축으로 답하면 우선순위 판단이 흐려진다 피해 크기는 영향도로 정리한다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "impact",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_impact_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_impact",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n결제 시스템 장애가 매출과 신뢰에 큰 타격을 주는 상황",
+      "choices": [
+        "영향도",
+        "위험 수용",
+        "위험 전가",
+        "위험 회피"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "영향도은(는) 위험 사건이 발생했을 때 조직에 미치는 피해 크기입니다.",
+        "distinction": "가능성이 높아도 영향이 낮을 수 있으며 둘을 함께 봐야 한다",
+        "trap": "발생 가능성과 영향도를 같은 축으로 답하면 우선순위 판단이 흐려진다 피해 크기는 영향도로 정리한다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "impact",
+        "risk",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_acceptance_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_acceptance",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택",
+      "choices": [
+        "위험 전가",
+        "위험 수용",
+        "위험 회피",
+        "위험 감소"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험 수용은(는) 추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택입니다.",
+        "distinction": "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "trap": "아무 조치도 안 하는 것이 항상 수용으로 정당화되는 것은 아니다 그대로 감수하기로 결정하면 위험 수용이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_acceptance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_acceptance_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_acceptance",
+      "variation": 2,
+      "prompt": "다음 중 위험 수용에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식",
+        "위험을 일으키는 활동 자체를 중단하거나 제거하는 방식",
+        "추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택",
+        "통제를 적용해 가능성이나 영향도를 낮추는 방식"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험 수용은(는) 추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택입니다.",
+        "distinction": "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "trap": "아무 조치도 안 하는 것이 항상 수용으로 정당화되는 것은 아니다 그대로 감수하기로 결정하면 위험 수용이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_acceptance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_acceptance_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_acceptance",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+      "choices": [
+        "위험 전가",
+        "위험 회피",
+        "위험 감소",
+        "위험 수용"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험 수용은(는) 추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택입니다.",
+        "distinction": "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "trap": "아무 조치도 안 하는 것이 항상 수용으로 정당화되는 것은 아니다 그대로 감수하기로 결정하면 위험 수용이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_acceptance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_acceptance_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_acceptance",
+      "variation": 4,
+      "prompt": "다음 중 위험 수용과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험 수용은(는) 추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택입니다.",
+        "distinction": "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "trap": "아무 조치도 안 하는 것이 항상 수용으로 정당화되는 것은 아니다 그대로 감수하기로 결정하면 위험 수용이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_acceptance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_acceptance_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_risk_acceptance",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n낮은 영향도의 내부 테스트 시스템 위험을 모니터링만 하며 유지하는 상황",
+      "choices": [
+        "위험 전가",
+        "위험 수용",
+        "위험 회피",
+        "위험 감소"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험 수용은(는) 추가 통제 비용보다 위험이 낮다고 판단해 잔여 위험을 받아들이는 선택입니다.",
+        "distinction": "위험 감소와 달리 통제를 더 넣지 않는다는 점이 다르다",
+        "trap": "아무 조치도 안 하는 것이 항상 수용으로 정당화되는 것은 아니다 그대로 감수하기로 결정하면 위험 수용이다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_acceptance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_transfer_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_transfer",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식",
+      "choices": [
+        "위험 회피",
+        "위험 감소",
+        "위험 전가",
+        "자산"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험 전가은(는) 보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식입니다.",
+        "distinction": "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "trap": "외부 업체가 처리한다고 해서 기술적 위험까지 완전히 없어지는 것은 아니다 부담 이전은 위험 전가다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_transfer",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_transfer_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_transfer",
+      "variation": 2,
+      "prompt": "다음 중 위험 전가에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "위험을 일으키는 활동 자체를 중단하거나 제거하는 방식",
+        "통제를 적용해 가능성이나 영향도를 낮추는 방식",
+        "조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비",
+        "보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험 전가은(는) 보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식입니다.",
+        "distinction": "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "trap": "외부 업체가 처리한다고 해서 기술적 위험까지 완전히 없어지는 것은 아니다 부담 이전은 위험 전가다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_transfer",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_transfer_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_transfer",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+      "choices": [
+        "위험 전가",
+        "위험 회피",
+        "위험 감소",
+        "자산"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험 전가은(는) 보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식입니다.",
+        "distinction": "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "trap": "외부 업체가 처리한다고 해서 기술적 위험까지 완전히 없어지는 것은 아니다 부담 이전은 위험 전가다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_transfer",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_transfer_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_transfer",
+      "variation": 4,
+      "prompt": "다음 중 위험 전가과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험 전가은(는) 보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식입니다.",
+        "distinction": "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "trap": "외부 업체가 처리한다고 해서 기술적 위험까지 완전히 없어지는 것은 아니다 부담 이전은 위험 전가다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_transfer",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_transfer_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_risk_transfer",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n사이버 보험과 외주 계약 조항으로 일부 손실 부담을 이전하는 상황",
+      "choices": [
+        "위험 회피",
+        "위험 감소",
+        "위험 전가",
+        "자산"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험 전가은(는) 보험이나 계약 등으로 위험 부담 일부를 외부에 이전하는 방식입니다.",
+        "distinction": "위험 자체가 사라지는 것이 아니라 부담 주체가 이동한다",
+        "trap": "외부 업체가 처리한다고 해서 기술적 위험까지 완전히 없어지는 것은 아니다 부담 이전은 위험 전가다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_transfer",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_avoidance_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_avoidance",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n위험을 일으키는 활동 자체를 중단하거나 제거하는 방식",
+      "choices": [
+        "위험 감소",
+        "자산",
+        "위협",
+        "위험 회피"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험 회피은(는) 위험을 일으키는 활동 자체를 중단하거나 제거하는 방식입니다.",
+        "distinction": "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "trap": "통제 추가로 위험을 낮추는 상황을 회피라고 답하면 감소와 혼동한다 활동 자체를 안 하면 위험 회피다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_avoidance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_avoidance_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_avoidance",
+      "variation": 2,
+      "prompt": "다음 중 위험 회피에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "위험을 일으키는 활동 자체를 중단하거나 제거하는 방식",
+        "통제를 적용해 가능성이나 영향도를 낮추는 방식",
+        "조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비",
+        "자산에 피해를 줄 수 있는 잠재적 원인이나 행위"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험 회피은(는) 위험을 일으키는 활동 자체를 중단하거나 제거하는 방식입니다.",
+        "distinction": "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "trap": "통제 추가로 위험을 낮추는 상황을 회피라고 답하면 감소와 혼동한다 활동 자체를 안 하면 위험 회피다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_avoidance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_avoidance_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_avoidance",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+      "choices": [
+        "위험 감소",
+        "위험 회피",
+        "자산",
+        "위협"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험 회피은(는) 위험을 일으키는 활동 자체를 중단하거나 제거하는 방식입니다.",
+        "distinction": "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "trap": "통제 추가로 위험을 낮추는 상황을 회피라고 답하면 감소와 혼동한다 활동 자체를 안 하면 위험 회피다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_avoidance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_avoidance_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_avoidance",
+      "variation": 4,
+      "prompt": "다음 중 위험 회피과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험 회피은(는) 위험을 일으키는 활동 자체를 중단하거나 제거하는 방식입니다.",
+        "distinction": "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "trap": "통제 추가로 위험을 낮추는 상황을 회피라고 답하면 감소와 혼동한다 활동 자체를 안 하면 위험 회피다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_avoidance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_avoidance_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_risk_avoidance",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n보안성이 확보되지 않은 기능 도입 자체를 포기하는 상황",
+      "choices": [
+        "위험 감소",
+        "자산",
+        "위협",
+        "위험 회피"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험 회피은(는) 위험을 일으키는 활동 자체를 중단하거나 제거하는 방식입니다.",
+        "distinction": "전가나 감소보다 더 강하게 해당 활동을 하지 않는 선택이다",
+        "trap": "통제 추가로 위험을 낮추는 상황을 회피라고 답하면 감소와 혼동한다 활동 자체를 안 하면 위험 회피다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_avoidance",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_reduction_q1",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_reduction",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n통제를 적용해 가능성이나 영향도를 낮추는 방식",
+      "choices": [
+        "위험 감소",
+        "자산",
+        "위협",
+        "취약점"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험 감소은(는) 통제를 적용해 가능성이나 영향도를 낮추는 방식입니다.",
+        "distinction": "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "trap": "완전 제거가 아니므로 잔여 위험 개념을 함께 봐야 한다 통제 추가로 위험을 줄이면 위험 감소다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_reduction",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_reduction_q2",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_1",
+      "repeat_group": "module_15_risk_management_risk_reduction",
+      "variation": 2,
+      "prompt": "다음 중 위험 감소에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "조직에 가치가 있어 보호가 필요한 정보·시스템·인력·설비",
+        "통제를 적용해 가능성이나 영향도를 낮추는 방식",
+        "자산에 피해를 줄 수 있는 잠재적 원인이나 행위",
+        "위협이 악용할 수 있는 자산의 약점이나 결함"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "위험 감소은(는) 통제를 적용해 가능성이나 영향도를 낮추는 방식입니다.",
+        "distinction": "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "trap": "완전 제거가 아니므로 잔여 위험 개념을 함께 봐야 한다 통제 추가로 위험을 줄이면 위험 감소다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_reduction",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_reduction_q3",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_reduction",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+      "choices": [
+        "자산",
+        "위협",
+        "위험 감소",
+        "취약점"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "위험 감소은(는) 통제를 적용해 가능성이나 영향도를 낮추는 방식입니다.",
+        "distinction": "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "trap": "완전 제거가 아니므로 잔여 위험 개념을 함께 봐야 한다 통제 추가로 위험을 줄이면 위험 감소다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_reduction",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_reduction_q4",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_2",
+      "repeat_group": "module_15_risk_management_risk_reduction",
+      "variation": 4,
+      "prompt": "다음 중 위험 감소과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "위험은 자산 자체가 아니라 자산에 미치는 손실 가능성을 본다",
+        "취약점이 약점이라면 위협은 그 약점을 악용할 가능성이다",
+        "위협이 외부 요인이라면 취약점은 내부 약점에 가깝다",
+        "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "위험 감소은(는) 통제를 적용해 가능성이나 영향도를 낮추는 방식입니다.",
+        "distinction": "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "trap": "완전 제거가 아니므로 잔여 위험 개념을 함께 봐야 한다 통제 추가로 위험을 줄이면 위험 감소다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_reduction",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_15_risk_management_risk_reduction_q5",
+      "module_id": "module_15_risk_management",
+      "stage_id": "stage_3",
+      "repeat_group": "module_15_risk_management_risk_reduction",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\nMFA와 패치를 적용해 계정 탈취 가능성을 낮추는 상황",
+      "choices": [
+        "위험 감소",
+        "자산",
+        "위협",
+        "취약점"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "위험 감소은(는) 통제를 적용해 가능성이나 영향도를 낮추는 방식입니다.",
+        "distinction": "수용·전가·회피와 달리 직접 통제를 넣어 위험 수준을 줄인다",
+        "trap": "완전 제거가 아니므로 잔여 위험 개념을 함께 봐야 한다 통제 추가로 위험을 줄이면 위험 감소다",
+        "next_variation": "위험관리·자산/위협/취약점·통제 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "CPPG"
+      ],
+      "tags": [
+        "management_and_law",
+        "risk_reduction",
+        "risk",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "CPPG 공개 범위",
+        "자체 생성"
+      ]
+    }
+  ]
+}

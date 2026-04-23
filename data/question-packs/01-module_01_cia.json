@@ -1,0 +1,1957 @@
+{
+  "module_id": "module_01_cia",
+  "title": "CIA/보안 기본 목표",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_01_cia_confidentiality_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_confidentiality",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질",
+      "choices": [
+        "무결성",
+        "기밀성",
+        "가용성",
+        "인증"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "기밀성은(는) 인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질입니다.",
+        "distinction": "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "trap": "문서가 중요하다는 이유만으로 무결성으로 가면 실수하기 쉽다 '누가 보느냐'를 묻는 문제는 기밀성으로 연결한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "confidentiality",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_confidentiality_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_confidentiality",
+      "variation": 2,
+      "prompt": "다음 중 기밀성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질",
+        "정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질",
+        "인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질",
+        "주체가 자신이 주장하는 신원과 동일함을 확인하는 절차"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "기밀성은(는) 인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질입니다.",
+        "distinction": "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "trap": "문서가 중요하다는 이유만으로 무결성으로 가면 실수하기 쉽다 '누가 보느냐'를 묻는 문제는 기밀성으로 연결한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "confidentiality",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_confidentiality_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_confidentiality",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+      "choices": [
+        "무결성",
+        "가용성",
+        "인증",
+        "기밀성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "기밀성은(는) 인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질입니다.",
+        "distinction": "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "trap": "문서가 중요하다는 이유만으로 무결성으로 가면 실수하기 쉽다 '누가 보느냐'를 묻는 문제는 기밀성으로 연결한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "confidentiality",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_confidentiality_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_confidentiality",
+      "variation": 4,
+      "prompt": "다음 중 기밀성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "기밀성은(는) 인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질입니다.",
+        "distinction": "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "trap": "문서가 중요하다는 이유만으로 무결성으로 가면 실수하기 쉽다 '누가 보느냐'를 묻는 문제는 기밀성으로 연결한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "confidentiality",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_confidentiality_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_confidentiality",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n민감 문서 접근을 최소 권한과 암호화로 제한해야 하는 상황",
+      "choices": [
+        "무결성",
+        "기밀성",
+        "가용성",
+        "인증"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "기밀성은(는) 인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질입니다.",
+        "distinction": "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "trap": "문서가 중요하다는 이유만으로 무결성으로 가면 실수하기 쉽다 '누가 보느냐'를 묻는 문제는 기밀성으로 연결한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "confidentiality",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_integrity_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_integrity",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질",
+      "choices": [
+        "가용성",
+        "인증",
+        "무결성",
+        "인가"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "무결성은(는) 정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질입니다.",
+        "distinction": "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "trap": "중요한 데이터라는 표현만 보고 기밀성으로 답하면 함정에 빠진다 '바뀌지 않았는가'를 묻는 문제는 무결성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "integrity",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_integrity_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_integrity",
+      "variation": 2,
+      "prompt": "다음 중 무결성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질",
+        "주체가 자신이 주장하는 신원과 동일함을 확인하는 절차",
+        "인증된 주체에게 허용할 자원과 행위를 결정하는 절차",
+        "정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "무결성은(는) 정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질입니다.",
+        "distinction": "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "trap": "중요한 데이터라는 표현만 보고 기밀성으로 답하면 함정에 빠진다 '바뀌지 않았는가'를 묻는 문제는 무결성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "integrity",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_integrity_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_integrity",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+      "choices": [
+        "무결성",
+        "가용성",
+        "인증",
+        "인가"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "무결성은(는) 정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질입니다.",
+        "distinction": "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "trap": "중요한 데이터라는 표현만 보고 기밀성으로 답하면 함정에 빠진다 '바뀌지 않았는가'를 묻는 문제는 무결성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "integrity",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_integrity_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_integrity",
+      "variation": 4,
+      "prompt": "다음 중 무결성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "무결성은(는) 정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질입니다.",
+        "distinction": "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "trap": "중요한 데이터라는 표현만 보고 기밀성으로 답하면 함정에 빠진다 '바뀌지 않았는가'를 묻는 문제는 무결성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "integrity",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_integrity_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_integrity",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n공고문이 몰래 수정되었는지 검증하고 해시값을 비교해야 하는 상황",
+      "choices": [
+        "가용성",
+        "인증",
+        "무결성",
+        "인가"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "무결성은(는) 정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질입니다.",
+        "distinction": "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "trap": "중요한 데이터라는 표현만 보고 기밀성으로 답하면 함정에 빠진다 '바뀌지 않았는가'를 묻는 문제는 무결성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "integrity",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_availability_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_availability",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질",
+      "choices": [
+        "인증",
+        "인가",
+        "책임추적성",
+        "가용성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "가용성은(는) 정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질입니다.",
+        "distinction": "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "trap": "공격이 강력하다는 이유만으로 모든 속성이 동시에 정답이라고 보면 안 된다 '쓸 수 있는가'를 묻는 문제는 가용성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "availability",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_availability_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_availability",
+      "variation": 2,
+      "prompt": "다음 중 가용성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질",
+        "주체가 자신이 주장하는 신원과 동일함을 확인하는 절차",
+        "인증된 주체에게 허용할 자원과 행위를 결정하는 절차",
+        "어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "가용성은(는) 정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질입니다.",
+        "distinction": "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "trap": "공격이 강력하다는 이유만으로 모든 속성이 동시에 정답이라고 보면 안 된다 '쓸 수 있는가'를 묻는 문제는 가용성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "availability",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_availability_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_availability",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+      "choices": [
+        "인증",
+        "가용성",
+        "인가",
+        "책임추적성"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "가용성은(는) 정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질입니다.",
+        "distinction": "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "trap": "공격이 강력하다는 이유만으로 모든 속성이 동시에 정답이라고 보면 안 된다 '쓸 수 있는가'를 묻는 문제는 가용성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "availability",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_availability_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_availability",
+      "variation": 4,
+      "prompt": "다음 중 가용성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "가용성은(는) 정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질입니다.",
+        "distinction": "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "trap": "공격이 강력하다는 이유만으로 모든 속성이 동시에 정답이라고 보면 안 된다 '쓸 수 있는가'를 묻는 문제는 가용성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "availability",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_availability_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_availability",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n디도스 공격으로 합법 사용자가 서비스에 접속하지 못하는 상황",
+      "choices": [
+        "인증",
+        "인가",
+        "책임추적성",
+        "가용성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "가용성은(는) 정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질입니다.",
+        "distinction": "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다",
+        "trap": "공격이 강력하다는 이유만으로 모든 속성이 동시에 정답이라고 보면 안 된다 '쓸 수 있는가'를 묻는 문제는 가용성이다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "availability",
+        "cia",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authentication_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_authentication",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n주체가 자신이 주장하는 신원과 동일함을 확인하는 절차",
+      "choices": [
+        "인증",
+        "인가",
+        "책임추적성",
+        "부인방지"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인증은(는) 주체가 자신이 주장하는 신원과 동일함을 확인하는 절차입니다.",
+        "distinction": "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 섞이게 된다 '누구인지 확인'은 인증으로 정리한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authentication_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_authentication",
+      "variation": 2,
+      "prompt": "다음 중 인증에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "인증된 주체에게 허용할 자원과 행위를 결정하는 절차",
+        "주체가 자신이 주장하는 신원과 동일함을 확인하는 절차",
+        "어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질",
+        "행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인증은(는) 주체가 자신이 주장하는 신원과 동일함을 확인하는 절차입니다.",
+        "distinction": "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 섞이게 된다 '누구인지 확인'은 인증으로 정리한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authentication_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_authentication",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+      "choices": [
+        "인가",
+        "책임추적성",
+        "인증",
+        "부인방지"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "인증은(는) 주체가 자신이 주장하는 신원과 동일함을 확인하는 절차입니다.",
+        "distinction": "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 섞이게 된다 '누구인지 확인'은 인증으로 정리한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authentication_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_authentication",
+      "variation": 4,
+      "prompt": "다음 중 인증과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인증은(는) 주체가 자신이 주장하는 신원과 동일함을 확인하는 절차입니다.",
+        "distinction": "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 섞이게 된다 '누구인지 확인'은 인증으로 정리한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authentication_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_authentication",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n아이디와 OTP를 통해 사용자가 본인임을 증명해야 하는 상황",
+      "choices": [
+        "인증",
+        "인가",
+        "책임추적성",
+        "부인방지"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인증은(는) 주체가 자신이 주장하는 신원과 동일함을 확인하는 절차입니다.",
+        "distinction": "인가가 무엇을 할 수 있는가라면 인증은 누구인가를 확인한다",
+        "trap": "권한 범위를 결정하는 문제를 인증으로 답하면 인가와 섞이게 된다 '누구인지 확인'은 인증으로 정리한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authentication",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authorization_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_authorization",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n인증된 주체에게 허용할 자원과 행위를 결정하는 절차",
+      "choices": [
+        "책임추적성",
+        "인가",
+        "부인방지",
+        "프라이버시"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인가은(는) 인증된 주체에게 허용할 자원과 행위를 결정하는 절차입니다.",
+        "distinction": "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "trap": "로그인 성공을 곧 권한 부여로 착각하면 인증과 인가가 뒤섞인다 '무엇을 할 수 있는가'를 묻는 문제는 인가다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authorization_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_authorization",
+      "variation": 2,
+      "prompt": "다음 중 인가에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질",
+        "행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질",
+        "인증된 주체에게 허용할 자원과 행위를 결정하는 절차",
+        "개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "인가은(는) 인증된 주체에게 허용할 자원과 행위를 결정하는 절차입니다.",
+        "distinction": "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "trap": "로그인 성공을 곧 권한 부여로 착각하면 인증과 인가가 뒤섞인다 '무엇을 할 수 있는가'를 묻는 문제는 인가다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authorization_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_authorization",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+      "choices": [
+        "책임추적성",
+        "부인방지",
+        "프라이버시",
+        "인가"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "인가은(는) 인증된 주체에게 허용할 자원과 행위를 결정하는 절차입니다.",
+        "distinction": "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "trap": "로그인 성공을 곧 권한 부여로 착각하면 인증과 인가가 뒤섞인다 '무엇을 할 수 있는가'를 묻는 문제는 인가다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authorization_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_authorization",
+      "variation": 4,
+      "prompt": "다음 중 인가과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "인가은(는) 인증된 주체에게 허용할 자원과 행위를 결정하는 절차입니다.",
+        "distinction": "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "trap": "로그인 성공을 곧 권한 부여로 착각하면 인증과 인가가 뒤섞인다 '무엇을 할 수 있는가'를 묻는 문제는 인가다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_authorization_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_authorization",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n로그인 후 일부 관리자 메뉴만 열리도록 역할을 나누는 상황",
+      "choices": [
+        "책임추적성",
+        "인가",
+        "부인방지",
+        "프라이버시"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "인가은(는) 인증된 주체에게 허용할 자원과 행위를 결정하는 절차입니다.",
+        "distinction": "인증 이후에 어떤 메뉴와 데이터에 접근 가능한지를 결정하는 단계다",
+        "trap": "로그인 성공을 곧 권한 부여로 착각하면 인증과 인가가 뒤섞인다 '무엇을 할 수 있는가'를 묻는 문제는 인가다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "authorization",
+        "identity",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_accountability_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_accountability",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질",
+      "choices": [
+        "부인방지",
+        "프라이버시",
+        "책임추적성",
+        "안전성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "책임추적성은(는) 어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질입니다.",
+        "distinction": "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "trap": "전자서명이 없다고 해서 곧바로 책임추적성이 불가능하다고 단정하면 오답이 된다 로그·감사·추적이 핵심 단서이면 책임추적성을 떠올린다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "accountability",
+        "audit",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_accountability_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_accountability",
+      "variation": 2,
+      "prompt": "다음 중 책임추적성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질",
+        "개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질",
+        "사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질",
+        "어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "책임추적성은(는) 어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질입니다.",
+        "distinction": "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "trap": "전자서명이 없다고 해서 곧바로 책임추적성이 불가능하다고 단정하면 오답이 된다 로그·감사·추적이 핵심 단서이면 책임추적성을 떠올린다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "accountability",
+        "audit",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_accountability_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_accountability",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+      "choices": [
+        "책임추적성",
+        "부인방지",
+        "프라이버시",
+        "안전성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "책임추적성은(는) 어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질입니다.",
+        "distinction": "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "trap": "전자서명이 없다고 해서 곧바로 책임추적성이 불가능하다고 단정하면 오답이 된다 로그·감사·추적이 핵심 단서이면 책임추적성을 떠올린다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "accountability",
+        "audit",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_accountability_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_accountability",
+      "variation": 4,
+      "prompt": "다음 중 책임추적성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "책임추적성은(는) 어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질입니다.",
+        "distinction": "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "trap": "전자서명이 없다고 해서 곧바로 책임추적성이 불가능하다고 단정하면 오답이 된다 로그·감사·추적이 핵심 단서이면 책임추적성을 떠올린다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "accountability",
+        "audit",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_accountability_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_accountability",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n관리자 계정의 설정 변경 기록을 남겨 사후 감사가 가능해야 하는 상황",
+      "choices": [
+        "부인방지",
+        "프라이버시",
+        "책임추적성",
+        "안전성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "책임추적성은(는) 어떤 주체가 어떤 행위를 했는지 사후에 추적할 수 있는 성질입니다.",
+        "distinction": "부인방지는 부인 자체를 막고 책임추적성은 기록과 로그로 추적 가능성을 높인다",
+        "trap": "전자서명이 없다고 해서 곧바로 책임추적성이 불가능하다고 단정하면 오답이 된다 로그·감사·추적이 핵심 단서이면 책임추적성을 떠올린다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "accountability",
+        "audit",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_non_repudiation_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_non_repudiation",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질",
+      "choices": [
+        "프라이버시",
+        "안전성",
+        "신뢰성",
+        "부인방지"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "부인방지은(는) 행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질입니다.",
+        "distinction": "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "trap": "단순 접속 로그만으로는 법적 부인방지까지 충분하다고 보기 어렵다 전자서명·송신 증명은 부인방지와 붙여서 기억한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "non_repudiation",
+        "signature",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_non_repudiation_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_non_repudiation",
+      "variation": 2,
+      "prompt": "다음 중 부인방지에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질",
+        "개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질",
+        "사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질",
+        "시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "부인방지은(는) 행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질입니다.",
+        "distinction": "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "trap": "단순 접속 로그만으로는 법적 부인방지까지 충분하다고 보기 어렵다 전자서명·송신 증명은 부인방지와 붙여서 기억한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "non_repudiation",
+        "signature",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_non_repudiation_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_non_repudiation",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+      "choices": [
+        "프라이버시",
+        "부인방지",
+        "안전성",
+        "신뢰성"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "부인방지은(는) 행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질입니다.",
+        "distinction": "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "trap": "단순 접속 로그만으로는 법적 부인방지까지 충분하다고 보기 어렵다 전자서명·송신 증명은 부인방지와 붙여서 기억한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "non_repudiation",
+        "signature",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_non_repudiation_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_non_repudiation",
+      "variation": 4,
+      "prompt": "다음 중 부인방지과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "부인방지은(는) 행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질입니다.",
+        "distinction": "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "trap": "단순 접속 로그만으로는 법적 부인방지까지 충분하다고 보기 어렵다 전자서명·송신 증명은 부인방지와 붙여서 기억한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "non_repudiation",
+        "signature",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_non_repudiation_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_non_repudiation",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n전자서명으로 결재 사실을 남겨 사용자가 승인하지 않았다고 주장하지 못하게 하는 상황",
+      "choices": [
+        "프라이버시",
+        "안전성",
+        "신뢰성",
+        "부인방지"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "부인방지은(는) 행위자가 자신의 송신이나 승인 사실을 나중에 부인하지 못하게 하는 성질입니다.",
+        "distinction": "책임추적성이 행위 추적에 중점을 두면 부인방지는 법적 부인을 막는 데 더 가깝다",
+        "trap": "단순 접속 로그만으로는 법적 부인방지까지 충분하다고 보기 어렵다 전자서명·송신 증명은 부인방지와 붙여서 기억한다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "non_repudiation",
+        "signature",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_privacy_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_privacy",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질",
+      "choices": [
+        "프라이버시",
+        "안전성",
+        "신뢰성",
+        "기밀성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "프라이버시은(는) 개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질입니다.",
+        "distinction": "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "trap": "암호화만 되어 있으면 프라이버시가 충족된다고 보면 부족하다 개인정보 문제는 기밀성만이 아니라 프라이버시 관점도 함께 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privacy",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_privacy_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_privacy",
+      "variation": 2,
+      "prompt": "다음 중 프라이버시에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질",
+        "개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질",
+        "시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도",
+        "인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "프라이버시은(는) 개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질입니다.",
+        "distinction": "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "trap": "암호화만 되어 있으면 프라이버시가 충족된다고 보면 부족하다 개인정보 문제는 기밀성만이 아니라 프라이버시 관점도 함께 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privacy",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_privacy_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_privacy",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+      "choices": [
+        "안전성",
+        "신뢰성",
+        "프라이버시",
+        "기밀성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "프라이버시은(는) 개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질입니다.",
+        "distinction": "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "trap": "암호화만 되어 있으면 프라이버시가 충족된다고 보면 부족하다 개인정보 문제는 기밀성만이 아니라 프라이버시 관점도 함께 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privacy",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_privacy_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_privacy",
+      "variation": 4,
+      "prompt": "다음 중 프라이버시과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "프라이버시은(는) 개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질입니다.",
+        "distinction": "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "trap": "암호화만 되어 있으면 프라이버시가 충족된다고 보면 부족하다 개인정보 문제는 기밀성만이 아니라 프라이버시 관점도 함께 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privacy",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_privacy_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_privacy",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n고객 데이터 최소 수집과 목적 외 이용 제한을 지켜야 하는 상황",
+      "choices": [
+        "프라이버시",
+        "안전성",
+        "신뢰성",
+        "기밀성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "프라이버시은(는) 개인과 관련된 정보가 적절한 목적과 범위 안에서만 처리되도록 보장하는 성질입니다.",
+        "distinction": "기밀성이 비인가 열람 금지라면 프라이버시는 정보주체 권리와 적법 처리까지 포함한다",
+        "trap": "암호화만 되어 있으면 프라이버시가 충족된다고 보면 부족하다 개인정보 문제는 기밀성만이 아니라 프라이버시 관점도 함께 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "privacy",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_safety_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_safety",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질",
+      "choices": [
+        "신뢰성",
+        "안전성",
+        "기밀성",
+        "무결성"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "안전성은(는) 사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질입니다.",
+        "distinction": "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "trap": "서비스가 느려졌다는 이유만으로 안전성 문제라고 확장하면 과도하다 제어 시스템이나 설비 보호는 안전성까지 같이 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "safety",
+        "ics",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_safety_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_safety",
+      "variation": 2,
+      "prompt": "다음 중 안전성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도",
+        "인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질",
+        "사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질",
+        "정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "안전성은(는) 사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질입니다.",
+        "distinction": "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "trap": "서비스가 느려졌다는 이유만으로 안전성 문제라고 확장하면 과도하다 제어 시스템이나 설비 보호는 안전성까지 같이 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "safety",
+        "ics",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_safety_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_safety",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+      "choices": [
+        "신뢰성",
+        "기밀성",
+        "무결성",
+        "안전성"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "안전성은(는) 사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질입니다.",
+        "distinction": "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "trap": "서비스가 느려졌다는 이유만으로 안전성 문제라고 확장하면 과도하다 제어 시스템이나 설비 보호는 안전성까지 같이 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "safety",
+        "ics",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_safety_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_safety",
+      "variation": 4,
+      "prompt": "다음 중 안전성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "안전성은(는) 사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질입니다.",
+        "distinction": "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "trap": "서비스가 느려졌다는 이유만으로 안전성 문제라고 확장하면 과도하다 제어 시스템이나 설비 보호는 안전성까지 같이 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "safety",
+        "ics",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_safety_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_safety",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n산업 제어 시스템 오동작이 설비와 인명에 영향을 줄 수 있는 상황",
+      "choices": [
+        "신뢰성",
+        "안전성",
+        "기밀성",
+        "무결성"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "안전성은(는) 사고나 장애가 사람과 시스템에 중대한 피해를 주지 않도록 위험을 억제하는 성질입니다.",
+        "distinction": "가용성과 겹치지만 안전성은 인명·물리 피해까지 함께 고려한다",
+        "trap": "서비스가 느려졌다는 이유만으로 안전성 문제라고 확장하면 과도하다 제어 시스템이나 설비 보호는 안전성까지 같이 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "safety",
+        "ics",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_trustworthiness_q1",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_trustworthiness",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도",
+      "choices": [
+        "기밀성",
+        "무결성",
+        "신뢰성",
+        "가용성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "신뢰성은(는) 시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도입니다.",
+        "distinction": "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "trap": "일시 장애만 보고 곧바로 신뢰성 전체가 무너졌다고 일반화하면 과하다 운영 일관성과 안정된 결과가 핵심이면 신뢰성을 붙여 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "trustworthiness",
+        "operations",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_trustworthiness_q2",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_1",
+      "repeat_group": "module_01_cia_trustworthiness",
+      "variation": 2,
+      "prompt": "다음 중 신뢰성에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "인가되지 않은 주체가 정보를 열람하지 못하게 하는 성질",
+        "정보가 인가되지 않은 방식으로 변경되거나 훼손되지 않는 성질",
+        "정상 사용자가 필요한 시점에 정보와 서비스를 사용할 수 있는 성질",
+        "시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "신뢰성은(는) 시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도입니다.",
+        "distinction": "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "trap": "일시 장애만 보고 곧바로 신뢰성 전체가 무너졌다고 일반화하면 과하다 운영 일관성과 안정된 결과가 핵심이면 신뢰성을 붙여 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "trustworthiness",
+        "operations",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_trustworthiness_q3",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_trustworthiness",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+      "choices": [
+        "신뢰성",
+        "기밀성",
+        "무결성",
+        "가용성"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "신뢰성은(는) 시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도입니다.",
+        "distinction": "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "trap": "일시 장애만 보고 곧바로 신뢰성 전체가 무너졌다고 일반화하면 과하다 운영 일관성과 안정된 결과가 핵심이면 신뢰성을 붙여 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "trustworthiness",
+        "operations",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_trustworthiness_q4",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_2",
+      "repeat_group": "module_01_cia_trustworthiness",
+      "variation": 4,
+      "prompt": "다음 중 신뢰성과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "무결성은 내용 변경 여부를, 기밀성은 열람 통제를 더 직접적으로 본다",
+        "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "기밀성은 비공개 여부에, 무결성은 내용 보존 여부에 초점이 있다",
+        "기밀성·무결성이 유지되어도 서비스가 멈추면 가용성 침해다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "신뢰성은(는) 시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도입니다.",
+        "distinction": "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "trap": "일시 장애만 보고 곧바로 신뢰성 전체가 무너졌다고 일반화하면 과하다 운영 일관성과 안정된 결과가 핵심이면 신뢰성을 붙여 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "trustworthiness",
+        "operations",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    },
+    {
+      "id": "module_01_cia_trustworthiness_q5",
+      "module_id": "module_01_cia",
+      "stage_id": "stage_3",
+      "repeat_group": "module_01_cia_trustworthiness",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n장기간 운영 중에도 같은 정책과 결과를 안정적으로 제공해야 하는 상황",
+      "choices": [
+        "기밀성",
+        "무결성",
+        "신뢰성",
+        "가용성"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "신뢰성은(는) 시스템이 기대한 기능과 보안 수준을 일관되게 유지한다고 믿을 수 있는 정도입니다.",
+        "distinction": "가용성이 사용 가능 여부라면 신뢰성은 반복 동작과 결과 일관성까지 포함한다",
+        "trap": "일시 장애만 보고 곧바로 신뢰성 전체가 무너졌다고 일반화하면 과하다 운영 일관성과 안정된 결과가 핵심이면 신뢰성을 붙여 본다",
+        "next_variation": "CIA/보안 기본 목표 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "trustworthiness",
+        "operations",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준(2023-01-01~2026-12-31)",
+        "공무원 정보보호론 공개 문제 축",
+        "공개 시험범위를 참고한 자체 생성"
+      ]
+    }
+  ]
+}

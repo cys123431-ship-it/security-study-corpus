@@ -1,0 +1,1957 @@
+{
+  "module_id": "module_14_security_operations",
+  "title": "보안 운영·모니터링·백업·BCP",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_14_security_operations_siem_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_siem",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계",
+      "choices": [
+        "SOAR",
+        "로그 상관분석",
+        "SIEM",
+        "백업 전략"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SIEM은(는) 여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계입니다.",
+        "distinction": "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "trap": "단순 저장소 수준 로그 서버를 곧바로 SIEM으로 보면 기능 차이가 크다 중앙 상관분석은 SIEM으로 연결한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "siem",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_siem_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_siem",
+      "variation": 2,
+      "prompt": "다음 중 SIEM에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계",
+        "여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석",
+        "무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획",
+        "여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SIEM은(는) 여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계입니다.",
+        "distinction": "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "trap": "단순 저장소 수준 로그 서버를 곧바로 SIEM으로 보면 기능 차이가 크다 중앙 상관분석은 SIEM으로 연결한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "siem",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_siem_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_siem",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n로그 수집보다 분석과 상관관계 파악이 강조된다",
+      "choices": [
+        "SIEM",
+        "SOAR",
+        "로그 상관분석",
+        "백업 전략"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SIEM은(는) 여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계입니다.",
+        "distinction": "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "trap": "단순 저장소 수준 로그 서버를 곧바로 SIEM으로 보면 기능 차이가 크다 중앙 상관분석은 SIEM으로 연결한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "siem",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_siem_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_siem",
+      "variation": 4,
+      "prompt": "다음 중 SIEM과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SIEM은(는) 여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계입니다.",
+        "distinction": "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "trap": "단순 저장소 수준 로그 서버를 곧바로 SIEM으로 보면 기능 차이가 크다 중앙 상관분석은 SIEM으로 연결한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "siem",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_siem_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_siem",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n서버와 방화벽 로그를 묶어 이상 패턴을 한 화면에서 봐야 하는 상황",
+      "choices": [
+        "SOAR",
+        "로그 상관분석",
+        "SIEM",
+        "백업 전략"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SIEM은(는) 여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계입니다.",
+        "distinction": "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "trap": "단순 저장소 수준 로그 서버를 곧바로 SIEM으로 보면 기능 차이가 크다 중앙 상관분석은 SIEM으로 연결한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "siem",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_soar_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_soar",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계",
+      "choices": [
+        "로그 상관분석",
+        "백업 전략",
+        "RPO",
+        "SOAR"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SOAR은(는) 보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계입니다.",
+        "distinction": "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "trap": "모든 탐지 시스템을 SOAR로 부르면 SIEM과 역할이 흐려진다 플레이북 자동화는 SOAR다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "soar",
+        "soc",
+        "advanced"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_soar_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_soar",
+      "variation": 2,
+      "prompt": "다음 중 SOAR에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계",
+        "여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석",
+        "무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획",
+        "장애 발생 시 허용 가능한 데이터 손실 시점 기준"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "SOAR은(는) 보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계입니다.",
+        "distinction": "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "trap": "모든 탐지 시스템을 SOAR로 부르면 SIEM과 역할이 흐려진다 플레이북 자동화는 SOAR다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "soar",
+        "soc",
+        "advanced"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_soar_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_soar",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nSIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+      "choices": [
+        "로그 상관분석",
+        "SOAR",
+        "백업 전략",
+        "RPO"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "SOAR은(는) 보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계입니다.",
+        "distinction": "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "trap": "모든 탐지 시스템을 SOAR로 부르면 SIEM과 역할이 흐려진다 플레이북 자동화는 SOAR다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "soar",
+        "soc",
+        "advanced"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_soar_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_soar",
+      "variation": 4,
+      "prompt": "다음 중 SOAR과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "SOAR은(는) 보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계입니다.",
+        "distinction": "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "trap": "모든 탐지 시스템을 SOAR로 부르면 SIEM과 역할이 흐려진다 플레이북 자동화는 SOAR다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "soar",
+        "soc",
+        "advanced"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_soar_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_soar",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n악성 첨부 탐지 시 티켓 발행과 차단 조치를 자동으로 이어가야 하는 상황",
+      "choices": [
+        "로그 상관분석",
+        "백업 전략",
+        "RPO",
+        "SOAR"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "SOAR은(는) 보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계입니다.",
+        "distinction": "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "trap": "모든 탐지 시스템을 SOAR로 부르면 SIEM과 역할이 흐려진다 플레이북 자동화는 SOAR다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "soar",
+        "soc",
+        "advanced"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_correlation_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_correlation",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석",
+      "choices": [
+        "로그 상관분석",
+        "백업 전략",
+        "RPO",
+        "RTO"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "로그 상관분석은(는) 여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석입니다.",
+        "distinction": "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "trap": "개별 경보만 따로 보면 연쇄 공격 시나리오를 놓치기 쉽다 여러 기록의 연결 해석은 상관분석이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "correlation",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_correlation_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_correlation",
+      "variation": 2,
+      "prompt": "다음 중 로그 상관분석에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획",
+        "여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석",
+        "장애 발생 시 허용 가능한 데이터 손실 시점 기준",
+        "장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "로그 상관분석은(는) 여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석입니다.",
+        "distinction": "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "trap": "개별 경보만 따로 보면 연쇄 공격 시나리오를 놓치기 쉽다 여러 기록의 연결 해석은 상관분석이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "correlation",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_correlation_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_correlation",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+      "choices": [
+        "백업 전략",
+        "RPO",
+        "로그 상관분석",
+        "RTO"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "로그 상관분석은(는) 여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석입니다.",
+        "distinction": "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "trap": "개별 경보만 따로 보면 연쇄 공격 시나리오를 놓치기 쉽다 여러 기록의 연결 해석은 상관분석이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "correlation",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_correlation_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_correlation",
+      "variation": 4,
+      "prompt": "다음 중 로그 상관분석과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "로그 상관분석은(는) 여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석입니다.",
+        "distinction": "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "trap": "개별 경보만 따로 보면 연쇄 공격 시나리오를 놓치기 쉽다 여러 기록의 연결 해석은 상관분석이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "correlation",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_correlation_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_correlation",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n짧은 시간에 여러 서버에서 연쇄 로그인 실패가 발생하는 상황을 묶어 보는 경우",
+      "choices": [
+        "로그 상관분석",
+        "백업 전략",
+        "RPO",
+        "RTO"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "로그 상관분석은(는) 여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석입니다.",
+        "distinction": "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다",
+        "trap": "개별 경보만 따로 보면 연쇄 공격 시나리오를 놓치기 쉽다 여러 기록의 연결 해석은 상관분석이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "correlation",
+        "soc",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_backup_strategy_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_backup_strategy",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획",
+      "choices": [
+        "RPO",
+        "백업 전략",
+        "RTO",
+        "이중화"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "백업 전략은(는) 무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획입니다.",
+        "distinction": "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "trap": "백업 파일이 있다는 이유만으로 전략 수립이 끝난 것은 아니다 주기와 범위를 설계하면 백업 전략이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup_strategy",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_backup_strategy_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_backup_strategy",
+      "variation": 2,
+      "prompt": "다음 중 백업 전략에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "장애 발생 시 허용 가능한 데이터 손실 시점 기준",
+        "장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간",
+        "무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획",
+        "단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "백업 전략은(는) 무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획입니다.",
+        "distinction": "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "trap": "백업 파일이 있다는 이유만으로 전략 수립이 끝난 것은 아니다 주기와 범위를 설계하면 백업 전략이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup_strategy",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_backup_strategy_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_backup_strategy",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+      "choices": [
+        "RPO",
+        "RTO",
+        "이중화",
+        "백업 전략"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "백업 전략은(는) 무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획입니다.",
+        "distinction": "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "trap": "백업 파일이 있다는 이유만으로 전략 수립이 끝난 것은 아니다 주기와 범위를 설계하면 백업 전략이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup_strategy",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_backup_strategy_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_backup_strategy",
+      "variation": 4,
+      "prompt": "다음 중 백업 전략과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "백업 전략은(는) 무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획입니다.",
+        "distinction": "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "trap": "백업 파일이 있다는 이유만으로 전략 수립이 끝난 것은 아니다 주기와 범위를 설계하면 백업 전략이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup_strategy",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_backup_strategy_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_backup_strategy",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n데이터 중요도에 따라 전체·증분 백업 정책을 나누는 상황",
+      "choices": [
+        "RPO",
+        "백업 전략",
+        "RTO",
+        "이중화"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "백업 전략은(는) 무엇을 얼마나 자주 어떤 매체로 보관할지 정하는 복구 계획입니다.",
+        "distinction": "단순 백업 수행보다 주기·범위·보관 위치 설계까지 포함한다",
+        "trap": "백업 파일이 있다는 이유만으로 전략 수립이 끝난 것은 아니다 주기와 범위를 설계하면 백업 전략이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "backup_strategy",
+        "backup",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rpo_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_rpo",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n장애 발생 시 허용 가능한 데이터 손실 시점 기준",
+      "choices": [
+        "RTO",
+        "이중화",
+        "RPO",
+        "업무연속성계획"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "RPO은(는) 장애 발생 시 허용 가능한 데이터 손실 시점 기준입니다.",
+        "distinction": "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "trap": "복구 완료까지 걸리는 시간을 RPO로 답하면 RTO와 헷갈린다 허용 가능한 데이터 손실 기준은 RPO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rpo",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rpo_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_rpo",
+      "variation": 2,
+      "prompt": "다음 중 RPO에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간",
+        "단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식",
+        "재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획",
+        "장애 발생 시 허용 가능한 데이터 손실 시점 기준"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "RPO은(는) 장애 발생 시 허용 가능한 데이터 손실 시점 기준입니다.",
+        "distinction": "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "trap": "복구 완료까지 걸리는 시간을 RPO로 답하면 RTO와 헷갈린다 허용 가능한 데이터 손실 기준은 RPO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rpo",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rpo_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_rpo",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nRTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+      "choices": [
+        "RPO",
+        "RTO",
+        "이중화",
+        "업무연속성계획"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "RPO은(는) 장애 발생 시 허용 가능한 데이터 손실 시점 기준입니다.",
+        "distinction": "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "trap": "복구 완료까지 걸리는 시간을 RPO로 답하면 RTO와 헷갈린다 허용 가능한 데이터 손실 기준은 RPO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rpo",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rpo_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_rpo",
+      "variation": 4,
+      "prompt": "다음 중 RPO과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "RPO은(는) 장애 발생 시 허용 가능한 데이터 손실 시점 기준입니다.",
+        "distinction": "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "trap": "복구 완료까지 걸리는 시간을 RPO로 답하면 RTO와 헷갈린다 허용 가능한 데이터 손실 기준은 RPO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rpo",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rpo_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_rpo",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n장애 시 최근 15분 데이터까지만 잃을 수 있다고 정하는 상황",
+      "choices": [
+        "RTO",
+        "이중화",
+        "RPO",
+        "업무연속성계획"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "RPO은(는) 장애 발생 시 허용 가능한 데이터 손실 시점 기준입니다.",
+        "distinction": "RTO가 복구 시간 목표라면 RPO는 데이터 손실 허용 범위를 뜻한다",
+        "trap": "복구 완료까지 걸리는 시간을 RPO로 답하면 RTO와 헷갈린다 허용 가능한 데이터 손실 기준은 RPO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rpo",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rto_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_rto",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간",
+      "choices": [
+        "이중화",
+        "업무연속성계획",
+        "재해복구",
+        "RTO"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "RTO은(는) 장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간입니다.",
+        "distinction": "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "trap": "데이터 복구 시점을 묻는 문제를 RTO로 답하면 RPO와 구분이 흐려진다 복구 완료 시간 목표는 RTO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rto",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rto_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_rto",
+      "variation": 2,
+      "prompt": "다음 중 RTO에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간",
+        "단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식",
+        "재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획",
+        "재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "RTO은(는) 장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간입니다.",
+        "distinction": "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "trap": "데이터 복구 시점을 묻는 문제를 RTO로 답하면 RPO와 구분이 흐려진다 복구 완료 시간 목표는 RTO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rto",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rto_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_rto",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nRPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+      "choices": [
+        "이중화",
+        "RTO",
+        "업무연속성계획",
+        "재해복구"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "RTO은(는) 장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간입니다.",
+        "distinction": "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "trap": "데이터 복구 시점을 묻는 문제를 RTO로 답하면 RPO와 구분이 흐려진다 복구 완료 시간 목표는 RTO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rto",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rto_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_rto",
+      "variation": 4,
+      "prompt": "다음 중 RTO과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "BCP의 일부로서 IT 시스템 복구에 더 집중한다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "RTO은(는) 장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간입니다.",
+        "distinction": "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "trap": "데이터 복구 시점을 묻는 문제를 RTO로 답하면 RPO와 구분이 흐려진다 복구 완료 시간 목표는 RTO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rto",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_rto_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_rto",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n장애 발생 후 2시간 안에 서비스 재개가 필요하다고 정하는 상황",
+      "choices": [
+        "이중화",
+        "업무연속성계획",
+        "재해복구",
+        "RTO"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "RTO은(는) 장애 후 서비스를 정상 수준으로 복구해야 하는 목표 시간입니다.",
+        "distinction": "RPO가 손실 허용량이라면 RTO는 시간 복구 목표다",
+        "trap": "데이터 복구 시점을 묻는 문제를 RTO로 답하면 RPO와 구분이 흐려진다 복구 완료 시간 목표는 RTO다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "rto",
+        "bcp",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_redundancy_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_redundancy",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식",
+      "choices": [
+        "이중화",
+        "업무연속성계획",
+        "재해복구",
+        "모니터링 지표"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "이중화은(는) 단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식입니다.",
+        "distinction": "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "trap": "백업만 있으면 무중단이 가능하다고 생각하면 이중화 개념을 놓친다 즉시 대체 운영은 이중화로 기억한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "redundancy",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_redundancy_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_redundancy",
+      "variation": 2,
+      "prompt": "다음 중 이중화에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획",
+        "단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식",
+        "재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획",
+        "서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "이중화은(는) 단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식입니다.",
+        "distinction": "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "trap": "백업만 있으면 무중단이 가능하다고 생각하면 이중화 개념을 놓친다 즉시 대체 운영은 이중화로 기억한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "redundancy",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_redundancy_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_redundancy",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+      "choices": [
+        "업무연속성계획",
+        "재해복구",
+        "이중화",
+        "모니터링 지표"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "이중화은(는) 단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식입니다.",
+        "distinction": "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "trap": "백업만 있으면 무중단이 가능하다고 생각하면 이중화 개념을 놓친다 즉시 대체 운영은 이중화로 기억한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "redundancy",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_redundancy_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_redundancy",
+      "variation": 4,
+      "prompt": "다음 중 이중화과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "이중화은(는) 단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식입니다.",
+        "distinction": "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "trap": "백업만 있으면 무중단이 가능하다고 생각하면 이중화 개념을 놓친다 즉시 대체 운영은 이중화로 기억한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "redundancy",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_redundancy_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_redundancy",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n서버 하나가 멈춰도 다른 서버가 바로 서비스를 이어받아야 하는 상황",
+      "choices": [
+        "이중화",
+        "업무연속성계획",
+        "재해복구",
+        "모니터링 지표"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "이중화은(는) 단일 장애점이 서비스 중단으로 이어지지 않도록 자원을 중복 구성하는 방식입니다.",
+        "distinction": "백업이 사후 복구를 준비한다면 이중화는 즉시 지속 운용에 더 가깝다",
+        "trap": "백업만 있으면 무중단이 가능하다고 생각하면 이중화 개념을 놓친다 즉시 대체 운영은 이중화로 기억한다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "redundancy",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_bcp_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_bcp",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획",
+      "choices": [
+        "재해복구",
+        "업무연속성계획",
+        "모니터링 지표",
+        "SIEM"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "업무연속성계획은(는) 재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획입니다.",
+        "distinction": "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "trap": "전산센터 복구만으로 BCP 전체를 설명하면 범위가 부족하다 업무 유지 전체 계획은 BCP다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "bcp",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_bcp_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_bcp",
+      "variation": 2,
+      "prompt": "다음 중 업무연속성계획에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획",
+        "서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준",
+        "재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획",
+        "여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "업무연속성계획은(는) 재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획입니다.",
+        "distinction": "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "trap": "전산센터 복구만으로 BCP 전체를 설명하면 범위가 부족하다 업무 유지 전체 계획은 BCP다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "bcp",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_bcp_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_bcp",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nDR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+      "choices": [
+        "재해복구",
+        "모니터링 지표",
+        "SIEM",
+        "업무연속성계획"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "업무연속성계획은(는) 재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획입니다.",
+        "distinction": "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "trap": "전산센터 복구만으로 BCP 전체를 설명하면 범위가 부족하다 업무 유지 전체 계획은 BCP다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "bcp",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_bcp_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_bcp",
+      "variation": 4,
+      "prompt": "다음 중 업무연속성계획과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "로그 수집보다 분석과 상관관계 파악이 강조된다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "업무연속성계획은(는) 재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획입니다.",
+        "distinction": "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "trap": "전산센터 복구만으로 BCP 전체를 설명하면 범위가 부족하다 업무 유지 전체 계획은 BCP다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "bcp",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_bcp_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_bcp",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n장애 시 우선업무와 대체 절차를 정해 둬야 하는 상황",
+      "choices": [
+        "재해복구",
+        "업무연속성계획",
+        "모니터링 지표",
+        "SIEM"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "업무연속성계획은(는) 재해나 중단 상황에서도 핵심 업무를 유지·복구하기 위한 종합 계획입니다.",
+        "distinction": "DR보다 넓은 개념으로 사람·시설·절차 전체를 포함한다",
+        "trap": "전산센터 복구만으로 BCP 전체를 설명하면 범위가 부족하다 업무 유지 전체 계획은 BCP다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "bcp",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_dr_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_dr",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획",
+      "choices": [
+        "모니터링 지표",
+        "SIEM",
+        "재해복구",
+        "SOAR"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "재해복구은(는) 재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획입니다.",
+        "distinction": "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "trap": "업무 우선순위와 인력 대체 절차까지 DR 하나로 보면 BCP와 경계가 흐려진다 시스템 복구 중심이면 DR이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dr",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_dr_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_dr",
+      "variation": 2,
+      "prompt": "다음 중 재해복구에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준",
+        "여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계",
+        "보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계",
+        "재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "재해복구은(는) 재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획입니다.",
+        "distinction": "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "trap": "업무 우선순위와 인력 대체 절차까지 DR 하나로 보면 BCP와 경계가 흐려진다 시스템 복구 중심이면 DR이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dr",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_dr_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_dr",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nBCP의 일부로서 IT 시스템 복구에 더 집중한다",
+      "choices": [
+        "재해복구",
+        "모니터링 지표",
+        "SIEM",
+        "SOAR"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "재해복구은(는) 재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획입니다.",
+        "distinction": "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "trap": "업무 우선순위와 인력 대체 절차까지 DR 하나로 보면 BCP와 경계가 흐려진다 시스템 복구 중심이면 DR이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dr",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_dr_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_dr",
+      "variation": 4,
+      "prompt": "다음 중 재해복구과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "재해복구은(는) 재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획입니다.",
+        "distinction": "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "trap": "업무 우선순위와 인력 대체 절차까지 DR 하나로 보면 BCP와 경계가 흐려진다 시스템 복구 중심이면 DR이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dr",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_dr_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_dr",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n주센터 화재 후 백업센터에서 시스템을 재가동해야 하는 상황",
+      "choices": [
+        "모니터링 지표",
+        "SIEM",
+        "재해복구",
+        "SOAR"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "재해복구은(는) 재해로 중단된 정보시스템을 복구하기 위한 기술적·운영적 계획입니다.",
+        "distinction": "BCP의 일부로서 IT 시스템 복구에 더 집중한다",
+        "trap": "업무 우선순위와 인력 대체 절차까지 DR 하나로 보면 BCP와 경계가 흐려진다 시스템 복구 중심이면 DR이다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "dr",
+        "bcp",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_monitoring_metric_q1",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_monitoring_metric",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준",
+      "choices": [
+        "SIEM",
+        "SOAR",
+        "로그 상관분석",
+        "모니터링 지표"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "모니터링 지표은(는) 서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준입니다.",
+        "distinction": "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "trap": "데이터를 모으기만 하고 임계치가 없으면 실제 운영 통제로 이어지기 어렵다 관찰 기준 수치는 모니터링 지표다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "monitoring_metric",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_monitoring_metric_q2",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_1",
+      "repeat_group": "module_14_security_operations_monitoring_metric",
+      "variation": 2,
+      "prompt": "다음 중 모니터링 지표에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준",
+        "여러 로그를 수집·상관분석해 보안 이벤트를 중앙에서 가시화하는 체계",
+        "보안 운영 절차를 자동화하고 대응 워크플로를 오케스트레이션하는 체계",
+        "여러 이벤트를 조합해 단일 이벤트로 보이지 않는 위협 패턴을 찾는 분석"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "모니터링 지표은(는) 서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준입니다.",
+        "distinction": "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "trap": "데이터를 모으기만 하고 임계치가 없으면 실제 운영 통제로 이어지기 어렵다 관찰 기준 수치는 모니터링 지표다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "monitoring_metric",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_monitoring_metric_q3",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_monitoring_metric",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+      "choices": [
+        "SIEM",
+        "모니터링 지표",
+        "SOAR",
+        "로그 상관분석"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "모니터링 지표은(는) 서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준입니다.",
+        "distinction": "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "trap": "데이터를 모으기만 하고 임계치가 없으면 실제 운영 통제로 이어지기 어렵다 관찰 기준 수치는 모니터링 지표다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "monitoring_metric",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_monitoring_metric_q4",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_2",
+      "repeat_group": "module_14_security_operations_monitoring_metric",
+      "variation": 4,
+      "prompt": "다음 중 모니터링 지표과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "로그 수집보다 분석과 상관관계 파악이 강조된다",
+        "SIEM이 가시화에 강하면 SOAR는 대응 자동화에 더 초점이 있다",
+        "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "원시 로그 열람보다 연관 규칙과 시나리오가 중요하다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "모니터링 지표은(는) 서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준입니다.",
+        "distinction": "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "trap": "데이터를 모으기만 하고 임계치가 없으면 실제 운영 통제로 이어지기 어렵다 관찰 기준 수치는 모니터링 지표다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "monitoring_metric",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_14_security_operations_monitoring_metric_q5",
+      "module_id": "module_14_security_operations",
+      "stage_id": "stage_3",
+      "repeat_group": "module_14_security_operations_monitoring_metric",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\nCPU 사용률과 인증 실패 건수를 기준으로 경보를 구성하는 상황",
+      "choices": [
+        "SIEM",
+        "SOAR",
+        "로그 상관분석",
+        "모니터링 지표"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "모니터링 지표은(는) 서비스와 보안 상태를 파악하기 위해 지속 관찰하는 수치나 이벤트 기준입니다.",
+        "distinction": "로그 자체보다 경보 임계치와 지표 설계가 관제 품질을 좌우한다",
+        "trap": "데이터를 모으기만 하고 임계치가 없으면 실제 운영 통제로 이어지기 어렵다 관찰 기준 수치는 모니터링 지표다",
+        "next_variation": "보안 운영·모니터링·백업·BCP 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "ISRM",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "monitoring_metric",
+        "operations",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "ISRM 공개 범위",
+        "자체 생성"
+      ]
+    }
+  ]
+}

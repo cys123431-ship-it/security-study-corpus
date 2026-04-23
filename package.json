@@ -1,9 +1,10 @@
 {
   "name": "security-study-corpus",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Practice-first security study app for public-service information protection and security certification overlap.",
   "scripts": {
+    "generate": "node scripts/generate-question-bank.mjs",
     "start": "node server.js",
     "validate": "node scripts/validate-data.mjs",
     "build": "node scripts/build-release.mjs"

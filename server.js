@@ -32,5 +32,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(port, "127.0.0.1", () => {
-  console.log(`Security Concept Drill available at http://127.0.0.1:${port}`);
+  console.log(`Security Study Corpus available at http://127.0.0.1:${port}`);
 });

@@ -1,0 +1,1957 @@
+{
+  "module_id": "module_08_network_defense",
+  "title": "네트워크 공격과 방어 장비",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_08_network_defense_firewall_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_firewall",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비",
+      "choices": [
+        "방화벽",
+        "IDS",
+        "IPS",
+        "WAF"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "방화벽은(는) 정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비입니다.",
+        "distinction": "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "trap": "이상행위 경보까지 방화벽의 핵심 기능으로만 보면 IDS/IPS와 섞인다 정책 기반 통과/차단이면 방화벽이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "firewall",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_firewall_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_firewall",
+      "variation": 2,
+      "prompt": "다음 중 방화벽에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템",
+        "정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비",
+        "침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템",
+        "웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "방화벽은(는) 정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비입니다.",
+        "distinction": "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "trap": "이상행위 경보까지 방화벽의 핵심 기능으로만 보면 IDS/IPS와 섞인다 정책 기반 통과/차단이면 방화벽이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "firewall",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_firewall_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_firewall",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nIDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+      "choices": [
+        "IDS",
+        "IPS",
+        "방화벽",
+        "WAF"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "방화벽은(는) 정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비입니다.",
+        "distinction": "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "trap": "이상행위 경보까지 방화벽의 핵심 기능으로만 보면 IDS/IPS와 섞인다 정책 기반 통과/차단이면 방화벽이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "firewall",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_firewall_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_firewall",
+      "variation": 4,
+      "prompt": "다음 중 방화벽과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "방화벽은(는) 정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비입니다.",
+        "distinction": "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "trap": "이상행위 경보까지 방화벽의 핵심 기능으로만 보면 IDS/IPS와 섞인다 정책 기반 통과/차단이면 방화벽이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "firewall",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_firewall_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_firewall",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n허용된 포트만 통과시키고 나머지 트래픽을 차단해야 하는 상황",
+      "choices": [
+        "방화벽",
+        "IDS",
+        "IPS",
+        "WAF"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "방화벽은(는) 정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비입니다.",
+        "distinction": "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "trap": "이상행위 경보까지 방화벽의 핵심 기능으로만 보면 IDS/IPS와 섞인다 정책 기반 통과/차단이면 방화벽이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "firewall",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ids_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_ids",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템",
+      "choices": [
+        "IPS",
+        "IDS",
+        "WAF",
+        "DDoS 공격"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "IDS은(는) 네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템입니다.",
+        "distinction": "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "trap": "차단 기능이 없는데도 자동 차단 장비로 답하면 IPS와 헷갈린다 탐지와 경보가 핵심이면 IDS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ids",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ids_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_ids",
+      "variation": 2,
+      "prompt": "다음 중 IDS에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템",
+        "웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비",
+        "네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템",
+        "다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "IDS은(는) 네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템입니다.",
+        "distinction": "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "trap": "차단 기능이 없는데도 자동 차단 장비로 답하면 IPS와 헷갈린다 탐지와 경보가 핵심이면 IDS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ids",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ids_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_ids",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nIPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+      "choices": [
+        "IPS",
+        "WAF",
+        "DDoS 공격",
+        "IDS"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "IDS은(는) 네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템입니다.",
+        "distinction": "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "trap": "차단 기능이 없는데도 자동 차단 장비로 답하면 IPS와 헷갈린다 탐지와 경보가 핵심이면 IDS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ids",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ids_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_ids",
+      "variation": 4,
+      "prompt": "다음 중 IDS과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "IDS은(는) 네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템입니다.",
+        "distinction": "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "trap": "차단 기능이 없는데도 자동 차단 장비로 답하면 IPS와 헷갈린다 탐지와 경보가 핵심이면 IDS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ids",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ids_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_ids",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n비정상 패턴을 감시하고 관리자에게 알림을 보내야 하는 상황",
+      "choices": [
+        "IPS",
+        "IDS",
+        "WAF",
+        "DDoS 공격"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "IDS은(는) 네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템입니다.",
+        "distinction": "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "trap": "차단 기능이 없는데도 자동 차단 장비로 답하면 IPS와 헷갈린다 탐지와 경보가 핵심이면 IDS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ids",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ips_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_ips",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템",
+      "choices": [
+        "WAF",
+        "DDoS 공격",
+        "IPS",
+        "스푸핑"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "IPS은(는) 침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템입니다.",
+        "distinction": "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "trap": "오탐 리스크를 고려하지 않고 무조건 IDS와 같은 위치에 둘 수 있다고 보면 실무 감각이 빠진다 탐지 + 차단이면 IPS를 떠올린다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ips",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ips_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_ips",
+      "variation": 2,
+      "prompt": "다음 중 IPS에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비",
+        "다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격",
+        "신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격",
+        "침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "IPS은(는) 침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템입니다.",
+        "distinction": "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "trap": "오탐 리스크를 고려하지 않고 무조건 IDS와 같은 위치에 둘 수 있다고 보면 실무 감각이 빠진다 탐지 + 차단이면 IPS를 떠올린다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ips",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ips_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_ips",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\nIDS보다 인라인 배치와 차단 기능이 강조된다",
+      "choices": [
+        "IPS",
+        "WAF",
+        "DDoS 공격",
+        "스푸핑"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "IPS은(는) 침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템입니다.",
+        "distinction": "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "trap": "오탐 리스크를 고려하지 않고 무조건 IDS와 같은 위치에 둘 수 있다고 보면 실무 감각이 빠진다 탐지 + 차단이면 IPS를 떠올린다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ips",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ips_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_ips",
+      "variation": 4,
+      "prompt": "다음 중 IPS과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "IPS은(는) 침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템입니다.",
+        "distinction": "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "trap": "오탐 리스크를 고려하지 않고 무조건 IDS와 같은 위치에 둘 수 있다고 보면 실무 감각이 빠진다 탐지 + 차단이면 IPS를 떠올린다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ips",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ips_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_ips",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n악성 패턴이 발견되면 세션을 즉시 끊어야 하는 상황",
+      "choices": [
+        "WAF",
+        "DDoS 공격",
+        "IPS",
+        "스푸핑"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "IPS은(는) 침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템입니다.",
+        "distinction": "IDS보다 인라인 배치와 차단 기능이 강조된다",
+        "trap": "오탐 리스크를 고려하지 않고 무조건 IDS와 같은 위치에 둘 수 있다고 보면 실무 감각이 빠진다 탐지 + 차단이면 IPS를 떠올린다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ips",
+        "network",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_waf_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_waf",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비",
+      "choices": [
+        "DDoS 공격",
+        "스푸핑",
+        "스니핑",
+        "WAF"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "WAF은(는) 웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비입니다.",
+        "distinction": "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "trap": "단순 포트 차단으로 웹 취약점 문제가 해결된다고 보면 WAF 역할을 놓친다 웹 공격 전용 방어는 WAF다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "waf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_waf_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_waf",
+      "variation": 2,
+      "prompt": "다음 중 WAF에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비",
+        "다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격",
+        "신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격",
+        "네트워크 상의 패킷을 가로채어 내용을 엿보는 행위"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "WAF은(는) 웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비입니다.",
+        "distinction": "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "trap": "단순 포트 차단으로 웹 취약점 문제가 해결된다고 보면 WAF 역할을 놓친다 웹 공격 전용 방어는 WAF다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "waf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_waf_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_waf",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+      "choices": [
+        "DDoS 공격",
+        "WAF",
+        "스푸핑",
+        "스니핑"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "WAF은(는) 웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비입니다.",
+        "distinction": "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "trap": "단순 포트 차단으로 웹 취약점 문제가 해결된다고 보면 WAF 역할을 놓친다 웹 공격 전용 방어는 WAF다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "waf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_waf_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_waf",
+      "variation": 4,
+      "prompt": "다음 중 WAF과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "WAF은(는) 웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비입니다.",
+        "distinction": "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "trap": "단순 포트 차단으로 웹 취약점 문제가 해결된다고 보면 WAF 역할을 놓친다 웹 공격 전용 방어는 WAF다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "waf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_waf_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_waf",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\nSQL Injection과 XSS 패턴을 웹 요청 수준에서 걸러야 하는 상황",
+      "choices": [
+        "DDoS 공격",
+        "스푸핑",
+        "스니핑",
+        "WAF"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "WAF은(는) 웹 애플리케이션 계층의 공격 패턴을 필터링하는 방어 장비입니다.",
+        "distinction": "일반 방화벽이 네트워크 수준이라면 WAF는 HTTP 요청 내용까지 본다",
+        "trap": "단순 포트 차단으로 웹 취약점 문제가 해결된다고 보면 WAF 역할을 놓친다 웹 공격 전용 방어는 WAF다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "waf",
+        "web",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ddos_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_ddos",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격",
+      "choices": [
+        "DDoS 공격",
+        "스푸핑",
+        "스니핑",
+        "VLAN 분리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DDoS 공격은(는) 다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격입니다.",
+        "distinction": "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "trap": "패킷을 훔쳐보는 문제를 DDoS로 답하면 공격 목적이 다르다 서비스 마비와 트래픽 폭주가 보이면 DDoS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ddos",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ddos_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_ddos",
+      "variation": 2,
+      "prompt": "다음 중 DDoS 공격에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격",
+        "다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격",
+        "네트워크 상의 패킷을 가로채어 내용을 엿보는 행위",
+        "스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "DDoS 공격은(는) 다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격입니다.",
+        "distinction": "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "trap": "패킷을 훔쳐보는 문제를 DDoS로 답하면 공격 목적이 다르다 서비스 마비와 트래픽 폭주가 보이면 DDoS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ddos",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ddos_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_ddos",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+      "choices": [
+        "스푸핑",
+        "스니핑",
+        "DDoS 공격",
+        "VLAN 분리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "DDoS 공격은(는) 다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격입니다.",
+        "distinction": "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "trap": "패킷을 훔쳐보는 문제를 DDoS로 답하면 공격 목적이 다르다 서비스 마비와 트래픽 폭주가 보이면 DDoS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ddos",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ddos_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_ddos",
+      "variation": 4,
+      "prompt": "다음 중 DDoS 공격과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "DDoS 공격은(는) 다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격입니다.",
+        "distinction": "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "trap": "패킷을 훔쳐보는 문제를 DDoS로 답하면 공격 목적이 다르다 서비스 마비와 트래픽 폭주가 보이면 DDoS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ddos",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_ddos_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_ddos",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n대량의 트래픽으로 정상 사용자의 접속을 막는 상황",
+      "choices": [
+        "DDoS 공격",
+        "스푸핑",
+        "스니핑",
+        "VLAN 분리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "DDoS 공격은(는) 다수의 자원을 이용해 표적 서비스 자원을 고갈시키는 공격입니다.",
+        "distinction": "가용성 침해가 중심이며 스니핑처럼 정보 탈취 목적과 구분된다",
+        "trap": "패킷을 훔쳐보는 문제를 DDoS로 답하면 공격 목적이 다르다 서비스 마비와 트래픽 폭주가 보이면 DDoS다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "ddos",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_spoofing_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_spoofing",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격",
+      "choices": [
+        "스니핑",
+        "스푸핑",
+        "VLAN 분리",
+        "프록시"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "스푸핑은(는) 신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격입니다.",
+        "distinction": "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "trap": "도청이 동반될 수 있어도 본질이 위장인지 먼저 봐야 한다 신원 위장이 핵심이면 스푸핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "spoofing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_spoofing_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_spoofing",
+      "variation": 2,
+      "prompt": "다음 중 스푸핑에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "네트워크 상의 패킷을 가로채어 내용을 엿보는 행위",
+        "스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식",
+        "신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격",
+        "클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "스푸핑은(는) 신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격입니다.",
+        "distinction": "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "trap": "도청이 동반될 수 있어도 본질이 위장인지 먼저 봐야 한다 신원 위장이 핵심이면 스푸핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "spoofing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_spoofing_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_spoofing",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+      "choices": [
+        "스니핑",
+        "VLAN 분리",
+        "프록시",
+        "스푸핑"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "스푸핑은(는) 신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격입니다.",
+        "distinction": "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "trap": "도청이 동반될 수 있어도 본질이 위장인지 먼저 봐야 한다 신원 위장이 핵심이면 스푸핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "spoofing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_spoofing_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_spoofing",
+      "variation": 4,
+      "prompt": "다음 중 스푸핑과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "스푸핑은(는) 신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격입니다.",
+        "distinction": "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "trap": "도청이 동반될 수 있어도 본질이 위장인지 먼저 봐야 한다 신원 위장이 핵심이면 스푸핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "spoofing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_spoofing_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_spoofing",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n공격자가 게이트웨이인 척하며 ARP 응답을 보내는 상황",
+      "choices": [
+        "스니핑",
+        "스푸핑",
+        "VLAN 분리",
+        "프록시"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "스푸핑은(는) 신뢰받는 주소나 신원을 속여 다른 주체로 위장하는 공격입니다.",
+        "distinction": "스니핑이 도청이라면 스푸핑은 속임과 위장을 더 직접적으로 다룬다",
+        "trap": "도청이 동반될 수 있어도 본질이 위장인지 먼저 봐야 한다 신원 위장이 핵심이면 스푸핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "spoofing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_sniffing_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_sniffing",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n네트워크 상의 패킷을 가로채어 내용을 엿보는 행위",
+      "choices": [
+        "VLAN 분리",
+        "프록시",
+        "스니핑",
+        "NAC"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "스니핑은(는) 네트워크 상의 패킷을 가로채어 내용을 엿보는 행위입니다.",
+        "distinction": "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "trap": "중간자 공격 전 과정과 스니핑 한 단계만 구분하지 않으면 문제를 틀리기 쉽다 패킷 엿보기·도청은 스니핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sniffing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_sniffing_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_sniffing",
+      "variation": 2,
+      "prompt": "다음 중 스니핑에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식",
+        "클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소",
+        "단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식",
+        "네트워크 상의 패킷을 가로채어 내용을 엿보는 행위"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "스니핑은(는) 네트워크 상의 패킷을 가로채어 내용을 엿보는 행위입니다.",
+        "distinction": "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "trap": "중간자 공격 전 과정과 스니핑 한 단계만 구분하지 않으면 문제를 틀리기 쉽다 패킷 엿보기·도청은 스니핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sniffing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_sniffing_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_sniffing",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+      "choices": [
+        "스니핑",
+        "VLAN 분리",
+        "프록시",
+        "NAC"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "스니핑은(는) 네트워크 상의 패킷을 가로채어 내용을 엿보는 행위입니다.",
+        "distinction": "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "trap": "중간자 공격 전 과정과 스니핑 한 단계만 구분하지 않으면 문제를 틀리기 쉽다 패킷 엿보기·도청은 스니핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sniffing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_sniffing_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_sniffing",
+      "variation": 4,
+      "prompt": "다음 중 스니핑과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "스니핑은(는) 네트워크 상의 패킷을 가로채어 내용을 엿보는 행위입니다.",
+        "distinction": "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "trap": "중간자 공격 전 과정과 스니핑 한 단계만 구분하지 않으면 문제를 틀리기 쉽다 패킷 엿보기·도청은 스니핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sniffing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_sniffing_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_sniffing",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n같은 네트워크에서 평문 인증 정보를 몰래 수집하는 상황",
+      "choices": [
+        "VLAN 분리",
+        "프록시",
+        "스니핑",
+        "NAC"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "스니핑은(는) 네트워크 상의 패킷을 가로채어 내용을 엿보는 행위입니다.",
+        "distinction": "스푸핑과 달리 위장보다 패킷 관찰과 수집에 초점이 있다",
+        "trap": "중간자 공격 전 과정과 스니핑 한 단계만 구분하지 않으면 문제를 틀리기 쉽다 패킷 엿보기·도청은 스니핑이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "sniffing",
+        "attack",
+        "foundation"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_vlan_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_vlan",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식",
+      "choices": [
+        "프록시",
+        "NAC",
+        "방화벽",
+        "VLAN 분리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "VLAN 분리은(는) 스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식입니다.",
+        "distinction": "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "trap": "IP 마스크 계산 문제를 VLAN으로만 풀려고 하면 계층이 어긋난다 2계층 논리 구분은 VLAN 분리로 정리한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vlan",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_vlan_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_vlan",
+      "variation": 2,
+      "prompt": "다음 중 VLAN 분리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식",
+        "클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소",
+        "단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식",
+        "정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "VLAN 분리은(는) 스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식입니다.",
+        "distinction": "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "trap": "IP 마스크 계산 문제를 VLAN으로만 풀려고 하면 계층이 어긋난다 2계층 논리 구분은 VLAN 분리로 정리한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vlan",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_vlan_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_vlan",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+      "choices": [
+        "프록시",
+        "VLAN 분리",
+        "NAC",
+        "방화벽"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "VLAN 분리은(는) 스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식입니다.",
+        "distinction": "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "trap": "IP 마스크 계산 문제를 VLAN으로만 풀려고 하면 계층이 어긋난다 2계층 논리 구분은 VLAN 분리로 정리한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vlan",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_vlan_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_vlan",
+      "variation": 4,
+      "prompt": "다음 중 VLAN 분리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "VLAN 분리은(는) 스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식입니다.",
+        "distinction": "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "trap": "IP 마스크 계산 문제를 VLAN으로만 풀려고 하면 계층이 어긋난다 2계층 논리 구분은 VLAN 분리로 정리한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vlan",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_vlan_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_vlan",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n사무망과 개발망을 같은 스위치 인프라에서 논리적으로 나누는 상황",
+      "choices": [
+        "프록시",
+        "NAC",
+        "방화벽",
+        "VLAN 분리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "VLAN 분리은(는) 스위치 환경에서 논리적으로 네트워크 구간을 나눠 브로드캐스트와 접근 범위를 분리하는 방식입니다.",
+        "distinction": "서브넷과 연관되지만 2계층 논리 분리라는 점이 포인트다",
+        "trap": "IP 마스크 계산 문제를 VLAN으로만 풀려고 하면 계층이 어긋난다 2계층 논리 구분은 VLAN 분리로 정리한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "vlan",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_proxy_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_proxy",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소",
+      "choices": [
+        "프록시",
+        "NAC",
+        "방화벽",
+        "IDS"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "프록시은(는) 클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소입니다.",
+        "distinction": "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "trap": "애플리케이션 계층 중계 기능을 전부 방화벽으로만 보면 역할 차이를 놓친다 대리 요청과 중계는 프록시로 기억한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "proxy",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_proxy_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_proxy",
+      "variation": 2,
+      "prompt": "다음 중 프록시에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식",
+        "클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소",
+        "정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비",
+        "네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "프록시은(는) 클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소입니다.",
+        "distinction": "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "trap": "애플리케이션 계층 중계 기능을 전부 방화벽으로만 보면 역할 차이를 놓친다 대리 요청과 중계는 프록시로 기억한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "proxy",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_proxy_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_proxy",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+      "choices": [
+        "NAC",
+        "방화벽",
+        "프록시",
+        "IDS"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "프록시은(는) 클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소입니다.",
+        "distinction": "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "trap": "애플리케이션 계층 중계 기능을 전부 방화벽으로만 보면 역할 차이를 놓친다 대리 요청과 중계는 프록시로 기억한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "proxy",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_proxy_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_proxy",
+      "variation": 4,
+      "prompt": "다음 중 프록시과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "프록시은(는) 클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소입니다.",
+        "distinction": "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "trap": "애플리케이션 계층 중계 기능을 전부 방화벽으로만 보면 역할 차이를 놓친다 대리 요청과 중계는 프록시로 기억한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "proxy",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_proxy_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_proxy",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n내부 사용자의 웹 접속을 대리 처리하며 필터링해야 하는 상황",
+      "choices": [
+        "프록시",
+        "NAC",
+        "방화벽",
+        "IDS"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "프록시은(는) 클라이언트와 서버 사이에서 요청을 대신 처리하거나 중계하는 구성 요소입니다.",
+        "distinction": "단순 패킷 필터링보다 중계와 정책 적용, 캐시 기능에 강하다",
+        "trap": "애플리케이션 계층 중계 기능을 전부 방화벽으로만 보면 역할 차이를 놓친다 대리 요청과 중계는 프록시로 기억한다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "proxy",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_nac_q1",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_nac",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식",
+      "choices": [
+        "방화벽",
+        "NAC",
+        "IDS",
+        "IPS"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "NAC은(는) 단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식입니다.",
+        "distinction": "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "trap": "아이디 로그인만 검사하는 장치와 NAC를 동일시하면 범위가 좁아진다 접속 전 단말 상태 검사는 NAC 핵심이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "nac",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_nac_q2",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_1",
+      "repeat_group": "module_08_network_defense_nac",
+      "variation": 2,
+      "prompt": "다음 중 NAC에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "정의된 정책에 따라 네트워크 트래픽을 허용하거나 차단하는 장비",
+        "네트워크나 시스템 활동을 감시해 침입 징후를 탐지하고 경보하는 시스템",
+        "단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식",
+        "침입 징후를 탐지하고 필요 시 실시간 차단까지 수행하는 시스템"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "NAC은(는) 단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식입니다.",
+        "distinction": "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "trap": "아이디 로그인만 검사하는 장치와 NAC를 동일시하면 범위가 좁아진다 접속 전 단말 상태 검사는 NAC 핵심이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "foundation",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "nac",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_nac_q3",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_nac",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+      "choices": [
+        "방화벽",
+        "IDS",
+        "IPS",
+        "NAC"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "NAC은(는) 단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식입니다.",
+        "distinction": "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "trap": "아이디 로그인만 검사하는 장치와 NAC를 동일시하면 범위가 좁아진다 접속 전 단말 상태 검사는 NAC 핵심이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "nac",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_nac_q4",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_2",
+      "repeat_group": "module_08_network_defense_nac",
+      "variation": 4,
+      "prompt": "다음 중 NAC과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "IDS는 탐지 중심이고 방화벽은 정책 기반 허용·차단이 핵심이다",
+        "IPS는 탐지 후 차단까지 시도하지만 IDS는 주로 탐지와 경보에 집중한다",
+        "IDS보다 인라인 배치와 차단 기능이 강조된다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "NAC은(는) 단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식입니다.",
+        "distinction": "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "trap": "아이디 로그인만 검사하는 장치와 NAC를 동일시하면 범위가 좁아진다 접속 전 단말 상태 검사는 NAC 핵심이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "intermediate",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "nac",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_08_network_defense_nac_q5",
+      "module_id": "module_08_network_defense",
+      "stage_id": "stage_3",
+      "repeat_group": "module_08_network_defense_nac",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n백신 미설치 단말은 사내망 접속을 제한해야 하는 상황",
+      "choices": [
+        "방화벽",
+        "NAC",
+        "IDS",
+        "IPS"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "NAC은(는) 단말의 보안 상태와 정책 준수 여부를 확인한 뒤 네트워크 접속을 통제하는 방식입니다.",
+        "distinction": "단순 인증 장비보다 접속 전 단말 상태 점검까지 포함한다",
+        "trap": "아이디 로그인만 검사하는 장치와 NAC를 동일시하면 범위가 좁아진다 접속 전 단말 상태 검사는 NAC 핵심이다",
+        "next_variation": "네트워크 공격과 방어 장비 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "정보보안기사",
+        "정보보안산업기사",
+        "공무원 정보보호론",
+        "TOLIS"
+      ],
+      "tags": [
+        "security_engineer_core",
+        "nac",
+        "network",
+        "intermediate"
+      ],
+      "source_basis": [
+        "정보보안기사 출제기준",
+        "TOLIS 공개 범위",
+        "자체 생성"
+      ]
+    }
+  ]
+}

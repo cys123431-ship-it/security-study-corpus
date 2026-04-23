@@ -1,0 +1,1907 @@
+{
+  "module_id": "module_18_privacy_controls",
+  "title": "개인정보 안전성 확보조치·가명정보·국외이전",
+  "question_count": 50,
+  "questions": [
+    {
+      "id": "module_18_privacy_controls_security_measures_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_security_measures",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치",
+      "choices": [
+        "접근권한 관리",
+        "접속기록 보관",
+        "안전성 확보조치",
+        "암호화"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "안전성 확보조치은(는) 개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치입니다.",
+        "distinction": "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "trap": "암호화만 했으니 모든 의무가 끝났다고 보면 범위가 매우 부족하다 종합 보호 조치 전체를 안전성 확보조치로 본다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "security_measures",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_security_measures_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_security_measures",
+      "variation": 2,
+      "prompt": "다음 중 안전성 확보조치에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제",
+        "개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제",
+        "개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치",
+        "개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "안전성 확보조치은(는) 개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치입니다.",
+        "distinction": "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "trap": "암호화만 했으니 모든 의무가 끝났다고 보면 범위가 매우 부족하다 종합 보호 조치 전체를 안전성 확보조치로 본다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "security_measures",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_security_measures_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_security_measures",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+      "choices": [
+        "안전성 확보조치",
+        "접근권한 관리",
+        "접속기록 보관",
+        "암호화"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "안전성 확보조치은(는) 개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치입니다.",
+        "distinction": "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "trap": "암호화만 했으니 모든 의무가 끝났다고 보면 범위가 매우 부족하다 종합 보호 조치 전체를 안전성 확보조치로 본다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "security_measures",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_security_measures_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_security_measures",
+      "variation": 4,
+      "prompt": "다음 중 안전성 확보조치과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "안전성 확보조치은(는) 개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치입니다.",
+        "distinction": "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "trap": "암호화만 했으니 모든 의무가 끝났다고 보면 범위가 매우 부족하다 종합 보호 조치 전체를 안전성 확보조치로 본다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "security_measures",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_security_measures_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_security_measures",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n개인정보 처리 시스템 전반에 보호 대책을 마련해야 하는 상황",
+      "choices": [
+        "접근권한 관리",
+        "접속기록 보관",
+        "안전성 확보조치",
+        "암호화"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "안전성 확보조치은(는) 개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치입니다.",
+        "distinction": "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "trap": "암호화만 했으니 모든 의무가 끝났다고 보면 범위가 매우 부족하다 종합 보호 조치 전체를 안전성 확보조치로 본다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "security_measures",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_access_permission_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_access_permission",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제",
+      "choices": [
+        "접속기록 보관",
+        "암호화",
+        "가명처리",
+        "접근권한 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "접근권한 관리은(는) 업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제입니다.",
+        "distinction": "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "trap": "로그는 남겨도 권한 회수가 안 되면 접근권한 관리 미흡이다 권한 부여와 회수는 접근권한 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "access_permission",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_access_permission_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_access_permission",
+      "variation": 2,
+      "prompt": "다음 중 접근권한 관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제",
+        "개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제",
+        "개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치",
+        "추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "접근권한 관리은(는) 업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제입니다.",
+        "distinction": "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "trap": "로그는 남겨도 권한 회수가 안 되면 접근권한 관리 미흡이다 권한 부여와 회수는 접근권한 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "access_permission",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_access_permission_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_access_permission",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+      "choices": [
+        "접속기록 보관",
+        "접근권한 관리",
+        "암호화",
+        "가명처리"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "접근권한 관리은(는) 업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제입니다.",
+        "distinction": "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "trap": "로그는 남겨도 권한 회수가 안 되면 접근권한 관리 미흡이다 권한 부여와 회수는 접근권한 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "access_permission",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_access_permission_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_access_permission",
+      "variation": 4,
+      "prompt": "다음 중 접근권한 관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "접근권한 관리은(는) 업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제입니다.",
+        "distinction": "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "trap": "로그는 남겨도 권한 회수가 안 되면 접근권한 관리 미흡이다 권한 부여와 회수는 접근권한 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "access_permission",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_access_permission_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_access_permission",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n퇴직자 계정의 DB 접근 권한을 즉시 삭제해야 하는 상황",
+      "choices": [
+        "접속기록 보관",
+        "암호화",
+        "가명처리",
+        "접근권한 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "접근권한 관리은(는) 업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제입니다.",
+        "distinction": "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "trap": "로그는 남겨도 권한 회수가 안 되면 접근권한 관리 미흡이다 권한 부여와 회수는 접근권한 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "access_permission",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_log_retention_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_log_retention",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제",
+      "choices": [
+        "접속기록 보관",
+        "암호화",
+        "가명처리",
+        "재식별 금지"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "접속기록 보관은(는) 개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제입니다.",
+        "distinction": "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "trap": "권한 정책이 있더라도 기록이 없으면 책임추적성이 약해진다 사후 추적을 위한 기록 보관은 접속기록 보관이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "log_retention",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_log_retention_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_log_retention",
+      "variation": 2,
+      "prompt": "다음 중 접속기록 보관에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치",
+        "개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제",
+        "추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리",
+        "가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "접속기록 보관은(는) 개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제입니다.",
+        "distinction": "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "trap": "권한 정책이 있더라도 기록이 없으면 책임추적성이 약해진다 사후 추적을 위한 기록 보관은 접속기록 보관이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "log_retention",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_log_retention_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_log_retention",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+      "choices": [
+        "암호화",
+        "가명처리",
+        "접속기록 보관",
+        "재식별 금지"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "접속기록 보관은(는) 개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제입니다.",
+        "distinction": "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "trap": "권한 정책이 있더라도 기록이 없으면 책임추적성이 약해진다 사후 추적을 위한 기록 보관은 접속기록 보관이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "log_retention",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_log_retention_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_log_retention",
+      "variation": 4,
+      "prompt": "다음 중 접속기록 보관과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "접속기록 보관은(는) 개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제입니다.",
+        "distinction": "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "trap": "권한 정책이 있더라도 기록이 없으면 책임추적성이 약해진다 사후 추적을 위한 기록 보관은 접속기록 보관이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "log_retention",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_log_retention_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_log_retention",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n누가 언제 개인정보 DB에 접근했는지 나중에 확인해야 하는 상황",
+      "choices": [
+        "접속기록 보관",
+        "암호화",
+        "가명처리",
+        "재식별 금지"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "접속기록 보관은(는) 개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제입니다.",
+        "distinction": "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다",
+        "trap": "권한 정책이 있더라도 기록이 없으면 책임추적성이 약해진다 사후 추적을 위한 기록 보관은 접속기록 보관이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "log_retention",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_encryption_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_encryption",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치",
+      "choices": [
+        "가명처리",
+        "암호화",
+        "재식별 금지",
+        "국외이전 고지"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "암호화은(는) 개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치입니다.",
+        "distinction": "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "trap": "전송구간 보호와 저장구간 보호를 모두 고려하지 않으면 절반짜리 대책이 된다 내용 보호는 암호화로 연결한다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "encryption",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_encryption_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_encryption",
+      "variation": 2,
+      "prompt": "다음 중 암호화에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리",
+        "가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙",
+        "개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치",
+        "개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "암호화은(는) 개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치입니다.",
+        "distinction": "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "trap": "전송구간 보호와 저장구간 보호를 모두 고려하지 않으면 절반짜리 대책이 된다 내용 보호는 암호화로 연결한다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "encryption",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_encryption_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_encryption",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+      "choices": [
+        "가명처리",
+        "재식별 금지",
+        "국외이전 고지",
+        "암호화"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "암호화은(는) 개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치입니다.",
+        "distinction": "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "trap": "전송구간 보호와 저장구간 보호를 모두 고려하지 않으면 절반짜리 대책이 된다 내용 보호는 암호화로 연결한다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "encryption",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_encryption_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_encryption",
+      "variation": 4,
+      "prompt": "다음 중 암호화과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "암호화은(는) 개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치입니다.",
+        "distinction": "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "trap": "전송구간 보호와 저장구간 보호를 모두 고려하지 않으면 절반짜리 대책이 된다 내용 보호는 암호화로 연결한다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "encryption",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_encryption_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_encryption",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n노트북 분실 시 저장된 주민번호가 평문으로 노출되지 않게 해야 하는 상황",
+      "choices": [
+        "가명처리",
+        "암호화",
+        "재식별 금지",
+        "국외이전 고지"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "암호화은(는) 개인정보를 인가되지 않은 자가 이해하지 못하도록 암호문으로 보호하는 조치입니다.",
+        "distinction": "접근통제와 달리 정보 내용 자체를 읽기 어렵게 만든다",
+        "trap": "전송구간 보호와 저장구간 보호를 모두 고려하지 않으면 절반짜리 대책이 된다 내용 보호는 암호화로 연결한다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "encryption",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pseudonymization_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_pseudonymization",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리",
+      "choices": [
+        "재식별 금지",
+        "국외이전 고지",
+        "가명처리",
+        "수탁자 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "가명처리은(는) 추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리입니다.",
+        "distinction": "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "trap": "재식별 가능성이 남는데 익명정보로 답하면 법적 효과를 잘못 이해한 것이다 추가 정보 분리 보관이 가명처리 핵심이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pseudonymization",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pseudonymization_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_pseudonymization",
+      "variation": 2,
+      "prompt": "다음 중 가명처리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙",
+        "개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차",
+        "업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동",
+        "추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "가명처리은(는) 추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리입니다.",
+        "distinction": "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "trap": "재식별 가능성이 남는데 익명정보로 답하면 법적 효과를 잘못 이해한 것이다 추가 정보 분리 보관이 가명처리 핵심이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pseudonymization",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pseudonymization_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_pseudonymization",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+      "choices": [
+        "가명처리",
+        "재식별 금지",
+        "국외이전 고지",
+        "수탁자 관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "가명처리은(는) 추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리입니다.",
+        "distinction": "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "trap": "재식별 가능성이 남는데 익명정보로 답하면 법적 효과를 잘못 이해한 것이다 추가 정보 분리 보관이 가명처리 핵심이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pseudonymization",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pseudonymization_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_pseudonymization",
+      "variation": 4,
+      "prompt": "다음 중 가명처리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "가명처리은(는) 추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리입니다.",
+        "distinction": "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "trap": "재식별 가능성이 남는데 익명정보로 답하면 법적 효과를 잘못 이해한 것이다 추가 정보 분리 보관이 가명처리 핵심이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pseudonymization",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pseudonymization_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_pseudonymization",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n분석용 데이터에서 이름을 난수 식별자로 바꾸는 상황",
+      "choices": [
+        "재식별 금지",
+        "국외이전 고지",
+        "가명처리",
+        "수탁자 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "가명처리은(는) 추가 정보 없이는 특정 개인을 알아볼 수 없도록 개인정보 일부를 대체하는 처리입니다.",
+        "distinction": "익명처리와 달리 추가 정보가 있으면 재식별 가능성이 남는다",
+        "trap": "재식별 가능성이 남는데 익명정보로 답하면 법적 효과를 잘못 이해한 것이다 추가 정보 분리 보관이 가명처리 핵심이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pseudonymization",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_reidentification_ban_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_reidentification_ban",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙",
+      "choices": [
+        "국외이전 고지",
+        "수탁자 관리",
+        "개인정보 영향평가",
+        "재식별 금지"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "재식별 금지은(는) 가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙입니다.",
+        "distinction": "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "trap": "가명정보라면 아무 제약 없이 재결합 가능하다고 생각하면 큰 오해다 다시 개인을 특정하려는 시도는 금지 대상이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "reidentification_ban",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_reidentification_ban_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_reidentification_ban",
+      "variation": 2,
+      "prompt": "다음 중 재식별 금지에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙",
+        "개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차",
+        "업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동",
+        "개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "재식별 금지은(는) 가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙입니다.",
+        "distinction": "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "trap": "가명정보라면 아무 제약 없이 재결합 가능하다고 생각하면 큰 오해다 다시 개인을 특정하려는 시도는 금지 대상이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "reidentification_ban",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_reidentification_ban_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_reidentification_ban",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+      "choices": [
+        "국외이전 고지",
+        "재식별 금지",
+        "수탁자 관리",
+        "개인정보 영향평가"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "재식별 금지은(는) 가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙입니다.",
+        "distinction": "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "trap": "가명정보라면 아무 제약 없이 재결합 가능하다고 생각하면 큰 오해다 다시 개인을 특정하려는 시도는 금지 대상이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "reidentification_ban",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_reidentification_ban_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_reidentification_ban",
+      "variation": 4,
+      "prompt": "다음 중 재식별 금지과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "재식별 금지은(는) 가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙입니다.",
+        "distinction": "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "trap": "가명정보라면 아무 제약 없이 재결합 가능하다고 생각하면 큰 오해다 다시 개인을 특정하려는 시도는 금지 대상이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "reidentification_ban",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_reidentification_ban_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_reidentification_ban",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n분석 결과를 위해 별도 보관된 매핑 테이블을 무단 결합하려는 상황",
+      "choices": [
+        "국외이전 고지",
+        "수탁자 관리",
+        "개인정보 영향평가",
+        "재식별 금지"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "재식별 금지은(는) 가명정보 처리 과정에서 특정 개인을 다시 알아보려 해서는 안 된다는 원칙입니다.",
+        "distinction": "가명처리 후에도 추가 정보를 결합해 개인을 다시 특정하려는 시도를 제한한다",
+        "trap": "가명정보라면 아무 제약 없이 재결합 가능하다고 생각하면 큰 오해다 다시 개인을 특정하려는 시도는 금지 대상이다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "reidentification_ban",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_cross_border_transfer_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_cross_border_transfer",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차",
+      "choices": [
+        "국외이전 고지",
+        "수탁자 관리",
+        "개인정보 영향평가",
+        "유출통지"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "국외이전 고지은(는) 개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차입니다.",
+        "distinction": "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "trap": "국내 위탁과 동일하게 보면 국외이전 특수 요건을 놓칠 수 있다 해외 이전 시 고지와 적법성 검토가 필요하다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "cross_border_transfer",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_cross_border_transfer_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_cross_border_transfer",
+      "variation": 2,
+      "prompt": "다음 중 국외이전 고지에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동",
+        "개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차",
+        "개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차",
+        "개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "국외이전 고지은(는) 개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차입니다.",
+        "distinction": "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "trap": "국내 위탁과 동일하게 보면 국외이전 특수 요건을 놓칠 수 있다 해외 이전 시 고지와 적법성 검토가 필요하다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "cross_border_transfer",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_cross_border_transfer_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_cross_border_transfer",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+      "choices": [
+        "수탁자 관리",
+        "개인정보 영향평가",
+        "국외이전 고지",
+        "유출통지"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "국외이전 고지은(는) 개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차입니다.",
+        "distinction": "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "trap": "국내 위탁과 동일하게 보면 국외이전 특수 요건을 놓칠 수 있다 해외 이전 시 고지와 적법성 검토가 필요하다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "cross_border_transfer",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_cross_border_transfer_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_cross_border_transfer",
+      "variation": 4,
+      "prompt": "다음 중 국외이전 고지과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "국외이전 고지은(는) 개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차입니다.",
+        "distinction": "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "trap": "국내 위탁과 동일하게 보면 국외이전 특수 요건을 놓칠 수 있다 해외 이전 시 고지와 적법성 검토가 필요하다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "cross_border_transfer",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_cross_border_transfer_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_cross_border_transfer",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n해외 클라우드 서비스로 고객 정보를 이전하려는 상황",
+      "choices": [
+        "국외이전 고지",
+        "수탁자 관리",
+        "개인정보 영향평가",
+        "유출통지"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "국외이전 고지은(는) 개인정보를 해외 사업자나 서버로 이전할 때 필요한 정보를 정보주체에게 알리는 절차입니다.",
+        "distinction": "단순 저장 위치 변경이 아니라 이전 사실과 대상, 시기 등을 투명하게 알리는 문제다",
+        "trap": "국내 위탁과 동일하게 보면 국외이전 특수 요건을 놓칠 수 있다 해외 이전 시 고지와 적법성 검토가 필요하다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "cross_border_transfer",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_processor_management_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_processor_management",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동",
+      "choices": [
+        "개인정보 영향평가",
+        "수탁자 관리",
+        "유출통지",
+        "안전성 확보조치"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "수탁자 관리은(는) 업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동입니다.",
+        "distinction": "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "trap": "외부 업체가 처리하니 책임도 전부 사라진다고 보면 틀리다 위탁 계약과 감독은 수탁자 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "processor_management",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_processor_management_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_processor_management",
+      "variation": 2,
+      "prompt": "다음 중 수탁자 관리에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차",
+        "개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차",
+        "업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동",
+        "개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "수탁자 관리은(는) 업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동입니다.",
+        "distinction": "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "trap": "외부 업체가 처리하니 책임도 전부 사라진다고 보면 틀리다 위탁 계약과 감독은 수탁자 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "processor_management",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_processor_management_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_processor_management",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+      "choices": [
+        "개인정보 영향평가",
+        "유출통지",
+        "안전성 확보조치",
+        "수탁자 관리"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "수탁자 관리은(는) 업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동입니다.",
+        "distinction": "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "trap": "외부 업체가 처리하니 책임도 전부 사라진다고 보면 틀리다 위탁 계약과 감독은 수탁자 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "processor_management",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_processor_management_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_processor_management",
+      "variation": 4,
+      "prompt": "다음 중 수탁자 관리과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "수탁자 관리은(는) 업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동입니다.",
+        "distinction": "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "trap": "외부 업체가 처리하니 책임도 전부 사라진다고 보면 틀리다 위탁 계약과 감독은 수탁자 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "processor_management",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_processor_management_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_processor_management",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n콜센터 운영을 외부 업체에 맡기면서 보안 점검을 수행하는 상황",
+      "choices": [
+        "개인정보 영향평가",
+        "수탁자 관리",
+        "유출통지",
+        "안전성 확보조치"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "수탁자 관리은(는) 업무를 위탁받아 개인정보를 처리하는 수탁자에 대한 계약과 감독을 수행하는 활동입니다.",
+        "distinction": "제3자 제공과 달리 처리 목적 주체가 원래 개인정보처리자에게 남아 있다",
+        "trap": "외부 업체가 처리하니 책임도 전부 사라진다고 보면 틀리다 위탁 계약과 감독은 수탁자 관리다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "processor_management",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pia_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_pia",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차",
+      "choices": [
+        "유출통지",
+        "안전성 확보조치",
+        "개인정보 영향평가",
+        "접근권한 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "개인정보 영향평가은(는) 개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차입니다.",
+        "distinction": "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "trap": "운영 중 단순 점검만으로 영향평가를 대신할 수는 없다 사전 위험 검토는 개인정보 영향평가다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pia",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pia_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_pia",
+      "variation": 2,
+      "prompt": "다음 중 개인정보 영향평가에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차",
+        "개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치",
+        "업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제",
+        "개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "개인정보 영향평가은(는) 개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차입니다.",
+        "distinction": "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "trap": "운영 중 단순 점검만으로 영향평가를 대신할 수는 없다 사전 위험 검토는 개인정보 영향평가다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pia",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pia_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_pia",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+      "choices": [
+        "개인정보 영향평가",
+        "유출통지",
+        "안전성 확보조치",
+        "접근권한 관리"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "개인정보 영향평가은(는) 개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차입니다.",
+        "distinction": "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "trap": "운영 중 단순 점검만으로 영향평가를 대신할 수는 없다 사전 위험 검토는 개인정보 영향평가다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pia",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pia_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_pia",
+      "variation": 4,
+      "prompt": "다음 중 개인정보 영향평가과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "개인정보 영향평가은(는) 개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차입니다.",
+        "distinction": "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "trap": "운영 중 단순 점검만으로 영향평가를 대신할 수는 없다 사전 위험 검토는 개인정보 영향평가다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pia",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_pia_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_pia",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n대규모 개인정보 시스템 신규 구축 전에 위험을 검토해야 하는 상황",
+      "choices": [
+        "유출통지",
+        "안전성 확보조치",
+        "개인정보 영향평가",
+        "접근권한 관리"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "개인정보 영향평가은(는) 개인정보 처리로 인한 위험을 사전에 분석하고 개선 방안을 도출하는 절차입니다.",
+        "distinction": "사고 후 감사가 아니라 서비스 도입 전 사전 평가 성격이 강하다",
+        "trap": "운영 중 단순 점검만으로 영향평가를 대신할 수는 없다 사전 위험 검토는 개인정보 영향평가다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "pia",
+        "privacy",
+        "intermediate"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_breach_notice_q1",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_breach_notice",
+      "variation": 1,
+      "prompt": "다음 설명에 해당하는 개념으로 가장 알맞은 것은 무엇인가?\n개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차",
+      "choices": [
+        "안전성 확보조치",
+        "접근권한 관리",
+        "접속기록 보관",
+        "유출통지"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "유출통지은(는) 개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차입니다.",
+        "distinction": "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "trap": "내부 수습만 하고 통지를 미루면 법적·신뢰 측면에서 큰 문제가 된다 유출 사실 알림은 유출통지다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "breach_notice",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_breach_notice_q2",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_1",
+      "repeat_group": "module_18_privacy_controls_breach_notice",
+      "variation": 2,
+      "prompt": "다음 중 유출통지에 대한 설명으로 가장 적절한 것은 무엇인가?",
+      "choices": [
+        "개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차",
+        "개인정보를 분실·도난·유출·위조·변조로부터 보호하기 위한 기술적·관리적·물리적 조치",
+        "업무상 필요한 최소한의 인원에게만 개인정보 접근 권한을 부여·변경·말소하는 통제",
+        "개인정보처리시스템 접속 내역을 일정 기간 보관하고 점검하는 통제"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "core": "유출통지은(는) 개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차입니다.",
+        "distinction": "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "trap": "내부 수습만 하고 통지를 미루면 법적·신뢰 측면에서 큰 문제가 된다 유출 사실 알림은 유출통지다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "advanced",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "breach_notice",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_breach_notice_q3",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_breach_notice",
+      "variation": 3,
+      "prompt": "다음 설명이 더 직접적으로 가리키는 개념은 무엇인가?\n사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+      "choices": [
+        "안전성 확보조치",
+        "유출통지",
+        "접근권한 관리",
+        "접속기록 보관"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "core": "유출통지은(는) 개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차입니다.",
+        "distinction": "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "trap": "내부 수습만 하고 통지를 미루면 법적·신뢰 측면에서 큰 문제가 된다 유출 사실 알림은 유출통지다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "breach_notice",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_breach_notice_q4",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_2",
+      "repeat_group": "module_18_privacy_controls_breach_notice",
+      "variation": 4,
+      "prompt": "다음 중 유출통지과(와) 관련한 설명으로 옳은 것은 무엇인가?",
+      "choices": [
+        "암호화 하나만이 아니라 접근통제와 기록 관리 등 종합 조치를 포함한다",
+        "접속기록 보관과 달리 누가 들어갈 수 있는지 자체를 관리한다",
+        "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "접근권한 관리가 사전 통제라면 접속기록 보관은 사후 추적 통제다"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "core": "유출통지은(는) 개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차입니다.",
+        "distinction": "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "trap": "내부 수습만 하고 통지를 미루면 법적·신뢰 측면에서 큰 문제가 된다 유출 사실 알림은 유출통지다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 정의와 구분을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "breach_notice",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    },
+    {
+      "id": "module_18_privacy_controls_breach_notice_q5",
+      "module_id": "module_18_privacy_controls",
+      "stage_id": "stage_3",
+      "repeat_group": "module_18_privacy_controls_breach_notice",
+      "variation": 5,
+      "prompt": "다음 상황에서 우선 연결해야 할 개념·기술·통제로 가장 알맞은 것은 무엇인가?\n해킹으로 고객 정보가 유출되어 피해자에게 사실을 알려야 하는 상황",
+      "choices": [
+        "안전성 확보조치",
+        "접근권한 관리",
+        "접속기록 보관",
+        "유출통지"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "core": "유출통지은(는) 개인정보 유출 사고 발생 시 정보주체와 관계 기관에 사실과 대응 내용을 알리는 절차입니다.",
+        "distinction": "사고 대응 자체와 별도로 통지 의무가 있다는 점이 중요하다",
+        "trap": "내부 수습만 하고 통지를 미루면 법적·신뢰 측면에서 큰 문제가 된다 유출 사실 알림은 유출통지다",
+        "next_variation": "개인정보 안전성 확보조치·가명정보·국외이전 모듈에서 같은 반복 그룹을 계속 풀며 실전 적용을 다시 확인하세요."
+      },
+      "difficulty": "expert",
+      "exam_overlap": [
+        "CPPG",
+        "정보보안기사",
+        "공무원 정보보호론"
+      ],
+      "tags": [
+        "privacy_core",
+        "breach_notice",
+        "privacy",
+        "foundation"
+      ],
+      "source_basis": [
+        "CPPG 공개 시험범위",
+        "정보보안기사 출제기준",
+        "자체 생성"
+      ]
+    }
+  ]
+}
